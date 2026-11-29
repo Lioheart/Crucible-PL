@@ -20,6 +20,8 @@ Oryginalny projekt podlega ciągłym zmianom, dlatego też pełne, statyczne tł
 
 ### Współpraca
 
+Materiały do tłumaczenia bierzemy z opublikowanych wydań Crucible. Obecny przegląd odsyłaczy opiera się na [wydaniu 0.11.3](https://github.com/foundryvtt/crucible/releases/tag/release-0.11.3). Ustalone polskie nazwy są w [glosariuszu](docs/glosariusz.pl.json).
+
 To tłumaczenie jest wynikiem wspólnego wysiłku społeczności. Jeśli chcesz wnieść swój wkład, nie wahaj się zaproponować zmian lub skontaktować się z nami. Twoja pomoc jest nieoceniona dla rozwoju polskiej społeczności Crucible!
 
 #### Notka prawna:

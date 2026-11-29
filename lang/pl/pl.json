@@ -16,7 +16,15 @@
     "Toughness": "Wytrzymałość",
     "ToughnessAbbr": "Wyt",
     "Wisdom": "Mądrość",
-    "WisdomAbbr": "Mdr"
+    "WisdomAbbr": "Mdr",
+    "TOOLTIPS": {
+      "Dexterity": "<p>Zręczność to cecha szybkości fizycznej odzwierciedlająca zwinność i precyzję ruchów. Wpływa na <strong>Inicjatywę</strong>, <strong>Unik</strong> będący składową obrony fizycznej, obronę <strong>Refleks</strong> oraz użycie broni skalującej się ze Zręcznością.</p>",
+      "Intellect": "<p>Intelekt to cecha szybkości umysłowej odzwierciedlająca szybkość myślenia i zdecydowanie w działaniu. Wpływa na <strong>Inicjatywę</strong>, obronę <strong>Refleks</strong> oraz wielkość puli <strong>Skupienia</strong>.</p>",
+      "Presence": "<p>Prezencja to cecha odporności psychicznej opisująca siłę osobowości, determinację i wiarę w siebie. Wpływa na obronę <strong>Wola</strong> oraz wielkość puli <strong>Skupienia</strong>. Każdy punkt Prezencji zwiększa podstawowe <strong>Morale</strong> o 4.</p>",
+      "Strength": "<p>Siła to cecha mocy fizycznej opisująca tężyznę i potęgę stworzenia. Wpływa na obronę <strong>Wytrwałość</strong>, <strong>Udźwig</strong> oraz użycie broni skalującej się z Siłą. Każdy punkt Siły zwiększa podstawowe <strong>Zdrowie</strong> o 2.</p>",
+      "Toughness": "<p>Wytrzymałość to cecha odporności fizycznej opisująca hart ciała i nieustępliwość. Wpływa na obronę <strong>Wola</strong>. Każdy punkt Wytrzymałości zwiększa podstawowe <strong>Zdrowie</strong> o 4.</p>",
+      "Wisdom": "<p>Mądrość to cecha mocy umysłowej opisująca siłę przekonań, głębię wiedzy i cierpliwość. Wpływa na obronę <strong>Wytrwałość</strong> oraz wielkość puli <strong>Skupienia</strong>. Każdy punkt Mądrości zwiększa podstawowe <strong>Morale</strong> o 2.</p>"
+    }
   },
   "ACCESSORY": {
     "CATEGORIES": {
@@ -31,7 +39,11 @@
       "AddFavorite": "Dodaj do ulubionych",
       "Delete": "Usuń akcję: {name}",
       "DeleteConfirm": "Czy na pewno chcesz usunąć akcję <strong>{name}</strong> z <strong>{parent}</strong> {type}?",
-      "RemoveFavorite": "Usuń z ulubionych"
+      "RemoveFavorite": "Usuń z ulubionych",
+      "CreateRegionBehavior": "Utwórz zachowanie regionu",
+      "DeleteRegionBehavior": "Usuń zachowanie regionu",
+      "DeleteRegionBehaviorConfirm": "Czy na pewno chcesz usunąć zachowanie regionu akcji <strong>{action}</strong>?",
+      "EditRegionBehavior": "Edytuj zachowanie regionu"
     },
     "DEFAULT_ACTIONS": {
       "Cast": {
@@ -86,6 +98,24 @@
       "ThrowWeapon": {
         "Description": "Rzuć wyposażoną bronią białą, aby zaatakować najbliższy cel. Broń zostaje <strong>upuszczona</strong>, a atak otrzymuje +2 <strong>Zgub</strong>, jeśli broń nie posiada właściwości <strong>rzucana</strong>.",
         "Name": "Rzucenie bronią"
+      },
+      "Convalesce": {
+        "Description": "Poświęcasz odpoczynek na opatrywanie obrażeń. Podczas <strong>Odpoczynku</strong> usuń 1 dodatkową <strong>Ranę</strong>.",
+        "Name": "Rekonwalescencja"
+      },
+      "Interact": {
+        "CloseDoor": "Zamknij drzwi",
+        "Description": "Wejdź w interakcję z obiektem w otoczeniu, np. otwórz drzwi, pociągnij dźwignię lub podnieś przedmiot. Jeśli w tej rundzie nadal przysługuje ci @Rule[movement.freeMovement], zużywasz go zamiast ponosić koszt @Rule[resource.action].",
+        "Name": "Interakcja",
+        "OpenDoor": "Otwórz drzwi"
+      },
+      "Meditate": {
+        "Description": "Poświęcasz odpoczynek na wyciszenie umysłu. Podczas <strong>Odpoczynku</strong> usuń 1 dodatkowy punkt <strong>Obłędu</strong>.",
+        "Name": "Medytacja"
+      },
+      "Search": {
+        "Description": "<p>Uważnie przeszukujesz otoczenie, aby odkryć to, co inni starannie ukryli. Wykonujesz test <strong>Świadomości</strong>, szukając ukrytych stworzeń, przedmiotów lub innych sekretów.</p><p>Podczas walki ta akcja pozwala wykryć stworzenia ukryte za pomocą <strong>Skradania</strong> w widocznym obszarze o promieniu 30 stóp. Poza walką poświęcasz co najmniej 10 minut na dokładne przeszukanie bezpośrednio dostępnego obszaru i możesz dodatkowo odkryć zamaskowane pułapki, ukryte przedmioty lub inne sekrety otoczenia.</p>",
+        "Name": "Przeszukiwanie"
       }
     },
     "EFFECT_RESULT_TYPES": {
@@ -99,7 +129,8 @@
     },
     "EFFECTS": {
       "Add": "Dodaj efekt",
-      "Delete": "Usuń efekt"
+      "Delete": "Usuń efekt",
+      "RemovableHint": "Ten efekt można usunąć, pokonując trudność jego usunięcia. Pozostaw ST puste, aby wyznaczyć je na podstawie rzutu akcji."
     },
     "FIELDS": {
       "actionHooks": {
@@ -230,6 +261,14 @@
           "hint": "Jaki rodzaj celu lub obszaru jest objęty tą akcją?",
           "label": "Typ celu"
         }
+      },
+      "persistRegion": {
+        "hint": "Tworzy trwały region z opcjonalnym, wstępnie skonfigurowanym zachowaniem „Akcja Crucible”. Region istnieje przez czas trwania efektu nakładanego przez tę akcję na wykonawcę lub bezterminowo, jeśli takiego efektu nie skonfigurowano.",
+        "label": "Trwały region"
+      },
+      "regionBehavior": {
+        "hint": "Zachowanie regionu określające sposób działania regionu utrzymywanego przez tę akcję.",
+        "label": "Zachowanie regionu"
       }
     },
     "SHEET": {
@@ -297,7 +336,7 @@
       "HealingTooltip": "Ta akcja zapewnia regenerację poprzez sprawdzenie progu Ran sojusznika.",
       "IconicSpell": "Zaklęcie ikoniczne",
       "IconicSpellTooltip": "Ta akcja jest zaklęciem ikoniczym, którego naukę zdobywa się poprzez opanowanie jego składników.",
-      "Keen": "Ostrości",
+      "Keen": "Ostra",
       "KeenTooltip": "Ta akcja jest precyzyjna, obniża próg trafienia krytycznego o 2 i zwiększa prawdopodobieństwo zadania trafienia krytycznego.",
       "MainHand": "Główna ręka",
       "MainHandTooltip": "Ta akcja wykorzystuje broń w ręce głównej do wykonania ataku.",
@@ -345,7 +384,7 @@
       "ReactionTooltip": "Ta akcja może zostać wykonana tylko podczas tury innego stworzenia, gdy spełniony jest warunek jej aktywacji.",
       "Reload": "Przeładowanie",
       "ReloadTooltip": "Ta akcja powoduje przeładowanie broni dystansowej, która wymaga przeładowania.",
-      "Rest": "Po odpoczynku",
+      "Rest": "Podczas odpoczynku",
       "RestTooltip": "Akcja ta może zostać wykonana wyłącznie bezpośrednio po potwierdzeniu akcji odpoczynku, a po każdym odpoczynku może nastąpić tylko jedna taka akcja.",
       "Severe": "Ciężki",
       "SevereTooltip": "Jeśli cel tej akcji posiada zasoby Ran i Obłędu, akcja ta zadaje bezpośrednie obrażenia tym zasobom, niezależnie od jego Zdrowia lub Morale.",
@@ -353,7 +392,7 @@
       "ShieldTooltip": "Wykonanie tej akcji wymaga użycia tarczy.",
       "Skill": "Umiejętność",
       "SkillTooltip": "Ta akcja wymaga wykonania celowego lub przeciwstawnego testu umiejętności.",
-      "Spell": "Zaklęcia Ikoniczne",
+      "Spell": "Zaklęcie",
       "SpellTooltip": "Ta akcja wymaga znajomości używania magii.",
       "Summon": "Przywołany",
       "SummonTooltip": "Ta akcja przywołuje, wzywa lub w inny sposób tworzy bojownika, który dołącza do starcia.",
@@ -373,7 +412,14 @@
       "Vocal": "Wokalny",
       "VocalTooltip": "Ta akcja wymaga od użytkownika mówienia lub wydawania dźwięków.",
       "Weakened": "Osłabiony",
-      "WeakenedTooltip": "Ta akcja jest słabsza od normalnych ataków i ma premię -6 do obrażeń."
+      "WeakenedTooltip": "Ta akcja jest słabsza od normalnych ataków i ma premię -6 do obrażeń.",
+      "CostMorale": "{morale}PM",
+      "Party": "Drużyna",
+      "PartyTooltip": "Ta akcja wymaga przynależności do aktywnej drużyny.",
+      "Strike": "Uderzenie",
+      "StrikeTooltip": "Ta akcja wykonuje jedno lub więcej Uderzeń przy użyciu wyposażonej broni. Każda akcja atakująca dzierżoną bronią jest Uderzeniem, nie tylko podstawowa akcja Uderzenia.",
+      "Subtle": "Subtelna",
+      "SubtleTooltip": "Ta akcja zazwyczaj pozostaje niezauważona, dzięki czemu nie przerywa ukrycia ani niewidzialności."
     },
     "TAG_CATEGORIES": {
       "Attack": "Atak",
@@ -387,7 +433,7 @@
       "Scaling": "Skalowanie",
       "Skills": "Umiejętności",
       "Special": "Specjalne",
-      "Spellcraft": "Czaroznastwo"
+      "Spellcraft": "Czaroznawstwo"
     },
     "TAGS": {
       "Action": "Tagi akcji",
@@ -415,7 +461,8 @@
       "Self": "Na siebie",
       "Single": "Pojedynczy",
       "Summon": "Przywołany",
-      "Wall": "Ściana"
+      "Wall": "Ściana",
+      "Party": "Drużyna"
     },
     "WARNINGS": {
       "SPECIFIC": {
@@ -503,7 +550,20 @@
       "TargetTooLarge": "Cel „{target}” jest zbyt duży dla {action}.",
       "UnimplementedTarget": "Automatyzacja dla typu celu {type} dla akcji {name} nie jest jeszcze obsługiwana, należy ręcznie wybrać odpowiednie tokeny.",
       "WeaponDropped": "Twoja broń wypadła z rąk i musisz ją podnieść, aby wykonać tę akcję.",
-      "WrongMovementToken": "Aby wykonać tę akcję, musisz przesunąć token."
+      "WrongMovementToken": "Aby wykonać tę akcję, musisz przesunąć token.",
+      "CannotConfirmTarget": "Nie można {change} akcji {action}, gdy akcja, na którą odpowiada, ma stan: {state}.",
+      "CannotHideEngaged": "Nie możesz się ukryć, gdy jesteś związany walką z wrogiem.",
+      "GemConjuredFlameShoddy": "Klejnot przywołanego płomienia marnej jakości nie przywołuje żadnego żywiołaka.",
+      "HideObservers": "Dodatkowi obserwatorzy",
+      "InteractRange": "Jesteś zbyt daleko, aby wejść w interakcję z tym obiektem.",
+      "MustJoinParty": "Akcję {action} możesz wykonać tylko jako członek drużyny.",
+      "MustUseRestCard": "Trwa odpoczynek drużyny; wykonaj akcję {action} z jego karty na czacie.",
+      "NoLanternOil": "Aby zapalić latarnię, musisz mieć w ekwipunku jednostkę oleju do latarni.",
+      "NotYourTurn": "Podczas walki możesz wykonać akcję {action} tylko we własnej turze.",
+      "PassThroughMaxOne": "Możesz przejść przez przestrzeń tylko jednego innego stworzenia.",
+      "RequiresAlchemistsToolkit": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
+      "RequiresElementalCondition": "{target} nie podlega stanowi żywiołowemu, na który ta akcja może wpłynąć.",
+      "RestRecoverIncapacitated": "Nie możesz odpoczywać ani dochodzić do siebie, gdy jesteś martwy lub niepoczytalny."
     },
     "Action": "Akcja",
     "AffectsScope": "Wpływa na: {scope}",
@@ -536,11 +596,12 @@
     "RequiresRegion": "Aby móc skorzystać z tej akcji, musisz najpierw umieścić strefę.",
     "SkillCheck": "Test umiejętności {skill}",
     "SkillCheckGeneric": "Test umiejętności",
-    "StandardCheck": "Standardowy test",
+    "StandardCheck": "Test standardowy",
     "Targets": "Cele",
     "TemplateTargets": "Cele szablonu",
     "Unconfirmed": "Niepotwierdzone",
-    "UseAction": "Użyj akcji"
+    "UseAction": "Użyj akcji",
+    "Reversed": "Odwrócono"
   },
   "ACTIONS": {
     "AllIn": {
@@ -593,6 +654,41 @@
     },
     "Throw": {
       "NotGrappling": "Możesz rzucić tylko stworzeniem, które przytrzymujesz."
+    },
+    "Beastmaster": {
+      "AlreadyBonded": "Masz już związanego ze sobą towarzysza.",
+      "NoCompanion": "Nie masz towarzysza, którego można uwolnić.",
+      "NoneChosen": "Nie wybrano towarzysza.",
+      "NotEngagedByCompanion": "Cel musi być związany walką z twoim towarzyszem.",
+      "WhichBond": "Z jakim rodzajem bestii nawiążesz więź?"
+    },
+    "DeathlessFury": {
+      "CannotUse": "{name} może wpaść w Nieśmiertelną furię tylko wtedy, gdy Zdrowie nie przekracza liczby Ran."
+    },
+    "Delay": {
+      "AlreadyDelayed": "Nie możesz ponownie opóźnić swojej tury w tej rundzie walki."
+    },
+    "Estocade": {
+      "RequiresOpening": "Estokada wymaga celu odsłoniętego, powalonego, spowolnionego, zachwianego, sparaliżowanego lub rozbrojonego."
+    },
+    "FlankingManeuver": {
+      "NotEngaged": "Cel musi być związany walką z panem towarzysza."
+    },
+    "Grudgebearer": {
+      "Grudge": "Uraza: {target}"
+    },
+    "LoyalProtector": {
+      "NotMaster": "Musisz wskazać pana towarzysza jako cel."
+    },
+    "Revive": {
+      "RequiresDead": "Wskrzeszenie wymaga martwego celu."
+    },
+    "ThrowTorch": {
+      "LightName": "Rzucona pochodnia ({actor})"
+    },
+    "VowOfAnimus": {
+      "VowDescription": "Przysięgasz pokonać konkretnego wroga, który stał się przedmiotem twojej wrogości.",
+      "VowName": "Złożona przysięga: {target}"
     }
   },
   "ACTIVE_EFFECT": {
@@ -657,9 +753,10 @@
       "Slowed": "Spowolniony",
       "Staggered": "Chwiejny",
       "Stunned": "Oszołomiony",
-      "Suffocating": "Duszący",
+      "Suffocating": "Duszący się",
       "Unaware": "Nieświadomy",
-      "Weakened": "Osłabiony"
+      "Weakened": "Osłabiony",
+      "Hexed": "Obłożony urokiem"
     },
     "WARNINGS": {
       "ReferenceNotDeleted": "Planowano usunąć „{name}”, ale nie udało się tego zrobić automatycznie. W razie potrzeby usuń to ręcznie."
@@ -683,12 +780,26 @@
       "RollCheck": "Rzut testu",
       "TalentTreeClose": "Zamknij drzewko talentów",
       "TalentTreeOpen": "Otwórz drzewko talentów",
-      "ToggleTree": "Przełącz drzewko talentów"
+      "ToggleTree": "Przełącz drzewko talentów",
+      "ProficiencyFilterAll": "Pokaż wszystkie biegłości",
+      "ProficiencyFilterTrained": "Pokaż tylko wyćwiczone biegłości",
+      "ResetProficiency": "Odzyskaj wszystkie punkty biegłości",
+      "ResetProficiencyContent": "<p>Czy na pewno chcesz odzyskać wszystkie przydzielone punkty biegłości? Zachowasz wyszkolenie zapewniane przez pochodzenie, przeszłość i talenty.</p>",
+      "ResetProficiencyTitle": "Odzyskaj punkty biegłości: {actor}",
+      "ResolveProgress": "Przejdź do następnego etapu rozwoju",
+      "SplitCurrency": "Podziel walutę między członków drużyny",
+      "SyncActor": "Synchronizuj z kompendium",
+      "SyncActorContent": "<p>Ponownie zastosuj talenty, pochodzenie, przeszłość, taksonomię i archetyp tego aktora na podstawie ich aktualnych wersji w kompendium.</p><p><strong>Wszelkie zmiany tych elementów u tego aktora zostaną zastąpione domyślnymi wartościami z kompendium.</strong> Przyznane talenty, wyposażenie i zaklęcia, których źródła już nie zapewniają, zostaną usunięte.</p>",
+      "SyncActorResult": "Zsynchronizowano {actor}: odświeżone talenty: {synced}, usunięte: {deleted}, ponownie zastosowane elementy szczegółów: {details}.",
+      "SyncActorTitle": "Synchronizuj z kompendium: {actor}",
+      "SyncActorUnresolved": "Nie znaleziono źródła w kompendium dla elementów {details} aktora {actor}. Pozostawiono je bez zmian."
     },
     "ADVERSARY": {
       "ACTIONS": {
         "DecreaseLevel": "Zmniejsz poziom",
-        "IncreaseLevel": "Zwiększ poziom"
+        "IncreaseLevel": "Zwiększ poziom",
+        "CycleRank": "Zmień rangę",
+        "ResetAdjustment": "Przywróć poziom i rangę"
       },
       "THREAT_RANKS": {
         "Boss": "Boss",
@@ -761,7 +872,8 @@
           "base": "Zaangażowanie podstawowe",
           "label": "Zaangażowanie",
           "labelShort": "Angaż",
-          "tooltip": "Liczba przeciwników, którzy są zaangażowani<br>(Rozmiar – 2) + Premia zaangażowania"
+          "tooltip": "Liczba przeciwników, którzy są zaangażowani<br>(Rozmiar – 2) + Premia zaangażowania",
+          "hint": "Liczba wrogów, których można związać walką"
         },
         "engagementBonus": {
           "hint": "Dodatkowy modyfikator do podstawowego zaangażowania.",
@@ -779,7 +891,8 @@
         "stride": {
           "base": "Bieg podstawowy",
           "label": "Bieg",
-          "tooltip": "Odległość ruchu za każdy wydany Punkt Akcji."
+          "tooltip": "Odległość ruchu za każdy wydany Punkt Akcji.",
+          "hint": "Odległość ruchu za każdy wydany Punkt Akcji."
         },
         "strideBonus": {
           "hint": "Dodatkowy modyfikator szybkości Biegu aktora zdefiniowany przez Pochodzenie lub Taksonomię.",
@@ -859,16 +972,58 @@
           "participants": {
             "label": "Postacie odpoczywające",
             "hint": "Każda wybrana postać wykona akcję Odpoczynku."
+          },
+          "allowRestActions": {
+            "label": "Zezwalaj na akcje odpoczynku",
+            "hint": "Jeśli zaznaczono, każda odpoczywająca postać może wykonać jedną akcję odpoczynku w jego ramach."
+          },
+          "designation": {
+            "label": "Akcja odpoczynku",
+            "hint": "Akcja odpoczynku, którą ta postać spróbuje wykonać podczas odpoczynku."
           }
         },
         "Confirm": "Rozpocznij odpoczynek",
         "ContinuationHint": "Ten odpoczynek jest kontynuacją poprzedniego, który został przerwany. Wykonano {hoursCompleted} z {hoursRequired} godzin.",
         "Interrupted": "Twój odpoczynek został przerwany po {hours} godzinach!",
-        "Title": "Potwierdź odpoczynek grupowy"
+        "Title": "Potwierdź odpoczynek grupowy",
+        "STATUSES": {
+          "Cancelled": "Anulowano",
+          "Complete": "Zakończ",
+          "Interrupted": "Przerwano",
+          "Planning": "Planowanie",
+          "Ready": "Gotowe",
+          "Rolling": "Rzucanie"
+        },
+        "WARNINGS": {
+          "NoGM": "Aby wybrać akcję odpoczynku, Mistrz Gry musi być połączony."
+        },
+        "Abstain": "Bez akcji odpoczynku",
+        "CardTitle": "Odpoczynek: {name} ({hours} godz.)",
+        "ConfirmRest": "Potwierdź odpoczynek",
+        "Designate": "Wybierz akcję odpoczynku",
+        "DesignateTitle": "{name}: akcja odpoczynku",
+        "HideResult": "Ukryj wynik",
+        "NoChanges": "Regeneracja nie jest potrzebna",
+        "Perform": "Wykonaj akcję odpoczynku",
+        "Resolved": "Rozstrzygnięto akcję odpoczynku",
+        "ReturnToPlanning": "Wróć do planowania",
+        "ShowResult": "Pokaż wynik",
+        "Undecided": "Nie wybrano"
       },
       "WARNINGS": {
         "NoAddSelf": "Nie możesz dodać własnej grupy!",
         "NotWorldActor": "Można dodać tylko jeden obiekt typu Aktor świata"
+      },
+      "MILESTONES": {
+        "Award": "Przyznaj kamień milowy",
+        "Cumulative": "Łącznie",
+        "None": "Nie zdobyto jeszcze żadnych kamieni milowych.",
+        "Number": "Liczba",
+        "Reason": "Powód"
+      },
+      "TABS": {
+        "members": "Członków",
+        "milestones": "Kamieni milowych"
       }
     },
     "LABELS": {
@@ -915,7 +1070,7 @@
         "header": "Talenty popisowe"
       },
       "SPELL": {
-        "header": "Talenty czaroznastwa"
+        "header": "Talenty czaroznawstwa"
       },
       "TOOLBELT": {
         "empty": "Wyposaż się w maksymalnie {slots} narzędzi lub materiałów eksploatacyjnych z Plecaka, przełączając ikonę tarczy.",
@@ -936,19 +1091,21 @@
         "ActionsGeneral": "Akcje ogólne",
         "ActionsMovement": "Akcje ruchu",
         "ActionsReaction": "Reakcje",
-        "ActionsSpell": "Akcje czaroznastwa",
+        "ActionsSpell": "Akcje czaroznawstwa",
         "ActionsSummon": "Akcje przywołania",
         "EffectsDisabled": "Wyłączone efekty",
         "EffectsPersistent": "Trwałe efekty",
         "EffectsSuppressed": "Stłumione efekty",
-        "EffectsTemporary": "Tymczasowe efekty"
+        "EffectsTemporary": "Tymczasowe efekty",
+        "ActionsRest": "Akcje odpoczynku"
       },
       "Abilities": "Atrybuty",
       "AbilityPoints": "Punkty atrybutów",
       "Defenses": "Obrony",
       "PointsAvailable": "Dostępne",
       "PointsSpent": "Wydano",
-      "Resources": "Zasoby"
+      "Resources": "Zasoby",
+      "PointsGranted": "Wyszkolony"
     },
     "TABS": {
       "actions": "Akcje",
@@ -958,7 +1115,8 @@
       "inventory": "Wyposażenie",
       "skills": "Umiejętności",
       "spells": "Zaklęcia",
-      "talents": "Talenty"
+      "talents": "Talenty",
+      "proficiency": "Biegłość"
     },
     "WARNINGS": {
       "InsufficientCurrency": "Brak wystarczającej kwoty do obciążenia {delta} {denom}",
@@ -970,7 +1128,10 @@
       "OverspentAbility": "Wydano zbyt wiele Punktów Atrybutów",
       "OverspentTalent": "Wybrano zbyt wiele Talentów",
       "UnderspentAbility": "Wydaj punkty atrybutów",
-      "UnderspentTalent": "Wydaj punkty talentów"
+      "UnderspentTalent": "Wydaj punkty talentów",
+      "NoToken": "Aby to zrobić, musisz kontrolować żeton lub mieć przypisaną postać.",
+      "OverspentProficiency": "Wydano zbyt wiele punktów biegłości",
+      "UnderspentProficiency": "Wydaj punkty biegłości"
     },
     "Details": "Szczegóły",
     "DisarmedStatus": "Rozbrojony!",
@@ -981,7 +1142,18 @@
     "ResistanceSpecific": "Odporność: {resistance}",
     "SizeSpecific": "Rozmiar {size}",
     "StrideSpecific": "Bieg {stride}",
-    "VulnerabilitySpecific": "Podatność: {vulnerability}"
+    "VulnerabilitySpecific": "Podatność: {vulnerability}",
+    "SUBSTITUTION": {
+      "Confirm": "Wybierz zamienniki",
+      "Hint": "Twoja przeszłość zapewnia talenty, które otrzymujesz także dzięki pochodzeniu. Dla każdego z nich wybierz zamiennik z tego samego węzła drzewa talentów.",
+      "Title": "Powtórzone przyznane talenty"
+    },
+    "DifficultTerrain": "Trudny teren",
+    "ExtremeTerrain": "Skrajnie trudny teren",
+    "FreeMovement": "Swobodny ruch",
+    "FullyEngaged": "Pełne zaangażowanie",
+    "NormalTerrain": "Zwykły teren",
+    "TrainingSpecific": "{training} {points}"
   },
   "AFFIX": {
     "FIELDS": {
@@ -1014,6 +1186,9 @@
           "label": "Stopień afiksu",
           "hint": "Stopień tego afiksu zastosowany do przedmiotu."
         }
+      },
+      "properties": {
+        "label": "Właściwości afiksu"
       }
     },
     "ConfigIdentity": "Identyfikacja afiksu",
@@ -1023,7 +1198,17 @@
     "Suffixes": "Przyrostki II",
     "TierDisplay": "Stopień {value} / {max}",
     "TypePrefix": "Przyrostek I",
-    "TypeSuffix": "Przyrostek II"
+    "TypeSuffix": "Przyrostek II",
+    "PROPERTIES": {
+      "Cursed": "Przeklęty"
+    },
+    "SUPPRESSION": {
+      "Duplicate": "Zastąpiony przez inne wystąpienie tego samego afiksu"
+    },
+    "WARNINGS": {
+      "CursedGamemasterOnly": "Tylko Mistrz Gry może usunąć przeklęty afiks z przedmiotu."
+    },
+    "CursedName": "Przeklęty przedmiot: {name}"
   },
   "ADVANCEMENT": {
     "ExpectedLevel": "Oczekiwany poziom",
@@ -1061,7 +1246,9 @@
       "characteristics": {
         "label": "Charakterystyka pochodzenia",
         "temperature.hint": "Temperatura ciała tego pochodzenia jest domyślnie neutralna.",
-        "temperature.label": "Temperatura ciała"
+        "temperature.label": "Temperatura ciała",
+        "blooded.hint": "Czy przedstawiciele tego pochodzenia mają jakąś postać krwi.",
+        "blooded.label": "Posiada krew"
       },
       "movement": {
         "label": "Ruch",
@@ -1072,6 +1259,10 @@
         "stride": {
           "hint": "Początkowa szybkość ruchu tego pochodzenia w jednostkach siatki.",
           "label": "Bieg"
+        },
+        "heightRatio": {
+          "hint": "Wzrost przedstawicieli tego pochodzenia jako wielokrotność Rozmiaru. Wzrost to Rozmiar pomnożony przez ten współczynnik, zaokrąglony do najbliższej stopy.",
+          "label": "Współczynnik wzrostu"
         }
       },
       "resistances": {
@@ -1100,6 +1291,10 @@
           "label": "Ikona pochodzenia"
         },
         "label": "Interfejs użytkownika"
+      },
+      "training": {
+        "hint": "Punkty wyszkolenia zapewniane bezpłatnie przez to pochodzenie. Nie kosztują punktów biegłości i nie podlegają zwrotowi.",
+        "label": "Przyznane wyszkolenie"
       }
     },
     "SHEET": {
@@ -1141,13 +1336,22 @@
       "talents": {
         "hint": "Skonfiguruj jeden lub więcej talentów, które ten archetyp otrzymuje automatycznie.",
         "label": "Przyznane talenty"
+      },
+      "training": {
+        "hint": "Punkty wyszkolenia zapewniane bezpłatnie przez ten archetyp. Nie kosztują punktów biegłości i nie podlegają zwrotowi.",
+        "label": "Przyznane wyszkolenie"
       }
     },
     "SHEET": {
       "Choose": "Wybierz archetyp",
       "Clear": "Wyczyść archetyp",
       "RequiredComponents": "<p><strong>{spell}</strong> wymaga składników zaklęcia, których obecnie nie ma w tym archetypie. Czy chcesz je dodać automatycznie?</p>",
-      "Skills": "Rozwój umiejętności"
+      "Skills": "Rozwój umiejętności",
+      "Training": "Preferowane wyszkolenie",
+      "TrainingAdd": "Dodaj biegłość",
+      "TrainingRemove": "Usuń biegłość",
+      "TrainingSpare": "Rozwijane wyłącznie za punkty, których nie można już przeznaczyć na biegłości z przypisaną wagą.",
+      "TrainingHint": "Przeciwnicy tego archetypu wydają punkty wyszkolenia proporcjonalnie do tych wag, więc liczą się jedynie ich wzajemne proporcje, a nie wartości bezwzględne. Waga zerowa nie otrzymuje punktów, dopóki wszystkie biegłości z dodatnią wagą nie zostaną w pełni rozwinięte; następnie uczestniczy w podziale pozostałych punktów."
     },
     "WARNINGS": {
       "InvalidAbilities": "Suma wartości skalowania atrybutów musi wynosić 12. Obecnie {sum}",
@@ -1239,10 +1443,10 @@
         "Label": "Monety",
         "Total": "Suma"
       },
-      "Cost": "{award} koszt pokryty przez:",
-      "CostSplit": "{award} koszty podzielone między:",
-      "Reward": "{award} przyznana:",
-      "RewardSplit": "{award} podzielona między:"
+      "Cost": "Opłacony koszt",
+      "CostSplit": "Podzielony koszt",
+      "Reward": "Przyznana nagroda",
+      "RewardSplit": "Podzielona nagroda"
     },
     "TOOLTIPS": {
       "Currency": "Nagroda pieniężna",
@@ -1301,6 +1505,10 @@
           "label": "Ikona przeszłości"
         },
         "label": "Interfejs użytkownika"
+      },
+      "training": {
+        "hint": "Biegłości, w których ta przeszłość zapewnia po jednym punkcie wyszkolenia bez wydawania punktów biegłości.",
+        "label": "Przyznane wyszkolenie"
       }
     },
     "SHEET": {
@@ -1311,7 +1519,9 @@
       "Skills": "Umiejętności",
       "TalentAdd": "Dodaj talent",
       "TalentDrop": "Dodaj talent do tej przeszłości, przeciągając i upuszczając go z pakietu kompendium talentów.",
-      "TalentRemove": "Usuń talent"
+      "TalentRemove": "Usuń talent",
+      "Grants": "Przyznane przez przeszłość",
+      "GrantWarning": "Przyznano {count} z {expected}: {label}. Bohaterowie wybierający tę przeszłość rozpoczną grę z mniejszą liczbą korzyści, niż przewidziano."
     }
   },
   "BASE_EFFECT": {
@@ -1319,11 +1529,18 @@
     "Suspended": "Wstrzymane",
     "PROPERTIES": {
       "Magical": "Magiczny",
-      "MagicalTooltip": "Ten efekt ma charakter magiczny i może zostać zniesiony przez zdolności przeciwdziałające magii."
+      "MagicalTooltip": "Ten efekt ma charakter magiczny i może zostać zniesiony przez zdolności przeciwdziałające magii.",
+      "Deployed": "Rozmieszczony",
+      "DeployedTooltip": "Ten efekt istnieje, ponieważ przedmiot będący jego źródłem został upuszczony, ustawiony lub rzucony. Odzyskanie przedmiotu kończy efekt.",
+      "Maintained": "Podtrzymywany",
+      "MaintainedTooltip": "Efekt wygasa na koniec twojej tury, jeśli nie wydasz Skupienia na jego podtrzymanie.",
+      "Removable": "Możliwy do usunięcia",
+      "RemovableTooltip": "Ten efekt można usunąć, pokonując trudność jego usunięcia."
     },
     "SECTIONS": {
       "Removal": "Usunięcie",
-      "General": "Ogólne"
+      "General": "Ogólne",
+      "DoT": "Obrażenia w czasie"
     },
     "FIELDS": {
       "dc": {
@@ -1355,7 +1572,8 @@
       },
       "maintenance": {
         "cost": {
-          "label": "Koszt utrzymania"
+          "label": "Koszt utrzymania",
+          "hint": "Skupienie wydawane w każdej turze, aby zapobiec wygaśnięciu tego efektu."
         },
         "hands": {
           "hint": "Liczba zajętych rąk w czasie trwania tego efektu, co ogranicza liczbę rąk wolnych do posługiwania się bronią i rzucania zaklęć.",
@@ -1370,7 +1588,37 @@
       "summons": {
         "hint": "Przywołane tokeny zależne od tego efektu.",
         "label": "Przywołania"
+      },
+      "lights": {
+        "hint": "Źródła światła zależne od tego efektu.",
+        "label": "Światła"
+      },
+      "suppression": {
+        "hint": "Powody, dla których ten efekt jest obecnie tłumiony.",
+        "label": "Tłumienie"
       }
+    },
+    "ACTIONS": {
+      "AddDoT": "Dodaj obrażenia okresowe",
+      "DeleteDoT": "Usuń obrażenia okresowe",
+      "Maintain": "Podtrzymaj",
+      "MaintainCost": "Podtrzymaj ({cost} Skupienia)",
+      "MaintainDetail": "Wydaj Skupienie, by podtrzymać efekt {effect}.",
+      "MaintainName": "Podtrzymaj {effect}"
+    },
+    "SUPPRESSION": {
+      "Maintenance": "Wymaga podtrzymywania"
+    },
+    "MAINTENANCE": {
+      "EndConfirm": "Podtrzymanie efektu {effect} zakończy efekty {effects}, których nie możesz już podtrzymywać.",
+      "EndHint": "Nie możesz podtrzymywać więcej efektów. Wybierz {count} do zakończenia, aby podtrzymać efekt {effect}.",
+      "EndLabel": "Efekty do zakończenia",
+      "EndTitle": "Zakończ podtrzymywane efekty"
+    },
+    "WARNINGS": {
+      "MaintainedCancelled": "Anulowano akcję {action}; nie zakończono żadnych podtrzymywanych efektów.",
+      "MaintainOwnTurn": "{name} może podtrzymywać efekty tylko podczas własnej tury.",
+      "MaintenanceNotDue": "Efekt {effect} nie wymaga teraz podtrzymania."
     }
   },
   "COMBAT": {
@@ -1423,7 +1671,7 @@
     },
     "PROPERTIES": {
       "Thrown": "Rzucana",
-      "ThrownTooltip":"Ten materiał eksploatacyjny jest przeznaczony do rzucenia."
+      "ThrownTooltip": "Ten materiał eksploatacyjny jest przeznaczony do rzucenia."
     },
     "SCROLL": {
       "ComponentBudget": "Ten zwój może zapewnić do {budget} magicznych komponentów. Wybierz, jakie składniki zapewnia ten zwój.",
@@ -1476,14 +1724,17 @@
       "Talent": "Karta talentu Crucible",
       "Taxonomy": "Karta taksonomii Crucible",
       "Tool": "Karta narzędzia Crucible",
-      "Weapon": "Karta broni Crucible"
+      "Weapon": "Karta broni Crucible",
+      "ActionBehavior": "Arkusz zachowania akcji Crucible"
     },
     "Base": "Podstawowe",
     "Bonus": "Premia",
     "Rules": "Zasady gry Crucible",
     "Scaled": "Skalowalny",
     "Scaling": "Skalowanie",
-    "Syncing": "Synchronizacja talentów i zaklęć"
+    "Syncing": "Synchronizacja talentów i zaklęć",
+    "Parenthetical": "{label} ({detail})",
+    "SendChatReadaloud": "Wyślij na czat"
   },
   "CURRENCY_DENOMINATIONS": {
     "CP": {
@@ -1524,11 +1775,16 @@
   },
   "DEFENSES": {
     "TOOLTIPS": {
-      "Fortitude": "{base} + ((Siła + Mądrość) / 4)",
-      "Madness": "{base} + (Obłęd / 10)",
-      "Reflex": "{base} + ((Zręczność + Intelekt) / 4)",
-      "Willpower": "{base} + ((Wytrzymałość + Prezencja) / 4)",
-      "Wounds": "{base} + (Rany / 10)"
+      "Fortitude": "",
+      "Madness": "",
+      "Reflex": "",
+      "Willpower": "",
+      "Wounds": "",
+      "Armor": "",
+      "Block": "",
+      "Dodge": "",
+      "Parry": "",
+      "Physical": ""
     },
     "Armor": "Pancerz",
     "Block": "Blok",
@@ -1537,16 +1793,29 @@
     "Madness": "Próg mobilizacji",
     "MadnessShort": "Mobilizacja",
     "Parry": "Parowanie",
-    "Physical": "Fizyczne",
+    "Physical": "Obrona fizyczna",
     "Reflex": "Refleks",
     "Willpower": "Wola",
     "Wounds": "Próg leczenia",
-    "WoundsShort": "Uzdrawianie"
+    "WoundsShort": "Uzdrawianie",
+    "FORMULAS": {
+      "Armor": "Podstawowy pancerz + Premia jakości",
+      "Block": "Suma Bloku wyposażonej broni",
+      "Dodge": "Podstawowy Unik pancerza + max(Zręczność - Skalowanie, 0) + Zaklęcie",
+      "Fortitude": "{base} + ((Siła + Mądrość) / 4)",
+      "Madness": "{base} + (Obłęd / 10)",
+      "Parry": "Suma Parowania wyposażonej broni",
+      "Physical": "Pancerz + Unik + Parowanie + Blok",
+      "Reflex": "{base} + ((Zręczność + Intelekt) / 4)",
+      "Willpower": "{base} + ((Wytrzymałość + Prezencja) / 4)",
+      "Wounds": "{base} + (Rany / 10)"
+    }
   },
   "DETECTION_MODES": {
     "Echolocation": "Echolokacja",
     "SenseCreature": "Wyczuwanie stworzeń",
-    "ThermalVision": "Widzenie termiczne"
+    "ThermalVision": "Widzenie termiczne",
+    "BloodSense": "Zmysł krwi"
   },
   "DICE": {
     "DIFFICULTIES": {
@@ -1636,7 +1905,10 @@
     "SetDifficulty": "Ustaw poziom trudności",
     "Skill": "Umiejętność",
     "SkillBonus": "Premia umiejętności",
-    "UnknownScore": "???"
+    "UnknownScore": "???",
+    "CriticalFailureThreshold": "Próg krytycznej porażki",
+    "CriticalSuccessThreshold": "Próg krytycznego sukcesu",
+    "DCMinimum": "{dc}+"
   },
   "HOOKS": {
     "NoModuleHooks": "Dla tego identyfikatora nie zarejestrowano żadnych uchwytów modułu.",
@@ -1780,14 +2052,19 @@
       "EquipmentRemove": "Usuń wyposażenie",
       "EquipmentScale": "Automatyczne dostosowywanie jakości do poziomu postaci",
       "ScaledPrice": "Przeliczona cena",
-      "Spellcraft": "Czaroznastwo",
+      "Spellcraft": "Czaroznawstwo",
       "SpellDrop": "Dodaj ikoniczne zaklęcie, przeciągając i upuszczając przedmiot Zaklęcia w tym obszarze.",
       "SpellRemove": "Usuń zaklęcie",
       "TalentAdd": "Dodaj talent",
       "TalentConfiguration": "Konfiguracja talentu",
       "TalentDrop": "Dodaj talent, przeciągając i upuszczając przedmiot Talentu w tym obszarze.",
       "TalentRemove": "Usuń talent",
-      "Type": "Typ wyposażenia"
+      "Type": "Typ wyposażenia",
+      "TalentRequirementAdd": "Dodaj wymaganą biegłość",
+      "TalentRequirementRemove": "Usuń wymaganie",
+      "TalentRequirements": "Wymagane biegłości",
+      "TalentRequirementsHint": "Przed zakupem tego talentu wymagane jest posiadanie rangi w każdej z tych biegłości.",
+      "Training": "Wytrenowanie"
     },
     "TABS": {
       "actions": "Akcje",
@@ -1811,7 +2088,8 @@
       "QualityReductionBlocked": "Nie można obniżyć jakości {name}, ponieważ zawiera on afiksy wymagające obecnej pojemności.",
       "SplitQuantity": "Nie można rozdzielić {quantity} z {item}, która zawiera stos {available}.",
       "UniqueWithAffixes": "Nie można oznaczyć {name} jako unikalnego, ponieważ zawiera afiksy. Najpierw usuń wszystkie afiksy.",
-      "LootDropError": "Nie udało się utworzyć łupu \"{name}\". {reason}"
+      "LootDropError": "Nie udało się utworzyć łupu \"{name}\". {reason}",
+      "CursedDivestment": "Przedmiot {name} jest przeklęty i nie można zakończyć jego dostrojenia. Tę akcję musi wykonać Mistrz Gry."
     },
     "RANDOMIZE": {
       "Title": "Losuj zaklęty przedmiot",
@@ -1834,7 +2112,8 @@
     "QualityShoddy": "Tandetny",
     "QualityStandard": "Standardowy",
     "QualitySuperior": "Wybitny",
-    "QuantityNone": "Brak"
+    "QuantityNone": "Brak",
+    "QuantityMultiple": "(&times;{quantity})"
   },
   "KEYBINDINGS": {
     "ConfirmAction": "Potwierdź akcję",
@@ -1914,6 +2193,38 @@
           "label": "Działanie MG"
         }
       }
+    },
+    "ACTION": {
+      "FIELDS": {
+        "action": {
+          "hint": "Akcja, która może zostać wykonana wobec żetonu wyzwalającego zdarzenie tego zachowania.",
+          "label": "Wyzwalana akcja"
+        },
+        "actor": {
+          "hint": "Aktor odpowiedzialny za utworzenie tego zachowania. Będzie wykonywał rzuty wszystkich wyzwolonych akcji.",
+          "label": "Aktor źródłowy"
+        },
+        "frequency": {
+          "hint": "Jak często ta akcja może oddziaływać na żeton wyzwalający?",
+          "label": "Częstotliwość"
+        },
+        "origin": {
+          "hint": "Efekt odpowiedzialny za śledzenie istnienia tego zachowania.",
+          "label": "Geneza"
+        }
+      },
+      "FREQUENCIES": {
+        "every": "Za każdym razem",
+        "once": "Raz",
+        "roundActor": "Raz na rundę na aktora"
+      },
+      "TABS": {
+        "action": "Akcja",
+        "effects": "Efekty",
+        "behavior": "Zachowanie"
+      },
+      "ConfigTitle": "Akcja regionu: {action}",
+      "RegionConfiguration": "Konfiguracja regionu"
     }
   },
   "RESOURCES": {
@@ -2047,6 +2358,14 @@
       "talent": {
         "hint": "Które pakiety będą wykorzystywane jako źródła talentów dla drzewka talentów.",
         "label": "Źródła talentów"
+      },
+      "archetype": {
+        "hint": "Kompendia używane jako źródła archetypów przeciwników.",
+        "label": "Źródła archetypów"
+      },
+      "taxonomy": {
+        "hint": "Kompendia używane jako źródła taksonomii przeciwników.",
+        "label": "Źródła taksonomii"
       }
     },
     "AutoConfirmAll": "Automatyczne potwierdzanie wszystkich akcji",
@@ -2078,6 +2397,10 @@
       "SOCIAL": {
         "hint": "Umiejętności społeczne odnoszą się do zdolności twojej postaci do interakcji z innymi ludźmi lub grupami.",
         "label": "Społeczne"
+      },
+      "TRADE": {
+        "hint": "Umiejętności rzemieślnicze odzwierciedlające zdolność twojej postaci do tworzenia przedmiotów lub wyposażenia.",
+        "label": "Handel"
       }
     },
     "LABELS": {
@@ -2293,7 +2616,11 @@
       "Soul": "Dusza",
       "SoulAdj": "Uduchowiony",
       "Storm": "Burza",
-      "StormAdj": "Naelektryzowany"
+      "StormAdj": "Naelektryzowany",
+      "Blight": "Zaraza",
+      "BlightAdj": "Dotknięty zarazą",
+      "Torment": "Udręka",
+      "TormentAdj": "Dręczenia"
     },
     "SHEET": {
       "Knowledge": "Wymagana wiedza"
@@ -2315,7 +2642,8 @@
       "IconicNoSlots": "Aktor {actor} nie ma żadnych wolnych miejsc na ikoniczne zaklęcia.",
       "IconicNotSatisfied": "Aktor {actor} nie spełnia wymagań dotyczących wiedzy niezbędnej do nauki ikonicznego zaklęcia {spell}.",
       "NotConfigured": "To ikoniczne zaklęcie nie zostało jeszcze w pełni skonfigurowane. Wymaga zdefiniowania wszystkich trzech składników zaklęcia.",
-      "SorcererNoIconic": "Jako {talent} nie możesz rzucać ikonicznych zaklęć."
+      "SorcererNoIconic": "Jako {talent} nie możesz rzucać ikonicznych zaklęć.",
+      "AuraRequiresCombat": "aurę można rzucić wyłącznie podczas walki"
     },
     "DamageType": "Typ obrażeń",
     "Iconic": "Zaklęcie ikoniczne",
@@ -2339,7 +2667,10 @@
       "PurchaseTitle": "Nabyty talent: {name}",
       "Remove": "<p>Usunąć talent <strong>{name}</strong>, przywracając 1 Punkt Talentu?</p>",
       "RemoveTitle": "Usuń talent: {name}",
-      "Reset": "Resetuj"
+      "Reset": "Resetuj",
+      "ShowTalents": "Pokaż talenty z kompendium",
+      "ShowSheet": "Pokaż kartę postaci",
+      "ToggleSearch": "Przełącz wyszukiwanie talentów"
     },
     "FIELDS": {
       "actions": {
@@ -2378,6 +2709,20 @@
         "label": "Zapewnione szkolenie",
         "rank.label": "Ranga szkolenia",
         "type.label": "Rodzaj szkolenia"
+      },
+      "keywords": {
+        "hint": "Style gry, dla których ten talent jest szczególnie przydatny, używane do wyszukiwania talentów w drzewie. Przypisz słowo kluczowe tylko wtedy, gdy talent jest wyraźnie cenniejszy dla postaci rozwijanej wokół tego stylu niż dla przeciętnej postaci.",
+        "label": "Słowa kluczowe"
+      },
+      "requirements": {
+        "training": {
+          "hint": "Rangi wyszkolenia, które postać musi już posiadać przed zakupem tego talentu.",
+          "label": "Wymagane wyszkolenie"
+        }
+      },
+      "spellcraft": {
+        "hint": "Zdobycie tego talentu zapewnia znajomość jednego składnika czaroznawstwa: runy, gestu lub fleksji.",
+        "label": "Składnik czaroznawstwa"
       }
     },
     "HOOKS": {
@@ -2385,7 +2730,7 @@
       "GroupCombat": "Tury walki",
       "GroupEquipment": "Przygotowanie wyposażenia",
       "GroupPreparation": "Przygotowanie danych aktora",
-      "GroupSpellcraft": "Przygotowanie czaroznastwa",
+      "GroupSpellcraft": "Przygotowanie czaroznawstwa",
       "Register": "Zarejestruj funkcję uchwytu"
     },
     "LABELS": {
@@ -2417,13 +2762,13 @@
       "Ranged": "Dystansowe",
       "Signature": "Popisowe",
       "Skill": "Umiejętność",
-      "Spell": "Czaroznastwo",
+      "Spell": "Czaroznawstwo",
       "Training": "Wytrenowanie",
       "Utility": "Użytkowe"
     },
     "RANKS": {
-      "Expert": "Ekspercki",
-      "Master": "Mistrzowski",
+      "Expert": "Ekspert",
+      "Master": "Mistrz",
       "Proficient": "Biegły",
       "Trained": "Wyszkolony",
       "Untrained": "Niewyszkolony"
@@ -2455,7 +2800,64 @@
     "Prerequisites": "Wymagania wstępne",
     "SignatureLimit": "Osiągnięto limit popisowych talentów",
     "SignatureNext": "Następny na poziomie {level}",
-    "Tier": "Stopień {tier}"
+    "Tier": "Stopień {tier}",
+    "FILTER": {
+      "Clear": "Wyczyść filtry",
+      "FIELDS": {
+        "ability": {
+          "label": "Atrybut"
+        },
+        "keywords": {
+          "label": "Słowa kluczowe"
+        },
+        "levels": {
+          "label": "Poziom"
+        },
+        "query": {
+          "label": "Przeszukiwanie"
+        },
+        "playstyle": {
+          "label": "Styl gry"
+        },
+        "training": {
+          "label": "Biegłość"
+        }
+      },
+      "Matches": "{talents} talentów w {nodes} węzłach",
+      "QueryPlaceholder": "Nazwa talentu lub akcji"
+    },
+    "KEYWORDS": {
+      "Defensive": "Obronny",
+      "HeavyArmor": "Ciężki pancerz",
+      "Initiative": "Inicjatywa",
+      "LightArmor": "Lekki pancerz",
+      "MediumArmor": "Średni pancerz",
+      "Melee": "Walka wręcz",
+      "Ranged": "Dystansowy",
+      "Rest": "Odpoczynek",
+      "Senses": "Zmysły",
+      "Spellcraft": "Czaroznawstwo",
+      "Toolbelt": "Pas podręczny",
+      "Unarmored": "Nieopancerzony",
+      "Utility": "Użytkowe"
+    },
+    "KEYWORD_GROUPS": {
+      "Armor": "Pancerz",
+      "Damage": "Obrażenia",
+      "Defense": "Obrona",
+      "FightingStyle": "Styl walki",
+      "Playstyle": "Styl gry",
+      "Resources": "Zasoby",
+      "Restoration": "Przywrócenie",
+      "SpellComponents": "Składniki zaklęć",
+      "Tactics": "Taktyka",
+      "TargetDefense": "Obrona przed atakiem",
+      "TargetResource": "Zasób docelowy",
+      "Time": "Czas",
+      "Toolbelt": "Pas podręczny",
+      "Weapons": "Bronie"
+    },
+    "TrainingGrant": "{training} +1"
   },
   "TAXONOMY": {
     "CATEGORIES": {
@@ -2492,7 +2894,9 @@
         "label": "Charakterystyka taksonomii",
         "spells.label": "Może rzucać zaklęcia",
         "temperature.hint": "Temperatura ciała stworzeń należących do tej taksonomii. Jeśli pole pozostanie puste, domyślnie zostanie przyjęta temperatura wybranej kategorii stworzeń.",
-        "temperature.label": "Temperatura ciała"
+        "temperature.label": "Temperatura ciała",
+        "blooded.hint": "Czy przedstawiciele tej taksonomii mają jakąś postać krwi. Domyślnie zależy to od wybranej kategorii stworzenia.",
+        "blooded.label": "Posiada krew"
       },
       "equipment": {
         "hint": "Skonfiguruj wyposażenie, które automatycznie posiadają stworzenia z tej taksonomii.",
@@ -2511,6 +2915,10 @@
         "stride": {
           "label": "Bieg",
           "tooltip": "Odległość ruchu za każdy wydany Punkt Akcji."
+        },
+        "heightRatio": {
+          "hint": "Wzrost tego stworzenia jako wielokrotność Rozmiaru. Wzrost to Rozmiar pomnożony przez ten współczynnik, zaokrąglony do najbliższej stopy.",
+          "label": "Współczynnik wzrostu"
         }
       },
       "resistances": {
@@ -2661,7 +3069,11 @@
       "skill": "Umiejętność Crucible"
     },
     "RegionBehavior": {
-      "crucible.hazard": "Zagrożenie Crucible"
+      "crucible.hazard": "Zagrożenie Crucible",
+      "crucible.action": "Akcja Crucible"
+    },
+    "ChatMessage": {
+      "rest": "Odpoczynek grupowy"
     }
   },
   "WALKTHROUGH": {
@@ -2683,12 +3095,14 @@
     "AbilityCannotIncrease": "Nie można dalej zwiększać tego Atrybutu.",
     "AbilityRequireAncestry": "Przed nabyciem dodatkowych Atrybutów należy przypisać Pochodzenie.",
     "CannotEquipActionCost": "Nie możesz wyposażyć się w broń, ponieważ nie masz dostępnych Punktów Akcji.",
-    "CannotEquipInCombat": "Aktor {act} nie może wyposażyć się ani zdjąć {item} podczas walki.",
+    "CannotEquipInCombat": "Aktor {actor} nie może wyposażyć ani zdjąć przedmiotu {item} podczas starcia bojowego.",
     "CannotEquipInvalidCategory": "Aktor {actor} nie może używać {item} w miejscu na wyposażenie {type}.",
     "CannotEquipSlotInUse": "Aktor {actor} nie może wyposażyć się w {item}, ponieważ miejsce na przedmiot typu {type} jest już zajęte.",
     "CannotEquipTaxonomy": "Aktor {actor} nie może wyposażyć się w {item}, ponieważ taksonomia \"{taxonomy}\" nie pozwala na używanie wyposażenia.",
     "NoParty": "Musisz mieć skonfigurowaną główną drużynę.",
-    "SkillRequireAncestryBackground": "Przed nabyciem rangi Umiejętności należy przypisać zarówno Pochodzenie, jak i Przeszłość."
+    "SkillRequireAncestryBackground": "Przed nabyciem rangi Umiejętności należy przypisać zarówno Pochodzenie, jak i Przeszłość.",
+    "TrainingCannotDecrease": "Nie możesz bardziej obniżyć tej biegłości.",
+    "TrainingCannotIncrease": "Nie możesz bardziej zwiększyć tej biegłości."
   },
   "WEAPON": {
     "CATEGORIES": {
@@ -2753,7 +3167,7 @@
       "NaturalTooltip": "Broń naturalna korzysta z treningu broni naturalnej, a nie z treningu z jej rzeczywistej kategorii. Broni naturalnej nie można upuścić.",
       "Oversized": "Nadwymiarowa",
       "OversizedTooltip": "Ten przedmiot jest zbyt duży lub nieporęczny, co uniemożliwia szybkie działanie. Podczas noszenia tego przedmiotu otrzymujesz +2 zguby do inicjatywy.",
-      "Parrying": "Odparowywanie",
+      "Parrying": "Parowanie",
       "ParryingTooltip": "Ta broń zapewnia premię do obrony Parowania.",
       "Reach": "Zasięgowa",
       "ReachTooltip": "Ta broń zapewnia większy niż normalnie zasięg skuteczny. Możesz wykonywać podstawowe uderzenie z dwukrotnie większej od normalnej odległości.",
@@ -2769,5 +3183,117 @@
       "Versatile": "Wszechstronna",
       "VersatileTooltip": "Broń tę można dzierżyć zarówno jedną, jak i dwiema rękami, przełączając się między sposobami trzymania bez ponoszenia kosztu punktów akcji. W alternatywnym uchwycie działa ona jak broń tego samego rodzaju: broń jednoręczna staje się większą bronią dwuręczną, a broń dwuręczna – mniejszą bronią jednoręczną."
     }
+  },
+  "EFFECT": {
+    "TABS": {
+      "damage": "Obrażenia"
+    }
+  },
+  "ENCOUNTER": {
+    "DIFFICULTIES": {
+      "Challenging": "Wymagające",
+      "Deadly": "Śmiertelne",
+      "Easy": "Łatwe",
+      "Hopeless": "Beznadziejne",
+      "Moderate": "Umiarkowane",
+      "Trivial": "Trywialne"
+    },
+    "AdversaryThreat": "Zagrożenie przeciwników",
+    "OngoingCombat": "Trwająca walka",
+    "PartyThreat": "Zagrożenie drużyny",
+    "Threat": "Zagrożenie {threat}",
+    "ThreatDifficulty": "Zagrożenie {threat} ({difficulty})"
+  },
+  "FOOTFALLS": {
+    "FIELDS": {
+      "material": {
+        "hint": "Materiał powierzchni, od którego zależy odgłos kroków.",
+        "label": "Materiał"
+      },
+      "materialVolume": {
+        "hint": "Materiał wypełnia cały zakres wysokości regionu, jak w zbiorniku wodnym, zamiast pokrywać wyłącznie jego powierzchnie.",
+        "label": "Materiał wypełnia objętość"
+      }
+    },
+    "Legend": "Odgłosy kroków",
+    "MATERIALS": {
+      "Grass": "Trawa",
+      "Ice": "Lód",
+      "Metal": "Metal",
+      "Snow": "Śnieg",
+      "Stone": "Kamień",
+      "Water": "Woda",
+      "Wood": "Drewno"
+    }
+  },
+  "TRAINING": {
+    "BREAKDOWN": {
+      "Bonus": "Premia",
+      "Cap": "Limit poziomu",
+      "Granted": "Przyznane",
+      "Increases": "Zwiększenia",
+      "Next": "Następna ranga ({rank})",
+      "Talents": "Talenty",
+      "Total": "Suma"
+    },
+    "LABELS": {
+      "alchemy": "Alchemia",
+      "arcana": "Arkany",
+      "armor": "Walka w pancerzu",
+      "armorShort": "Pancerz",
+      "athletics": "Atletyka",
+      "awareness": "Świadomość",
+      "cooking": "Gotowanie",
+      "deception": "Oszustwo",
+      "diplomacy": "Dyplomacja",
+      "elemental": "Czaroznawstwo żywiołów",
+      "elementalShort": "Żywiołowe",
+      "enchanting": "Zaklinanie",
+      "fletching": "Łuczarstwo",
+      "glyphweaving": "Glifotwórstwo",
+      "heavy": "Broń ciężka",
+      "heavyShort": "Ciężka",
+      "intimidation": "Zastraszanie",
+      "jewelcraft": "Szlifierstwo",
+      "light": "Broń lekka",
+      "lightShort": "Lekka",
+      "mechanical": "Broń mechaniczna",
+      "mechanicalShort": "Mechaniczna",
+      "medicine": "Medycyna",
+      "natural": "Broń naturalna",
+      "naturalShort": "Naturalny",
+      "performance": "Występy",
+      "physical": "Czaroznawstwo kinetyczne",
+      "physicalShort": "Kinetyczne",
+      "projectile": "Broń miotająca",
+      "projectileShort": "Miotana",
+      "science": "Nauka",
+      "shield": "Walka tarczą",
+      "shieldShort": "Tarcza",
+      "simpleShort": "Prosta",
+      "smithing": "Kowalstwo",
+      "society": "Społeczeństwo",
+      "spiritual": "Czaroznawstwo duchowe",
+      "spiritualShort": "Duchowe",
+      "stealth": "Skradanie",
+      "tailoring": "Krawiectwo",
+      "talisman": "Broń talizmaniczna",
+      "talismanShort": "Talizman",
+      "unarmed": "Walka bez broni",
+      "unarmedShort": "Nieuzbrojony",
+      "wilderness": "Dzicz"
+    },
+    "GROUPS": {
+      "Equipment": "Biegłości wyposażenia",
+      "Exploration": "Umiejętności eksploracyjne",
+      "Knowledge": "Umiejętności wiedzy",
+      "Social": "Umiejętności społeczne",
+      "Spell": "Biegłości czaroznawstwa",
+      "Trade": "Umiejętności rzemieślnicze",
+      "Weapon": "Biegłości broni"
+    },
+    "Decrease": "Odzyskaj punkt biegłości",
+    "Increase": "Przydziel punkt biegłości",
+    "PassiveTooltip": "Twój pasywny wynik tego wyszkolenia."
   }
 }

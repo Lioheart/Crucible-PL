@@ -67,10 +67,12 @@
                     "tokenName": "Baizaz",
                     "items": {
                         "Heavy Hide": {
-                            "name": "Heavy Hide"
+                            "name": "Heavy Hide",
+                            "description": {}
                         },
                         "Tusks": {
-                            "name": "Tusks"
+                            "name": "Tusks",
+                            "description": {}
                         },
                         "Tusk Charge": {
                             "name": "Tusk Charge",
@@ -102,10 +104,12 @@
                     "tokenName": "Huiana",
                     "items": {
                         "Bite": {
-                            "name": "Bite"
+                            "name": "Bite",
+                            "description": {}
                         },
                         "Fur": {
-                            "name": "Fur"
+                            "name": "Fur",
+                            "description": {}
                         },
                         "Pack Hunter": {
                             "name": "Pack Hunter",
@@ -479,7 +483,8 @@
                     "tokenName": "Skeletal Archer",
                     "items": {
                         "Deathly Armor": {
-                            "name": "Deathly Armor"
+                            "name": "Deathly Armor",
+                            "description": {}
                         },
                         "Shortbow": {
                             "name": "Shortbow",
@@ -536,7 +541,8 @@
                     "tokenName": "Skeletal Spearman",
                     "items": {
                         "Deathly Armor": {
-                            "name": "Deathly Armor"
+                            "name": "Deathly Armor",
+                            "description": {}
                         },
                         "Spear": {
                             "name": "Spear",
@@ -606,10 +612,12 @@
                     "tokenName": "Koy Rent",
                     "items": {
                         "Thick Fur": {
-                            "name": "Thick Fur"
+                            "name": "Thick Fur",
+                            "description": {}
                         },
                         "Rending Claw": {
-                            "name": "Rending Claw"
+                            "name": "Rending Claw",
+                            "description": {}
                         },
                         "Thick Skin": {
                             "name": "Thick Skin",
@@ -728,10 +736,12 @@
                     "tokenName": "Harbinger of Disease",
                     "items": {
                         "Pestilent Tongue": {
-                            "name": "Pestilent Tongue"
+                            "name": "Pestilent Tongue",
+                            "description": {}
                         },
                         "Claws": {
-                            "name": "Claws"
+                            "name": "Claws",
+                            "description": {}
                         },
                         "Void Chitin": {
                             "name": "Void Chitin",
@@ -801,7 +811,8 @@
                     "tokenName": "Harbinger of Fear",
                     "items": {
                         "Psychic Maw": {
-                            "name": "Psychic Maw"
+                            "name": "Psychic Maw",
+                            "description": {}
                         },
                         "Void Chitin": {
                             "name": "Void Chitin",
@@ -849,7 +860,8 @@
                     "tokenName": "Harbinger of Madness",
                     "items": {
                         "Inchoate Tendrils": {
-                            "name": "Inchoate Tendrils"
+                            "name": "Inchoate Tendrils",
+                            "description": {}
                         },
                         "Void Chitin": {
                             "name": "Void Chitin",
@@ -1077,6 +1089,15 @@
                                         "affixLuminous": {
                                             "name": "Activate Illumination",
                                             "description": "<p>You speak the command word and the @ref[item.name]{item} kindles into a steady otherworldly glow. The radius of bright light shed depends on the <strong>Tier</strong> of this prefix, with an additional radius of dim light extending an equal distance beyond.</p><ul><li><p><strong>Tier 1:</strong> 20 feet of bright light, 40 feet of dim light.</p></li><li><p><strong>Tier 2:</strong> 40 feet of bright light, 80 feet of dim light.</p></li><li><p><strong>Tier 3:</strong> 60 feet of bright light, 120 feet of dim light.</p></li></ul><p>The light persists until you dismiss the effect or remove the item.</p>"
+                                        },
+                                        "Activate Illumination": {
+                                            "name": "Activate Illumination",
+                                            "description": "<p>You speak the command word and the @ref[item.name]{item} kindles into a steady otherworldly glow. The radius of bright light shed depends on the <strong>Tier</strong> of this prefix, with an additional radius of dim light extending an equal distance beyond.</p><ul><li><p><strong>Tier 1:</strong> 20 feet of bright light, 40 feet of dim light.</p></li><li><p><strong>Tier 2:</strong> 40 feet of bright light, 80 feet of dim light.</p></li><li><p><strong>Tier 3:</strong> 60 feet of bright light, 120 feet of dim light.</p></li></ul><p>The light persists until you dismiss the effect or remove the item.</p>",
+                                            "effects": {
+                                                "Luminous": {
+                                                    "name": "Luminous"
+                                                }
+                                            }
                                         }
                                     }
                                 }
@@ -1095,6 +1116,10 @@
                                     "adjective": "Focusing",
                                     "actions": {
                                         "affixFocusing": {
+                                            "name": "Replenish Focus",
+                                            "description": "<p>In moments of duress you can withdraw an additional reserve of <strong>Focus</strong> from this item. The amount of Focus restored depends on the <strong>Tier</strong> of this prefix.</p><ul><li><p><strong>Tier 1:</strong> <strong>4 Focus</strong></p></li><li><p><strong>Tier 2:</strong> <strong>6 Focus</strong></p></li><li><p><strong>Tier 3:</strong> <strong>8 Focus</strong></p></li></ul>"
+                                        },
+                                        "Replenish Focus": {
                                             "name": "Replenish Focus",
                                             "description": "<p>In moments of duress you can withdraw an additional reserve of <strong>Focus</strong> from this item. The amount of Focus restored depends on the <strong>Tier</strong> of this prefix.</p><ul><li><p><strong>Tier 1:</strong> <strong>4 Focus</strong></p></li><li><p><strong>Tier 2:</strong> <strong>6 Focus</strong></p></li><li><p><strong>Tier 3:</strong> <strong>8 Focus</strong></p></li></ul>"
                                         }
@@ -2625,7 +2650,16 @@
                                         {
                                             "name": "Font of Life"
                                         }
-                                    ]
+                                    ],
+                                    "regionBehavior": {
+                                        "name": "Font of Life",
+                                        "system": {
+                                            "action": {
+                                                "name": "Font of Life",
+                                                "description": "<p>Whenever an ally first enters or starts their turn within <strong>20 feet</strong> of you, they regain @Rule[resource.health] equal to your @Rule[ability.wisdom] score.</p>"
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         },
@@ -2750,7 +2784,21 @@
                             "actions": {
                                 "Arm Steel-Jaw Trap": {
                                     "name": "Arm Steel-Jaw Trap",
-                                    "description": "<p>Setting the trap places a hazard that causes its effect if triggered. The area of the trap is a circle with a radius of 2 feet.</p><p>When triggered, the creature that set the trap makes a @Rule[skill.wilderness] skill attack against the @Rule[defense.reflex] defense of the creature which triggered it. If not resisted, it deals @Rule[damageType.piercing] damage and applies the @Condition[restrained] condition. The base damage dealt by the trap varies according to the quality of the trap.</p><ul><li><p><strong>Shoddy</strong> - 1 damage</p></li><li><p><strong>Standard</strong> - 2 damage</p></li><li><p><strong>Fine</strong> - 4 damage</p></li><li><p><strong>Superior</strong> - 8 damage</p></li><li><p><strong>Masterwork</strong> - 16 damage</p></li></ul>"
+                                    "description": "<p>Setting the trap places a hazard that causes its effect if triggered. The area of the trap is a circle with a radius of 2 feet.</p><p>When triggered, the creature that set the trap makes a @Rule[skill.wilderness] skill attack against the @Rule[defense.reflex] defense of the creature which triggered it. If not resisted, it deals @Rule[damageType.piercing] damage and applies the @Condition[restrained] condition. The base damage dealt by the trap varies according to the quality of the trap.</p><ul><li><p><strong>Shoddy</strong> - 1 damage</p></li><li><p><strong>Standard</strong> - 2 damage</p></li><li><p><strong>Fine</strong> - 4 damage</p></li><li><p><strong>Superior</strong> - 8 damage</p></li><li><p><strong>Masterwork</strong> - 16 damage</p></li></ul>",
+                                    "regionBehavior": {
+                                        "name": "Trigger Steel-Jaw Trap",
+                                        "system": {
+                                            "action": {
+                                                "name": "Trigger Steel-Jaw Trap",
+                                                "description": "<p>The creature that set the trap makes a @Rule[skill.wilderness] skill attack against the @Rule[defense.reflex] defense of the creature which triggered it. If not resisted, it deals @Rule[damageType.piercing] damage and applies the @Condition[restrained] condition.</p>",
+                                                "effects": {
+                                                    "0": {
+                                                        "name": "Steel-Jaw Trap"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         },

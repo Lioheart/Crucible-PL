@@ -1053,7 +1053,16 @@
                         {
                             "name": "Font of Life"
                         }
-                    ]
+                    ],
+                    "regionBehavior": {
+                        "name": "Font of Life",
+                        "system": {
+                            "action": {
+                                "name": "Font of Life",
+                                "description": "<p>Whenever an ally first enters or starts their turn within <strong>20 feet</strong> of you, they regain @Rule[resource.health] equal to your @Rule[ability.wisdom] score.</p>"
+                            }
+                        }
+                    }
                 }
             }
         },

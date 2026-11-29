@@ -84,7 +84,7 @@
             "actions": {
                 "Cloud of Dust": {
                     "name": "Chmura pyłu",
-                    "description": "<p>Stworzenie wznieca chmurę pyłu w promieniu 15 stóp, wykonując nieszkodliwy atak, którego siła zależy od zręczności i jest porównywana z obroną na wytrzymałość celów. W przypadku trafienia cele są oślepione na 1 turę.</p>",
+                    "description": "<p>Stworzenie wznieca chmurę pyłu w impulsie o promieniu 15 stóp, wykonując nieszkodliwy atak oparty na Zręczności przeciwko Wytrwałości celów. Trafione cele są oślepione na 1 turę.</p>",
                     "effects": [
                         {
                             "name": "Chmura pyłu"
@@ -99,7 +99,7 @@
             "actions": {
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>Stworzenie próbuje wycisnąć życie ze swojej ofiary. Wykonuje osłabiony atak atletyczny na swoją ofiarę; w przypadku trafienia ofiara otrzymuje stan <strong>@Condition[restrained]</strong> i zaczyna się <strong>dusić</strong>, pozostając w ten sposób unieruchomiona. Uchwyt ten można przełamać poprzez atak atletyczny ofiary lub innego stworzenia znajdującego się w zasięgu walki, wymierzony w wytrzymałość stworzenia.</p>",
+                    "description": "<p>Stworzenie próbuje wycisnąć życie ze swojej ofiary. Wykonuje osłabiony atak Atletyką na swoją ofiarę; w przypadku trafienia ofiara otrzymuje stan <strong>@Condition[restrained]</strong> i zaczyna się <strong>dusić</strong>, pozostając w ten sposób unieruchomiona. Uchwyt ten można przełamać poprzez atak Atletyką ofiary lub innego stworzenia znajdującego się w zasięgu walki, wymierzony w Wytrwałość stworzenia.</p>",
                     "effects": [
                         {
                             "name": "Zaciskanie"
@@ -129,7 +129,7 @@
             "actions": {
                 "Diseasing Proboscis": {
                     "name": "Trąbka choroby",
-                    "description": "<p>Stworzenie atakuje cel, a w przypadku trafienia nakłada na niego stan <strong>@Condition[diseased]</strong>. Stan ten utrzymuje się do momentu, gdy cel wykona akcji <strong>Odpoczynku</strong> lub <strong>Odzyskiwania</strong>.</p>",
+                    "description": "<p>Stworzenie atakuje cel, a w przypadku trafienia nakłada na niego stan <strong>@Condition[diseased]</strong>. Stan ten utrzymuje się do momentu, gdy cel wykona akcję <strong>Odpoczynek</strong> lub <strong>Odzyskiwanie</strong>.</p>",
                     "effects": [
                         {
                             "name": "Trąbka choroby"
@@ -148,7 +148,7 @@
             "actions": {
                 "Drone": {
                     "name": "Brzęczenie",
-                    "description": "<p>Stworzenie wydaje długi, buczący dźwięk, atakując <strong>wolę</strong> wszystkich, którzy słyszą go w promieniu <strong>20 stóp</strong>. W przypadku trafienia atak zadaje <strong>psychiczne obrażenia</strong> morale i powoduje stan <strong>@Condition[disoriented]</strong> na 3 tury.</p>",
+                    "description": "<p>Stworzenie wydaje długi, buczący dźwięk, atakując <strong>Wolę</strong> wszystkich, którzy słyszą go w promieniu <strong>20 stóp</strong>. W przypadku trafienia atak zadaje <strong>psychiczne obrażenia</strong> morale i powoduje stan <strong>@Condition[disoriented]</strong> na 3 tury.</p>",
                     "effects": [
                         {
                             "name": "Brzęczenie"
@@ -171,7 +171,7 @@
             "actions": {
                 "Flame Breath": {
                     "name": "Ogniste zionięcie",
-                    "description": "<p>Smok zionie ogniem w kształcie stożka o promieniu 20 stóp.</p><p>W przypadku <strong>trafienia krytycznego</strong>atak ten powoduje stan <strong>@Condition[burning]</strong> trwający <strong>3 tury</strong>.</p>",
+                    "description": "<p>Smok zionie ogniem w kształcie stożka o promieniu 20 stóp.</p><p>W przypadku <strong>trafienia krytycznego</strong> atak ten powoduje stan <strong>@Condition[burning]</strong> trwający <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Ogniste zionięcie"
@@ -391,7 +391,7 @@
             "actions": {
                 "Petrifying Bite": {
                     "name": "Paraliżujące ugryzienie",
-                    "description": "<p>Kuroliszek atakuje cel. W przypadku trafienia krytycznego cel zostaje sparaliżowany na 24 godziny, zyskując stany <strong>@Condition[incapacitated]</strong> oraz <strong>@Condition[invulnerable]</strong>. Paraliż kończy się również w przypadku śmierci Kuroliszka.</p>",
+                    "description": "<p>Kuroliszek gryzie cel. Przy trafieniu krytycznym cel zostaje spetryfikowany na 24 godziny i otrzymuje stany <strong>@Condition[incapacitated]</strong> i <strong>@Condition[invulnerable]</strong>. Petryfikacja kończy się także po śmierci kuroliszka.</p>",
                     "effects": [
                         {
                             "name": "Petrifikacja"
@@ -436,7 +436,7 @@
             "actions": {
                 "Poison Breath": {
                     "name": "Trujące zionięcie",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wydziela toksyczne wyziewy w promieniu 10 stóp, atakując <strong>Wytrzymałość</strong> każdego celu w tym obszarze i zadając <strong>trujące</strong> obrażenia.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak powoduje stan @Condition[poisoned] na <strong>3 tury</strong>.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wydziela toksyczne wyziewy w wachlarzu o zasięgu 10 stóp, atakując <strong>Wytrwałość</strong> każdego celu w tym obszarze i zadając <strong>trujące</strong> obrażenia.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak powoduje stan @Condition[poisoned] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Trujące zionięcie"
@@ -451,7 +451,7 @@
             "actions": {
                 "Poison Cloud": {
                     "name": "Chmura trucizny",
-                    "description": "<p>Stworzenie wykonuje atak na <strong>wytrzymałość</strong> przeciwko <strong>Wytrwałości</strong> każdego stworzenia w promieniu 5 stóp. Atak ten jest nieszkodliwy, ale w przypadku trafienia powoduje stan @Condition[poisoned] na 3 tury.</p>",
+                    "description": "<p>Stworzenie wykonuje atak skalujący się z <strong>Wytrzymałością</strong> przeciwko <strong>Wytrwałości</strong> każdego stworzenia w promieniu 5 stóp. Atak ten jest nieszkodliwy, ale w przypadku trafienia powoduje stan @Condition[poisoned] na 3 tury.</p>",
                     "effects": [
                         {
                             "name": "Chmura trucizny"
@@ -561,7 +561,7 @@
         },
         "Slowing Breath": {
             "name": "Spowalniające zionięcie",
-            "description": "<p>Smok zionie gazem w promieniu 10 stóp, powodując, że cel jest <strong>@Condition[slowed]</strong>. </p>",
+            "description": "<p>Smok zionie gazem w promieniu 10 stóp, nakładając na cele stan <strong>@Condition[slowed]</strong>.</p>",
             "actions": {
                 "Slowing Breath": {
                     "name": "Spowalniające zionięcie",
@@ -595,7 +595,7 @@
             "actions": {
                 "Spores": {
                     "name": "Zarodniki",
-                    "description": "<p>Stworzenie wykonuje <strong>Osłabiony</strong> atak o sile proporcjonalnej do <strong>Wytrzymałości</strong> wszystkich stworzeń znajdujących się w <strong>promieniu 15 stóp</strong>, który celuje w <strong>Wytrzymałość</strong> i w przypadku trafienia powoduje stan <strong>@Condition[poisoned]</strong> na 3 tury.</p>",
+                    "description": "<p>Stworzenie wykonuje <strong>Osłabiony</strong> atak skalujący się z jego <strong>Wytrzymałością</strong> przeciwko <strong>Wytrwałości</strong> wszystkich stworzeń w <strong>Impulsie o zasięgu 15 stóp</strong>. Przy trafieniu cel otrzymuje stan <strong>@Condition[poisoned]</strong> na 3 tury.</p>",
                     "effects": [
                         {
                             "name": "Zarodniki"
@@ -620,7 +620,7 @@
             "actions": {
                 "Steam Breath": {
                     "name": "Parowe zionięcie",
-                    "description": "<p>Stworzenie zionie gorącym powietrzem w promieniu 20 stóp.</p><p>W przypadku <strong>trafienia krytycznego</strong>atak ten powoduje stan <strong>@Condition[burning]</strong> trwający <strong>3 tury</strong>.</p>",
+                    "description": "<p>Stworzenie zionie gorącym powietrzem w promieniu 20 stóp.</p><p>W przypadku <strong>trafienia krytycznego</strong> atak ten powoduje stan <strong>@Condition[burning]</strong> trwający <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Parowe zionięcie"
@@ -635,7 +635,7 @@
             "actions": {
                 "Stunning Screech": {
                     "name": "Oszałamiający skowyt",
-                    "description": "<p>Stworzenie wykonuje nieszkodliwy atak na <strong>wytrzymałość</strong> przeciwko <strong>woli</strong> każdego stworzenia w promieniu 10 stóp, które je słyszy. Każde trafione stworzenie otrzymuje stan <strong>@Condition[stunned]</strong> na 1 turę.</p>",
+                    "description": "<p>Stworzenie wykonuje nieszkodliwy atak skalujący się z <strong>Wytrzymałością</strong> przeciwko <strong>Woli</strong> każdego stworzenia w promieniu 10 stóp, które je słyszy. Każde trafione stworzenie otrzymuje stan <strong>@Condition[stunned]</strong> na 1 turę.</p>",
                     "effects": [
                         {
                             "name": "Oszałamiający skowyt"

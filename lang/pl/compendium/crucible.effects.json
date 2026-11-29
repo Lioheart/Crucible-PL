@@ -62,7 +62,7 @@
             "description": "<p>Stworzenie z efektem @Condition[shocked] otrzymuje <strong>Elektryczne</strong> obrażenia do @Rule[resource.morale] na początku każdej tury.</p>"
         },
         "Suffocating": {
-            "name": "Duszony",
+            "name": "Duszący się",
             "description": "<p>Stworzenie z efektem @Condition[suffocating] otrzymuje obrażenia od <strong>Pustki</strong> zarówno do @Rule[resource.wounds]{Ran}, jak i @Rule[resource.madness]{Obłędu} na początku każdej tury, co odzwierciedla fizyczny uraz płuc oraz panikę spowodowaną brakiem powietrza do oddychania. Podczas trwania efektu Duszenia stworzenie znajduje się również w stanie @Condition[silenced].</p>"
         }
     },

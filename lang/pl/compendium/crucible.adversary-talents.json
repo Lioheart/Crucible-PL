@@ -8,7 +8,7 @@
         "Biological": "Biologiczny",
         "Construct": "Konstrukt",
         "Communication": "Komunikacja",
-        "Undead": "Nieumarły",
+        "Undead": "Nieumarli",
         "Beast": "Bestia",
         "Critical Hits": "Krytyczne trafienia",
         "Strikes": "Uderzenia",
@@ -19,7 +19,10 @@
         "Death": "Śmierć",
         "Breath": "Zionięcie",
         "Senses": "Zmysły",
-        "Companion": "Towarzysz"
+        "Companion": "Towarzysz",
+        "Charge": "Szarża",
+        "Claws": "Pazury",
+        "Tail": "Ogon"
     },
     "entries": {
         "Acid Absorption": {
@@ -66,7 +69,7 @@
         },
         "Aqueous Camouflage": {
             "name": "Kamuflaż wodny",
-            "description": "<p>Gdy @ref[actor.name]{ta istota} jest całkowicie zanurzona w wodzie lub innym płynie, otrzymuje @Rule[dice.boon]{+2 Korzyści} do testów @Rule[skill.stealth]{Skradania się}.</p>"
+            "description": "<p>Gdy @ref[actor.name]{ta istota} jest całkowicie zanurzona w wodzie lub innym płynie, otrzymuje @Rule[dice.boon]{+2 Korzyści} do testów @Rule[skill.stealth]{Skradania}.</p>"
         },
         "Aqueous Transmission": {
             "name": "Transmisja wodna",
@@ -324,7 +327,7 @@
                 },
                 "Regurgitate": {
                     "name": "Zwracanie",
-                    "description": "<p>Wypluwasz wszystkie stworzenia uwięzione w twoich woreczkach trawiennych, uwalniając je do przestrzeni wokół ciebie i znosząc stany @Condition[restrained] oraz @Condition[corroding] nałożone przez twoje woreczki.</p>"
+                    "description": "<p>Wydalasz wszystkie stworzenia przetrzymywane w workach trawiennych. Wracają do przestrzeni wokół ciebie, a wywołane przez worki stany @Condition[restrained] i @Condition[corroding] ustępują.</p>"
                 }
             }
         },
@@ -391,7 +394,7 @@
         },
         "Elusive Flight": {
             "name": "Nieuchwytny lot",
-            "description": "<p>@ref[actor.name]{Stworzenie} jest szczególnie nieuchwytne podczas lotu, potrafiące wlatywać i wylatywać z walki bez wywoływania akcji @Action[default reactiveStrike]. Może być @Rule[movement.engagement]{Zaangażowane}, jeśli obiekt wyląduje na ziemi, a takie ataki można zastosować, jeśli spróbuje ponownie wzbić się w powietrze.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} jest szczególnie nieuchwytne w locie. Może wlatywać w obszar walki i go opuszczać, nie prowokując akcji @Action[default reactiveStrike]. Gdy wyląduje, może zostać objęte @Rule[movement.engagement]{zaangażowaniem}. Jeśli ponownie wzbije się w powietrze, może sprowokować taki atak.</p>"
         },
         "Ensnare": {
             "name": "Zwabianie",
@@ -479,7 +482,7 @@
         },
         "Glider": {
             "name": "Szybowanie",
-            "description": "<p>@ref[actor.name]{Stworzenie} kontroluje swoje opadanie podczas upadku. O ile nie jest @Condition[incapacitated] ani @Condition[restrained], upadek zamienia się w <strong>szybowanie</strong>: ruch w dół w trybie <strong>Lotu</strong> zamiast uderzenia o podłoże, bez ponoszenia obrażeń od upadku.</p><p>Podczas szybowania @Rule[movement.stride] stworzenia podwaja się i otrzymuje ono @Rule[movement.freeMovement]{darmowy ruch}, dzięki czemu zawsze może szybować przynajmniej na niewielką odległość. Jego szybowanie musi przebiegać w dół, a miejsce, w którym ruch się kończy, jest miejscem, w którym zatrzymuje się; jeśli kończy szybowanie wciąż w powietrzu, zyskuje stan @Condition[flying].</p>",
+            "description": "<p>@ref[actor.name]{Stworzenie} kontroluje swoje opadanie podczas upadku. O ile nie jest @Condition[incapacitated] ani @Condition[restrained], upadek zamienia się w <strong>szybowanie</strong>: ruch w dół w trybie <strong>Lotu</strong> zamiast uderzenia o podłoże, bez ponoszenia obrażeń od upadku.</p><p>Podczas szybowania @Rule[movement.stride] stworzenia podwaja się i otrzymuje ono @Rule[movement.freeMovement]{swobodny ruch}, dzięki czemu zawsze może szybować przynajmniej na niewielką odległość. Jego szybowanie musi przebiegać w dół, a miejsce, w którym ruch się kończy, jest miejscem, w którym zatrzymuje się; jeśli kończy szybowanie wciąż w powietrzu, zyskuje stan @Condition[flying].</p>",
             "actions": {
                 "Glide": {
                     "name": "Szybowanie",
@@ -786,7 +789,7 @@
             "actions": {
                 "Rake": {
                     "name": "Rozszarpywanie",
-                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje błyskawicznie pazurami lub szponami.</p><p>Jeśli co najmniej jeden atak zakończy się @Rule[dice.criticalSuccess]{Sukcesem}, powoduje to wystąpienie stanu @Condition[bleeding] trwającego <strong>2 rundy</strong>.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje błyskawicznie pazurami lub szponami.</p><p>Jeśli co najmniej jeden atak zakończy się @Rule[dice.criticalSuccess]{krytycznym sukcesem}, powoduje to wystąpienie stanu @Condition[bleeding] trwającego <strong>2 rundy</strong>.</p>",
                     "effects": [
                         {
                             "name": "Rozszarpywanie"
@@ -932,7 +935,7 @@
         },
         "Sunlight Weakness": {
             "name": "Podatność na światło słoneczne",
-            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+            "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje @Rule[dice.bane]{+2 Zguby} do wszystkich akcji. </p><p>Ta mechanika jest obsługiwana przez <strong>Aktywny efekt</strong>, który można łatwo przełączać w odpowiednich okolicznościach.</p>",
             "effects": [
                 {
                     "name": "Podatność na światło słoneczne",
@@ -961,7 +964,7 @@
                 },
                 "Regurgitate": {
                     "name": "Zwracanie",
-                    "description": "<p>Wypluwasz wszystkie stworzenia, które połknąłeś, przywracając je do przestrzeni wokół ciebie i znosząc stany @Condition[blinded] oraz @Condition[restrained] nałożone przez twoje gardło.</p>"
+                    "description": "<p>Wypluwasz wszystkie połknięte stworzenia. Wracają do przestrzeni wokół ciebie, a wywołane przez twoją gardziel stany @Condition[blinded] i @Condition[restrained] ustępują.</p>"
                 }
             }
         },
@@ -1097,7 +1100,7 @@
             "actions": {
                 "Vine Lash": {
                     "name": "Smagnięcie pnączem",
-                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje kolczastymi pnączami, tworząc rozległy <strong>Wachlarz</strong> o zasięgu 20 stóp, który uderza wszystkie stworzenia znajdujące się w zasięgu. W przypadku @Rule[dice.criticalSuccess]{Sukcesu} trafione cele otrzymują stan @Condition[staggered] do końca swojej następnej tury.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje kolczastymi pnączami, tworząc rozległy <strong>Wachlarz</strong> o zasięgu 20 stóp, który uderza wszystkie stworzenia znajdujące się w zasięgu. W przypadku @Rule[dice.criticalSuccess]{krytycznego sukcesu} trafione cele otrzymują stan @Condition[staggered] do końca swojej następnej tury.</p>",
                     "effects": [
                         {
                             "name": "Smagnięcie pnączem"
@@ -1117,6 +1120,21 @@
                 "Web Spinner": {
                     "name": "Przędnik",
                     "description": "<p>Stworzenie może poświęcić 10 minut na utkanie nowej części sieci, która pokrywa obszar o powierzchni 5 stóp.</p>"
+                }
+            }
+        },
+        "Raking Talons": {
+            "name": "Drapieżne szpony",
+            "description": "<p>@ref[actor.name]{Stworzenie} atakuje szybko swoimi szponami, zadając wiele ciosów pojedynczemu celowi.</p>",
+            "actions": {
+                "Raking Talons": {
+                    "name": "Drapieżne szpony",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje szybko oboma szponami.</p><p>Jeśli co najmniej jeden atak zakończy się <strong>Krytycznym Sukcesem</strong>, powoduje on stan @Condition[bleeding] trwający <strong>2 rundy</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Drapieżne szpony"
+                        }
+                    ]
                 }
             }
         }

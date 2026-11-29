@@ -932,7 +932,7 @@
         },
         "Sunlight Weakness": {
             "name": "Sunlight Weakness",
-            "description": "<p>The creature suffers banes to all actions when exposed to sunlight.</p>",
+            "description": "<p>While in sunlight, the @ref[actor.name]{creature} suffers @Rule[dice.bane]{+2 Banes} to all actions. </p><p>This mechanic is handled through an <strong>Active Effect</strong> that is easily toggled when applicable.</p>",
             "effects": [
                 {
                     "name": "Sunlight Weakness",

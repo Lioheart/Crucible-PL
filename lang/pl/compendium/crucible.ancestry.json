@@ -53,7 +53,7 @@
             "actions": {
                 "Perfect Precision": {
                     "name": "Idealna precyzja",
-                    "description": "<p>Wykorzystujesz @Rule[resource.heroism], by zadać cios z nieskazitelną precyzją. Do końca swojej tury twój @UUID[Compendium.crucible.rules.JournalEntry.QhZgmBrdLAGwYy5c.JournalEntryPage.lZfPVvBSsCEqlte4#critical-hits-and-misses]{Próg krytycznego sukcesu} zostaje zmniejszony o <strong>3</strong>.</p>",
+                    "description": "<p>Wykorzystujesz @Rule[resource.heroism], by zadać cios z nieskazitelną precyzją. Do końca swojej tury twój @UUID[Compendium.crucible.rules.JournalEntry.QhZgmBrdLAGwYy5c.JournalEntryPage.lZfPVvBSsCEqlte4#trafienia-i-pudla-krytyczne]{Próg krytycznego sukcesu} zostaje zmniejszony o <strong>3</strong>.</p>",
                     "effects": [
                         {
                             "name": "Idealna precyzja"
@@ -152,6 +152,18 @@
                     ]
                 }
             }
+        },
+        "Dwarven": {
+            "name": "Krasnolud",
+            "description": "<p>Podobnie jak twoi rodzice przed tobą, urodziłeś się z niezłomną wytrzymałością krasnoludów. Twoja krępa budowa ciała i krzepka sylwetka są cechami charakterystycznymi dla ludu zrodzonego z ziemi i kamienia. Odziedziczyłeś fizyczną wytrzymałość, ponieważ w twojej piersi bije serce z kamienia.</p>"
+        },
+        "Elvish": {
+            "name": "Elf",
+            "description": "<p>Pełen wdzięku w ruchach i szybki w myśleniu, urodziłeś się jako długowieczny elf. Twoja smukła i zwinna sylwetka oraz wyrzeźbione rysy twarzy są cechami odziedziczonymi po ludziach, dla których elegancja jest sposobem na życie. Twoja skłonność do szybkiego myślenia i precyzyjnych ruchów jest wynikiem ewolucji trwającej setki lat tradycji.</p>"
+        },
+        "Orcish": {
+            "name": "Ork",
+            "description": "<p>Twoje narodziny były naznaczone gwiazdami i tradycjami dumnego i wytrwałego ludu. Twoje wysokie i dobrze zbudowane ciało oraz naturalna skłonność do wytrzymałości mają swoje źródło wśród ludu narażonego na nieustanną walkę z surowym klimatem północy. Twój lud znany jest przede wszystkim ze swojej siły i odporności.</p>"
         }
     },
     "mapping": {

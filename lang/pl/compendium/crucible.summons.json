@@ -3,7 +3,8 @@
     "folders": {
         "Talents": "Talenty",
         "Gesture: Create": "Gest: Tworzenie",
-        "Gesture: Conjure": "Gest: Wywołanie"
+        "Gesture: Conjure": "Gest: Wywołanie",
+        "Beastmaster": "Władca bestii"
     },
     "entries": {
         "Acid Absorption": {
@@ -15,7 +16,7 @@
         "Ancestral Guardian": {
             "name": "Strażnik przodków",
             "biography": {
-                "public": "<p>Strażnik Przodków to nie tyle istota, co raczej obecność: zgromadzone duchy tych, którzy odeszli, przywołane do świata przez @UUID[Compendium.crucible.talent.Item.warden0000000000]{Strażnika} za pośrednictwem Gaju Przodków. Nie da się nim kierować ani go przekonać, a ponadto nie jest zdolny do mowy. Po prostu czuwa nad żywymi tak długo, jak trwa komunia Strażnika. </p>",
+                "public": "<p>Strażnik Przodków to nie tyle istota, co raczej obecność: zgromadzone duchy tych, którzy odeszli, przywołane do świata przez @UUID[Compendium.crucible.talent.Item.warden0000000000]{Opiekuna} za pośrednictwem Gaju Przodków. Nie da się nim kierować ani go przekonać, a ponadto nie jest zdolny do mowy. Po prostu czuwa nad żywymi tak długo, jak trwa komunia Strażnika. </p>",
                 "appearance": "<p>Przezroczysta postać utkana z płynnie zmieniających się kawałków kory, liści i korzeni, rozświetlona od wewnątrz delikatną zieloną poświatą. Nie ma stałego kształtu, dryfuje między sylwetkami przodków, których pamięć jest już tylko mglistym wspomnieniem, i nie rzuca ani cienia, ani nie obciąża ziemi, której strzeże.</p>"
             },
             "items": {
@@ -41,7 +42,7 @@
             "actions": {
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
-                    "description": "<p>@ref[name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                    "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
                 }
             }
         },
@@ -61,11 +62,18 @@
                     "name": "Pancerz żywiołów"
                 },
                 "Earthen Claw": {
-                    "name": "Ziemski pazur"
+                    "name": "Ziemski pazur",
+                    "description": {}
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
-                    "description": "Opanowujesz Rune Ziemi, co pozwala ci kontrolować siły tektoniczne i korozyjne."
+                    "description": "Opanowujesz Rune Ziemi, co pozwala ci kontrolować siły tektoniczne i korozyjne.",
+                    "actions": {
+                        "Mould": {
+                            "name": "Formowanie",
+                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Gesture: Ray": {
                     "name": "Gest: Promień",
@@ -82,6 +90,22 @@
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Caustic Limb": {
+                    "name": "Żrąca kończyna",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
+                    }
+                },
+                "Stone Skin": {
+                    "name": "Kamienna skóra",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -98,7 +122,13 @@
             "items": {
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
-                    "description": "<p>Siła uporządkowana żywiołu ziemi, odpowiedzialna za materię fizyczną. Runa Ziemi rządzi zdrowiem i sprawami związanymi z rozwojem biologicznym. Jej przeciwieństwem jest chaotyczna runa Burzy.</p>\n<p>Runa Ziemi skaluje się przy użyciu <strong>Mądrości</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>kwasowe</strong> obrażenia <strong>Zdrowiu</strong>.</p>"
+                    "description": "<p>Siła uporządkowana żywiołu ziemi, odpowiedzialna za materię fizyczną. Runa Ziemi rządzi zdrowiem i sprawami związanymi z rozwojem biologicznym. Jej przeciwieństwem jest chaotyczna runa Burzy.</p>\n<p>Runa Ziemi skaluje się przy użyciu <strong>Mądrości</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>kwasowe</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "actions": {
+                        "Mould": {
+                            "name": "Formowanie",
+                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Acid Absorption": {
                     "name": "Absorpcja kwasu",
@@ -109,7 +139,8 @@
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
                 },
                 "Earthen Claw": {
-                    "name": "Ziemski pazur"
+                    "name": "Ziemski pazur",
+                    "description": {}
                 },
                 "Elemental Armor": {
                     "name": "Pancerz żywiołów"
@@ -117,6 +148,22 @@
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
                     "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Caustic Limb": {
+                    "name": "Żrąca kończyna",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
+                    }
+                },
+                "Stone Skin": {
+                    "name": "Kamienna skóra",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -151,17 +198,25 @@
             "items": {
                 "Rune: Flame": {
                     "name": "Runa: Płomień",
-                    "description": "Nauczyłeś się Runy Płomienia, pozwalającej ci splatać tajemny żywioł ognia."
+                    "description": "Nauczyłeś się Runy Płomienia, pozwalającej ci splatać tajemny żywioł ognia.",
+                    "actions": {
+                        "Enkindle": {
+                            "name": "Rozpalanie",
+                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
                     "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
                 },
                 "Flame Claw": {
-                    "name": "Płomienny pazur"
+                    "name": "Płomienny pazur",
+                    "description": {}
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Fire Absorption": {
                     "name": "Absorpcja ognia",
@@ -170,6 +225,10 @@
                 "False Appearance": {
                     "name": "Fałszywy wygląd",
                     "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -186,7 +245,13 @@
             "items": {
                 "Rune: Flame": {
                     "name": "Runa: Płomień",
-                    "description": "<p>Chaotyczna siła żywiołowej energii cieplnej. Runa Płomienia rządzi ogniem i ciepłem. Jej przeciwieństwem jest uporządkowana runa Mrozu.</p>\n<p>Runa Płomienia skaluje się w oparciu o <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>ogniste</strong> obrażenia <strong>Zdrowiu</strong>.</p>"
+                    "description": "<p>Chaotyczna siła żywiołowej energii cieplnej. Runa Płomienia rządzi ogniem i ciepłem. Jej przeciwieństwem jest uporządkowana runa Mrozu.</p>\n<p>Runa Płomienia skaluje się w oparciu o <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>ogniste</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "actions": {
+                        "Enkindle": {
+                            "name": "Rozpalanie",
+                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Fire Absorption": {
                     "name": "Absorpcja ognia",
@@ -197,14 +262,20 @@
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Flame Claw": {
-                    "name": "Płomienny pazur"
+                    "name": "Płomienny pazur",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
                     "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -223,14 +294,22 @@
             "name": "Duch mrozu",
             "items": {
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Icy Claw": {
-                    "name": "Lodowy pazur"
+                    "name": "Lodowy pazur",
+                    "description": {}
                 },
                 "Rune: Frost": {
                     "name": "Runa: Mróz",
-                    "description": "Nauczyłeś się Runy Mrozu, która pozwala ci kierować magicznym żywiołem lodu."
+                    "description": "Nauczyłeś się Runy Mrozu, która pozwala ci kierować magicznym żywiołem lodu.",
+                    "actions": {
+                        "Condense": {
+                            "name": "Kondensacja",
+                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                        }
+                    }
                 },
                 "Gesture: Influence": {
                     "name": "Gest: Wpływ",
@@ -246,11 +325,11 @@
                 },
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
-                    "description": "<p>@ref[name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
+                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
                     "actions": {
                         "Aqueous Transmission": {
                             "name": "Transmisja wodna",
-                            "description": "<p>@ref[name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
                         }
                     }
                 },
@@ -261,6 +340,10 @@
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -270,7 +353,8 @@
             "taxonomy": {
                 "name": "Żywiołak mrozu",
                 "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
-            }
+            },
+            "tokenName": "Twór mrozu"
         },
         "Frost Visitor": {
             "name": "Przybysz mrozu",
@@ -285,15 +369,21 @@
                 },
                 "Rune: Frost": {
                     "name": "Runa: Mróz",
-                    "description": "<p>Uporządkowana siła elementarnej energii cieplnej. Runa Mrozu rządzi źródłami lodu i zimna. Jej przeciwieństwem jest chaotyczna runa Płomienia.</p>\n<p>Runa Mrozu wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrzymałość</strong> i zadaje <strong>Obrażenia od zimna</strong> do <strong>Zdrowia</strong>.</p>"
+                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny oraz zmieniać ich stan skupienia między ciekłym a stałym.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje <strong>Obrażenia od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
+                    "actions": {
+                        "Condense": {
+                            "name": "Kondensacja",
+                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                        }
+                    }
                 },
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
-                    "description": "<p>@ref[name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
+                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
                     "actions": {
                         "Aqueous Transmission": {
                             "name": "Transmisja wodna",
-                            "description": "<p>@ref[name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
                         }
                     }
                 },
@@ -302,14 +392,20 @@
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Frost Claw": {
-                    "name": "Mroźny pazur"
+                    "name": "Mroźny pazur",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
                     "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -343,14 +439,22 @@
             "name": "Twór śmierci",
             "items": {
                 "Deathly Armor": {
-                    "name": "Pancerz śmierci"
+                    "name": "Pancerz śmierci",
+                    "description": {}
                 },
                 "Bony Claws": {
-                    "name": "Kościste pazury"
+                    "name": "Kościste pazury",
+                    "description": {}
                 },
                 "Rune: Death": {
                     "name": "Runa: Śmierć",
-                    "description": "Uczysz się Runy Śmierci, która pozwala ci manipulować nieświętą mocą."
+                    "description": "Uczysz się Runy Śmierci, która pozwala ci manipulować nieświętą mocą.",
+                    "actions": {
+                        "Ennervate": {
+                            "name": "Osłabianie",
+                            "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
+                        }
+                    }
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
@@ -359,6 +463,10 @@
                 "False Appearance": {
                     "name": "Fałszywy wygląd",
                     "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -371,28 +479,60 @@
             }
         },
         "Rune: Death": {
-            "name": "Runa: Śmierć"
+            "name": "Runa: Śmierć",
+            "actions": {
+                "Ennervate": {
+                    "name": "Osłabianie",
+                    "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
+                }
+            }
         },
         "Rune: Earth": {
-            "name": "Runa: Ziemia"
+            "name": "Runa: Ziemia",
+            "actions": {
+                "Mould": {
+                    "name": "Formowanie",
+                    "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                }
+            }
         },
         "Rune: Flame": {
-            "name": "Runa: Płomień"
+            "name": "Runa: Płomień",
+            "actions": {
+                "Enkindle": {
+                    "name": "Rozpalanie",
+                    "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                }
+            }
         },
         "Rune: Frost": {
-            "name": "Runa: Mróz"
+            "name": "Runa: Mróz",
+            "actions": {
+                "Condense": {
+                    "name": "Kondensacja",
+                    "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                }
+            }
         },
         "Rune: Storm": {
-            "name": "Runa: Burza"
+            "name": "Runa: Burza",
+            "actions": {
+                "Energize": {
+                    "name": "Energetyzacja",
+                    "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                }
+            }
         },
         "Storm Sprite": {
             "name": "Duch burzy",
             "items": {
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Voltaic Claw": {
-                    "name": "Elektryczny pazur"
+                    "name": "Elektryczny pazur",
+                    "description": {}
                 },
                 "Gesture: Arrow": {
                     "name": "Gest: Grot",
@@ -400,7 +540,13 @@
                 },
                 "Rune: Storm": {
                     "name": "Runa: Burza",
-                    "description": "Opanowujesz Runę Burzy, która pozwala ci kontrolować gwałtowne, tajemnicze wyładowania elektryczne."
+                    "description": "Opanowujesz Runę Burzy, która pozwala ci kontrolować gwałtowne, tajemnicze wyładowania elektryczne.",
+                    "actions": {
+                        "Energize": {
+                            "name": "Energetyzacja",
+                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Electricity Absorption": {
                     "name": "Absorpcja elektryczności",
@@ -413,6 +559,10 @@
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -422,14 +572,21 @@
             "taxonomy": {
                 "name": "Żywiołak burzy",
                 "description": "<p>Istoty żywiołowe odpowiadające żywiołowi burzy.</p>"
-            }
+            },
+            "tokenName": "Twór burzy"
         },
         "Storm Visitor": {
             "name": "Przybysz burzy",
             "items": {
                 "Rune: Storm": {
                     "name": "Runa: Burza",
-                    "description": "<p>Chaotyczna siła surowej, elektrycznej energii. Runa Burzy zarządza źródłami energii elektrycznej i wyładowaniami elektrycznymi. Przeciwstawia się jej uporządkowana runa Ziemi.</p>\n<p>Runa Burzy skaluje się przy użyciu <strong>Intelektu</strong>, celuje w <strong>Refleks</strong> i zadaje obrażenia <strong>Elektryczne</strong> do <strong>Zdrowia</strong>.</p>"
+                    "description": "<p>Chaotyczna siła surowej, elektrycznej energii. Runa Burzy zarządza źródłami energii elektrycznej i wyładowaniami elektrycznymi. Przeciwstawia się jej uporządkowana runa Ziemi.</p>\n<p>Runa Burzy skaluje się przy użyciu <strong>Intelektu</strong>, celuje w <strong>Refleks</strong> i zadaje obrażenia <strong>Elektryczne</strong> do <strong>Zdrowia</strong>.</p>",
+                    "actions": {
+                        "Energize": {
+                            "name": "Energetyzacja",
+                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
                 },
                 "Electricity Absorption": {
                     "name": "Absorpcja elektryczności",
@@ -440,14 +597,20 @@
                     "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
                 },
                 "Voltaic Claw": {
-                    "name": "Elektryczny pazur"
+                    "name": "Elektryczny pazur",
+                    "description": {}
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Pancerz żywiołów",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
                     "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
                 }
             },
             "archetype": {
@@ -461,6 +624,394 @@
         },
         "Voltaic Claw": {
             "name": "Elektryczny pazur"
+        },
+        "Battle-Worn": {
+            "name": "Wyczerpany walką"
+        },
+        "Beak": {
+            "name": "Dziób"
+        },
+        "Bite": {
+            "name": "Ugryzienie"
+        },
+        "Blindsight": {
+            "name": "Ślepowidzenie"
+        },
+        "Caustic Limb": {
+            "name": "Żrąca kończyna"
+        },
+        "Claws": {
+            "name": "Pazury"
+        },
+        "Companion of the Air": {
+            "name": "Powietrzny towarzysz",
+            "items": {
+                "Glider": {
+                    "name": "Szybowanie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} kontroluje swoje opadanie podczas upadku. O ile nie jest @Condition[incapacitated] ani @Condition[restrained], upadek zamienia się w <strong>szybowanie</strong>: ruch w dół w trybie <strong>Lotu</strong> zamiast uderzenia o podłoże, bez ponoszenia obrażeń od upadku.</p><p>Podczas szybowania @Rule[movement.stride] stworzenia podwaja się i otrzymuje ono @Rule[movement.freeMovement]{swobodny ruch}, dzięki czemu zawsze może szybować przynajmniej na niewielką odległość. Jego szybowanie musi przebiegać w dół, a miejsce, w którym ruch się kończy, jest miejscem, w którym zatrzymuje się; jeśli kończy szybowanie wciąż w powietrzu, zyskuje stan @Condition[flying].</p>",
+                    "actions": {
+                        "Glide": {
+                            "name": "Szybowanie",
+                            "description": "<p>@ref[actor.name]{Stworzenie} raczej szybuje niż spada, kontrolując swój lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli stworzenie zakończy szybowanie, będąc wciąż w powietrzu, zyskuje stan @Condition[flying].</p>"
+                        }
+                    }
+                },
+                "Rake": {
+                    "name": "Rozszarpywanie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje szybko swoimi szponami, zadając wiele ciosów pojedynczemu celowi.</p>",
+                    "actions": {
+                        "Rake": {
+                            "name": "Rozszarpywanie",
+                            "description": "<p>@ref[actor.name]{Stworzenie} atakuje błyskawicznie pazurami lub szponami.</p><p>Jeśli co najmniej jeden atak zakończy się @Rule[dice.criticalSuccess]{krytycznym sukcesem}, powoduje to wystąpienie stanu @Condition[bleeding] trwającego <strong>2 rundy</strong>.</p>",
+                            "effects": [
+                                {
+                                    "name": "Rozszarpywanie"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Echolocation": {
+                    "name": "Echolokacja",
+                    "description": "<p>@ref[actor.name]{To stworzenie} postrzega świat poprzez emitowanie impulsów dźwiękowych, które precyzyjnie wykrywają kształty, co pozwala mu zlokalizować poruszające się lub w inny sposób emitujące dźwięk stworzenia w odległości do 60 stóp, o ile nie znajdują się one za całkowitą osłoną. Jeśli stworzenie jest w stanie @Condition[deafened], nie może korzystać z tego zmysłu. </p><p>Stworzenie wykryte za pomocą akcji @ref[name] jest traktowane jako widoczne dla celów akcji, które wymagają widzenia celu.</p>"
+                },
+                "Beak": {
+                    "name": "Dziób",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma ostry, rozdzierający dziób.</p>"
+                    }
+                },
+                "Talons": {
+                    "name": "Szpony",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} posiada zakrzywione szpony służące do chwytania i rozrywania ofiary.</p>"
+                    }
+                },
+                "Battle-Worn": {
+                    "name": "Wyczerpany walką",
+                    "description": "<p>Twoje ciało przetrwało tak wiele obrażeń, że nauczyło się regenerować z niezwykłą skutecznością. Kiedy wykonujesz akcję @Action[default rest], usuwasz dodatkowe @Rule[resource.wounds]{Rany} równe połowie twojej wartości <strong>@Rule[ability.toughness]{Wytrzymałości}</strong> (zaokrąglonej w dół).</p>"
+                },
+                "Loyal Protector": {
+                    "name": "Wierny obrońca",
+                    "description": "<p>@ref[actor.name]{Towarzysz} jest niezwykle lojalny wobec swojego pana i natychmiast po wezwaniu podejdzie do niego, zapewniając mu wsparcie obronne.</p>",
+                    "actions": {
+                        "Loyal Protector": {
+                            "name": "Wierny obrońca",
+                            "description": "<p>@ref[actor.name]{Towarzysz} przemieszcza się obok swojego pana, zapewniając mu stan @Condition[guarded] do początku jego następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Wierny obrońca"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Flanking Maneuver": {
+                    "name": "Manewr oskrzydlający",
+                    "description": "<p>Działając w tandemie ze swoim panem, @ref[actor.name]{towarzysz} potrafi stworzyć luki w obronie nawet najbardziej czujnych przeciwników.</p>",
+                    "actions": {
+                        "Flanking Maneuver": {
+                            "name": "Manewr oskrzydlający",
+                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Manewr oskrzydlający"
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Zwierzęcy towarzysz",
+                "description": "<p>Zwierzęta, które dzięki magii lub tresurze stały się lojalnymi towarzyszami.</p>"
+            },
+            "taxonomy": {
+                "name": "Bestia powietrzna",
+                "description": "<p>Zwierzęcy towarzysze wzbijający się w niebo. Ich widok z góry może zapewnić panom znaczną przewagę taktyczną, a przy tym są wystarczająco zwinni, by w razie potrzeby pomóc w walce.</p>"
+            }
+        },
+        "Companion of the Land": {
+            "name": "Lądowy towarzysz",
+            "items": {
+                "Pouncing Strike": {
+                    "name": "Atak z wyskoku",
+                    "description": "<p>Stworzenie to rzuca się do przodu, wykorzystując całą swoją masę do wykonania skoku i ataku.</p>",
+                    "actions": {
+                        "Pouncing Strike": {
+                            "name": "Atak z wyskoku",
+                            "description": "<p>Atak ten może zostać wykonany po wykonaniu <strong>Ruchu</strong>, który zbliża @ref[actor.name]{stworzenie} o co najmniej 10 stóp do celu. Jeśli stworzenie znajdowało się nad celem, atak ten zyskuje <strong>@Rule[dice.boon]{+1 Korzyść}</strong> za każde 10 stóp spadku wysokości podczas tego ruchu.</p><p>Jeśli atak ten jest <strong>@Rule[dice.criticalSuccess]{Trafieniem krytycznym}</strong>, cel ataku natychmiast zostaje @Condition[prone].</p>",
+                            "effects": [
+                                {
+                                    "name": "Atak z wyskoku"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Pack Hunter": {
+                    "name": "Stadny łowca",
+                    "description": "<p>Ta istota poluje w stadzie, polegając na swoich sojusznikach, którzy flankują i nękają cel, aby narazić go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
+                },
+                "Darkvision": {
+                    "name": "Widzenie w ciemności",
+                    "description": "<p>@ref[actor.name]{Stworzenie} widzi w ciemności tak, jakby panowało słabe światło w odległości do 60 stóp, postrzegając otoczenie w odcieniach szarości. Widzenie w ciemności nie działa, gdy @ref[actor.name]{stworzenie} znajduje się w stanie @Condition[blinded].</p>"
+                },
+                "Thick Hide": {
+                    "name": "Gruba skóra",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma grubą, skórzastą powłokę, która jest odporna na ataki.</p>"
+                    }
+                },
+                "Bite": {
+                    "name": "Ugryzienie",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} posiada potężny zgryz dzięki ostrym zębom.</p>"
+                    }
+                },
+                "Claws": {
+                    "name": "Pazury",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma wydłużone i zaostrzone pazury.</p>"
+                    }
+                },
+                "Battle-Worn": {
+                    "name": "Wyczerpany walką",
+                    "description": "<p>Twoje ciało przetrwało tak wiele obrażeń, że nauczyło się regenerować z niezwykłą skutecznością. Kiedy wykonujesz akcję @Action[default rest], usuwasz dodatkowe @Rule[resource.wounds]{Rany} równe połowie twojej wartości <strong>@Rule[ability.toughness]{Wytrzymałości}</strong> (zaokrąglonej w dół).</p>"
+                },
+                "Loyal Protector": {
+                    "name": "Wierny obrońca",
+                    "description": "<p>@ref[actor.name]{Towarzysz} jest niezwykle lojalny wobec swojego pana i natychmiast po wezwaniu podejdzie do niego, zapewniając mu wsparcie obronne.</p>",
+                    "actions": {
+                        "Loyal Protector": {
+                            "name": "Wierny obrońca",
+                            "description": "<p>@ref[actor.name]{Towarzysz} przemieszcza się obok swojego pana, zapewniając mu stan @Condition[guarded] do początku jego następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Wierny obrońca"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Flanking Maneuver": {
+                    "name": "Manewr oskrzydlający",
+                    "description": "<p>Działając w tandemie ze swoim panem, @ref[actor.name]{towarzysz} potrafi stworzyć luki w obronie nawet najbardziej czujnych przeciwników.</p>",
+                    "actions": {
+                        "Flanking Maneuver": {
+                            "name": "Manewr oskrzydlający",
+                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Manewr oskrzydlający"
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Zwierzęcy towarzysz",
+                "description": "<p>Zwierzęta, które dzięki magii lub tresurze stały się lojalnymi towarzyszami.</p>"
+            },
+            "taxonomy": {
+                "name": "Bestia lądowa",
+                "description": "<p>Zwierzęcy towarzysze przemierzający ląd. Ich siła i taktyka polowania w sforze dobrze służą panom, często czyniąc z nich kolejnego członka pierwszej linii drużyny.</p>"
+            }
+        },
+        "Companion of the Sea": {
+            "name": "Morski towarzysz",
+            "items": {
+                "Ensnare": {
+                    "name": "Zwabianie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje, wyciąga mackę, pętlę lub kończynę, by schwycić ofiarę z daleka i wciągnąć ją w miażdżący uścisk.</p>",
+                    "actions": {
+                        "Ensnare": {
+                            "name": "Zwabianie",
+                            "description": "<p>@ref[actor.name]{Stworzenie} wyciąga rękę, by chwycić pojedynczy cel znajdujący się w zasięgu, atakując jego @Rule[defense.reflex]. W przypadku powodzenia cel zostaje przyciągnięty z powrotem do zasięgu i otrzymuje stan @Condition[restrained]. Akcja ta może zostać użyta wyłącznie wobec stworzeń, które kwalifikują się jako cele dla @Action[Compendium.crucible.talent.Item.grapple000000000 grapple].</p><p>Utrzymanie trwa do momentu, gdy @ref[actor.name]{stworzenie} zwolni cel, cel ucieknie lub inna istota zostanie wybrana jako cel dla Zwabienia.</p>",
+                            "effects": [
+                                {
+                                    "name": "W pułapce"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Blindsight": {
+                    "name": "Ślepowidzenie",
+                    "description": "<p>@ref[actor.name]{To stworzenie} postrzega otoczenie bez użycia wzroku, wyczuwając dokładną lokalizację stworzeń i przedmiotów w promieniu 60 stóp. Nie ma na nie wpływu stan @Condition[blinded], ciemność ani niewidzialność, a każde stworzenie, które wykryje w ten sposób, traktuje się jako widoczne dla niego.</p>"
+                },
+                "Slippery Form": {
+                    "name": "Śliska postać",
+                    "description": "<p>To stworzenie jest stale śliskie, co pozwala mu uniknąć schwytania za pomocą fizycznych środków przymusu.</p>",
+                    "actions": {
+                        "Slippery Escape": {
+                            "name": "Śliska ucieczka",
+                            "description": "<p>Stworzenie wykorzystuje swoją śliską postać, aby uwolnić się z ograniczeń, natychmiast kończąc stan @Condition[restrained].</p>"
+                        }
+                    }
+                },
+                "Tentacles": {
+                    "name": "Macki",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje wijącymi się i chwytnymi mackami.</p>"
+                    }
+                },
+                "Battle-Worn": {
+                    "name": "Wyczerpany walką",
+                    "description": "<p>Twoje ciało przetrwało tak wiele obrażeń, że nauczyło się regenerować z niezwykłą skutecznością. Kiedy wykonujesz akcję @Action[default rest], usuwasz dodatkowe @Rule[resource.wounds]{Rany} równe połowie twojej wartości <strong>@Rule[ability.toughness]{Wytrzymałości}</strong> (zaokrąglonej w dół).</p>"
+                },
+                "Loyal Protector": {
+                    "name": "Wierny obrońca",
+                    "description": "<p>@ref[actor.name]{Towarzysz} jest niezwykle lojalny wobec swojego pana i natychmiast po wezwaniu podejdzie do niego, zapewniając mu wsparcie obronne.</p>",
+                    "actions": {
+                        "Loyal Protector": {
+                            "name": "Wierny obrońca",
+                            "description": "<p>@ref[actor.name]{Towarzysz} przemieszcza się obok swojego pana, zapewniając mu stan @Condition[guarded] do początku jego następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Wierny obrońca"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Flanking Maneuver": {
+                    "name": "Manewr oskrzydlający",
+                    "description": "<p>Działając w tandemie ze swoim panem, @ref[actor.name]{towarzysz} potrafi stworzyć luki w obronie nawet najbardziej czujnych przeciwników.</p>",
+                    "actions": {
+                        "Flanking Maneuver": {
+                            "name": "Manewr oskrzydlający",
+                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "effects": [
+                                {
+                                    "name": "Manewr oskrzydlający"
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Zwierzęcy towarzysz",
+                "description": "<p>Zwierzęta, które dzięki magii lub tresurze stały się lojalnymi towarzyszami.</p>"
+            },
+            "taxonomy": {
+                "name": "Bestia morska",
+                "description": "<p>Zwierzęcy towarzysze zamieszkujący głębiny. Ich ślepowidzenie może ujawnić panom położenie ukrywających się wrogów, a biada temu, kto wpadnie w ich uścisk.</p>"
+            }
+        },
+        "Darkvision": {
+            "name": "Widzenie w ciemności"
+        },
+        "Echolocation": {
+            "name": "Echolokacja"
+        },
+        "Ensnare": {
+            "name": "Zwabianie",
+            "actions": {
+                "Ensnare": {
+                    "name": "Zwabianie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wyciąga rękę, by chwycić pojedynczy cel znajdujący się w zasięgu, atakując jego @Rule[defense.reflex]. W przypadku powodzenia cel zostaje przyciągnięty z powrotem do zasięgu i otrzymuje stan @Condition[restrained]. Akcja ta może zostać użyta wyłącznie wobec stworzeń, które kwalifikują się jako cele dla @Action[Compendium.crucible.talent.Item.grapple000000000 grapple].</p><p>Utrzymanie trwa do momentu, gdy @ref[actor.name]{stworzenie} zwolni cel, cel ucieknie lub inna istota zostanie wybrana jako cel dla Zwabienia.</p>",
+                    "effects": [
+                        {
+                            "name": "W pułapce"
+                        }
+                    ]
+                }
+            }
+        },
+        "Flanking Maneuver": {
+            "name": "Manewr oskrzydlający",
+            "actions": {
+                "Flanking Maneuver": {
+                    "name": "Manewr oskrzydlający",
+                    "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                    "effects": [
+                        {
+                            "name": "Manewr oskrzydlający"
+                        }
+                    ]
+                }
+            }
+        },
+        "Glider": {
+            "name": "Szybowanie",
+            "actions": {
+                "Glide": {
+                    "name": "Szybowanie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} raczej szybuje niż spada, kontrolując swój lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli stworzenie zakończy szybowanie, będąc wciąż w powietrzu, zyskuje stan @Condition[flying].</p>"
+                }
+            }
+        },
+        "Loyal Protector": {
+            "name": "Wierny obrońca",
+            "actions": {
+                "Loyal Protector": {
+                    "name": "Wierny obrońca",
+                    "description": "<p>@ref[actor.name]{Towarzysz} przemieszcza się obok swojego pana, zapewniając mu stan @Condition[guarded] do początku jego następnej tury.</p>",
+                    "effects": [
+                        {
+                            "name": "Wierny obrońca"
+                        }
+                    ]
+                }
+            }
+        },
+        "Pack Hunter": {
+            "name": "Stadny łowca"
+        },
+        "Pouncing Strike": {
+            "name": "Atak z wyskoku",
+            "actions": {
+                "Pouncing Strike": {
+                    "name": "Atak z wyskoku",
+                    "description": "<p>Atak ten może zostać wykonany po wykonaniu <strong>Ruchu</strong>, który zbliża @ref[actor.name]{stworzenie} o co najmniej 10 stóp do celu. Jeśli stworzenie znajdowało się nad celem, atak ten zyskuje <strong>@Rule[dice.boon]{+1 Korzyść}</strong> za każde 10 stóp spadku wysokości podczas tego ruchu.</p><p>Jeśli atak ten jest <strong>@Rule[dice.criticalSuccess]{Trafieniem krytycznym}</strong>, cel ataku natychmiast zostaje @Condition[prone].</p>",
+                    "effects": [
+                        {
+                            "name": "Atak z wyskoku"
+                        }
+                    ]
+                }
+            }
+        },
+        "Rake": {
+            "name": "Rozszarpywanie",
+            "actions": {
+                "Rake": {
+                    "name": "Rozszarpywanie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje błyskawicznie pazurami lub szponami.</p><p>Jeśli co najmniej jeden atak zakończy się @Rule[dice.criticalSuccess]{krytycznym sukcesem}, powoduje to wystąpienie stanu @Condition[bleeding] trwającego <strong>2 rundy</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Rozszarpywanie"
+                        }
+                    ]
+                }
+            }
+        },
+        "Slippery Form": {
+            "name": "Śliska postać",
+            "actions": {
+                "Slippery Escape": {
+                    "name": "Śliska ucieczka",
+                    "description": "<p>Stworzenie wykorzystuje swoją śliską postać, aby uwolnić się z ograniczeń, natychmiast kończąc stan @Condition[restrained].</p>"
+                }
+            }
+        },
+        "Stone Skin": {
+            "name": "Kamienna skóra"
+        },
+        "Summoned": {
+            "name": "Przywołany"
+        },
+        "Talons": {
+            "name": "Szpony"
+        },
+        "Tentacles": {
+            "name": "Macki"
+        },
+        "Thick Hide": {
+            "name": "Gruba skóra"
         }
     },
     "mapping": {

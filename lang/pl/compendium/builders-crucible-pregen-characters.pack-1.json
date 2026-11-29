@@ -126,7 +126,7 @@
             "name": "Nowicjusz oszustwa"
         },
         "Determination": {
-            "name": "Determinacji"
+            "name": "Determinacja"
         },
         "Devilkin Mage": {
             "name": "Diablęcy potomek mag",
@@ -535,7 +535,7 @@
                 "Charm of Tenacity": {
                     "name": "Amulet wytrwałości",
                     "description": {
-                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrzymałości</strong>.</p>",
+                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrwałości</strong>.</p>",
                         "private": "<p>Ten przedmiot stanowi przykład talizmanu Dobrej jakości z przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.tenacity00000000].</p><p>Ten afiks można zastosować do dowolnego elementu zbroi lub akcesorium, a talizman ten można dodatkowo zakląć przyrostkiem I stopnia 1.</p>"
                     },
                     "effects": {
@@ -1266,7 +1266,7 @@
                 "Charm of Tenacity": {
                     "name": "Amulet wytrwałości",
                     "description": {
-                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrzymałości</strong>.</p>",
+                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrwałości</strong>.</p>",
                         "private": "<p>Ten przedmiot stanowi przykład talizmanu Dobrej jakości z przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.tenacity00000000].</p><p>Ten afiks można zastosować do dowolnego elementu zbroi lub akcesorium, a talizman ten można dodatkowo zakląć przyrostkiem I stopnia 1.</p>"
                     },
                     "effects": {
@@ -2043,7 +2043,7 @@
                         "Determination": {
                             "name": "Determinacja",
                             "description": "<p>Zwiększa <strong>Wolę</strong> o 1 za każdy <strong>Stopień</strong> tego przyrostka II.</p>",
-                            "adjective": "Determinacja"
+                            "adjective": "Determinacji"
                         }
                     }
                 }
@@ -2091,7 +2091,7 @@
                         "Intercept": {
                             "name": "Przechwycenie",
                             "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
-                            "description": "<p>Przechwytujesz ścieżkę wroga, który wkracza w obszar twojego zasięgu <strong>Zaangażowanie</strong>, natychmiast poruszając się do przodu o długość twojego <strong>Biegu</strong>, aby stanąć na drodze przeciwnika i zablokować mu przejście.</p><p>Jeśli wróg wyjdzie poza zasięg twojego Zaangażowania lub zaatakuje jakąkolwiek inną istotę podczas swojej tury, możesz wykonać <strong>@Action[default reactiveStrike]</strong> przeciwko niemu.</p>"
+                            "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                         }
                     }
                 },
@@ -2244,7 +2244,7 @@
                         "Intercept": {
                             "name": "Przechwycenie",
                             "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
-                            "description": "<p>Przechwytujesz ścieżkę wroga, który wkracza w obszar twojego zasięgu <strong>Zaangażowanie</strong>, natychmiast poruszając się do przodu o długość twojego <strong>Biegu</strong>, aby stanąć na drodze przeciwnika i zablokować mu przejście.</p><p>Jeśli wróg wyjdzie poza zasięg twojego Zaangażowania lub zaatakuje jakąkolwiek inną istotę podczas swojej tury, możesz wykonać <strong>@Action[default reactiveStrike]</strong> przeciwko niemu.</p>"
+                            "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                         }
                     }
                 },
@@ -2399,7 +2399,7 @@
                 "Intercept": {
                     "name": "Przechwycenie",
                     "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
-                    "description": "<p>Przechwytujesz ścieżkę wroga, który wkracza w obszar twojego zasięgu <strong>Zaangażowanie</strong>, natychmiast poruszając się do przodu o długość twojego <strong>Biegu</strong>, aby stanąć na drodze przeciwnika i zablokować mu przejście.</p><p>Jeśli wróg wyjdzie poza zasięg twojego Zaangażowania lub zaatakuje jakąkolwiek inną istotę podczas swojej tury, możesz wykonać <strong>@Action[default reactiveStrike]</strong> przeciwko niemu.</p>"
+                    "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                 }
             }
         },
@@ -2700,7 +2700,7 @@
                 "Charm of Tenacity": {
                     "name": "Amulet wytrwałości",
                     "description": {
-                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrzymałości</strong>.</p>",
+                        "public": "<blockquote><p>Ten naszyjnik z zawieszkami wygląda na rustykalny, ale po bliższym przyjrzeniu się dostrzega się w nim delikatne rzemiosło. Trzymając go w dłoni, czujesz, jak oddech staje się głębszy, a drobne bóle mięśni ustępują.</p></blockquote><p>Ten zaklęty talizman zapewnia premię do <strong>Wytrwałości</strong>.</p>",
                         "private": "<p>Ten przedmiot stanowi przykład talizmanu Dobrej jakości z przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.tenacity00000000].</p><p>Ten afiks można zastosować do dowolnego elementu zbroi lub akcesorium, a talizman ten można dodatkowo zakląć przyrostkiem I stopnia 1.</p>"
                     },
                     "effects": {

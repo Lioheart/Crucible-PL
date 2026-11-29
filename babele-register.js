@@ -396,6 +396,21 @@ Hooks.once("babele.init", (babele) => {
         action.system.condition = translation.condition;
       }
 
+      // Localize the embedded region behavior without changing its mechanics.
+      if (action.regionBehavior && translation.regionBehavior) {
+        const behavior = action.regionBehavior;
+        const translatedBehavior = translation.regionBehavior;
+        if (typeof translatedBehavior.name === "string") {
+          behavior.name = translatedBehavior.name;
+        }
+        if (behavior.system?.action && translatedBehavior.system?.action) {
+          actionsConverter(
+            [behavior.system.action],
+            [translatedBehavior.system.action]
+          );
+        }
+      }
+
       if (translation.effects !== undefined) {
         if (action.effects) {
           action.effects = embeddedEffectsConverter(action.effects, translation.effects);

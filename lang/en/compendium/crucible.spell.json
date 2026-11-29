@@ -165,7 +165,16 @@
                         {
                             "name": "Lifebloom"
                         }
-                    ]
+                    ],
+                    "regionBehavior": {
+                        "name": "Lifebloom",
+                        "system": {
+                            "action": {
+                                "name": "Lifebloom",
+                                "description": "<p>Each round, allies who start their turn within this aura recover your @Rule[ability.wisdom] in both @Rule[resource.health] and @Rule[resource.morale].</p>"
+                            }
+                        }
+                    }
                 }
             }
         },

@@ -338,7 +338,8 @@
             "name": "Earth Sprite",
             "items": {
                 "Earthen Claw": {
-                    "name": "Earthen Claw"
+                    "name": "Earthen Claw",
+                    "description": {}
                 },
                 "Gesture: Ray": {
                     "name": "Gesture: Ray",
@@ -404,7 +405,8 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Earthen Claw": {
-                    "name": "Earthen Claw"
+                    "name": "Earthen Claw",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -489,10 +491,12 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Flame Claw": {
-                    "name": "Flame Claw"
+                    "name": "Flame Claw",
+                    "description": {}
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Fire Absorption": {
                     "name": "Fire Absorption",
@@ -538,10 +542,12 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Flame Claw": {
-                    "name": "Flame Claw"
+                    "name": "Flame Claw",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -592,10 +598,12 @@
             "name": "Frost Sprite",
             "items": {
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Icy Claw": {
-                    "name": "Icy Claw"
+                    "name": "Icy Claw",
+                    "description": {}
                 },
                 "Gesture: Influence": {
                     "name": "Gesture: Influence",
@@ -649,7 +657,8 @@
             "taxonomy": {
                 "name": "Frost Elemental",
                 "description": "<p>Elemental creatures corresponding to the element of Frost.</p>"
-            }
+            },
+            "tokenName": "Creation of Frost"
         },
         "Frost Visitor": {
             "name": "Frost Visitor",
@@ -677,10 +686,12 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Frost Claw": {
-                    "name": "Frost Claw"
+                    "name": "Frost Claw",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -755,10 +766,12 @@
             "name": "Moldy Skeleton",
             "items": {
                 "Deathly Armor": {
-                    "name": "Deathly Armor"
+                    "name": "Deathly Armor",
+                    "description": {}
                 },
                 "Bony Claws": {
-                    "name": "Bony Claws"
+                    "name": "Bony Claws",
+                    "description": {}
                 },
                 "Gesture: Fan": {
                     "name": "Gesture: Fan",
@@ -884,10 +897,12 @@
             "name": "Storm Sprite",
             "items": {
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Voltaic Claw": {
-                    "name": "Voltaic Claw"
+                    "name": "Voltaic Claw",
+                    "description": {}
                 },
                 "Gesture: Arrow": {
                     "name": "Gesture: Arrow",
@@ -927,7 +942,8 @@
             "taxonomy": {
                 "name": "Storm Elemental",
                 "description": "<p>Elemental creatures corresponding to the element of Storm.</p>"
-            }
+            },
+            "tokenName": "Creation of Storm"
         },
         "Storm Visitor": {
             "name": "Storm Visitor",
@@ -951,10 +967,12 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Voltaic Claw": {
-                    "name": "Voltaic Claw"
+                    "name": "Voltaic Claw",
+                    "description": {}
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor"
+                    "name": "Elemental Armor",
+                    "description": {}
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
