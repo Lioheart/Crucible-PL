@@ -19,10 +19,7 @@
         "Death": "Śmierć",
         "Breath": "Zionięcie",
         "Senses": "Zmysły",
-        "Companion": "Towarzysz",
-        "Charge": "Szarża",
-        "Claws": "Pazury",
-        "Tail": "Ogon"
+        "Companion": "Towarzysz"
     },
     "entries": {
         "Acid Absorption": {
@@ -1120,21 +1117,6 @@
                 "Web Spinner": {
                     "name": "Przędnik",
                     "description": "<p>Stworzenie może poświęcić 10 minut na utkanie nowej części sieci, która pokrywa obszar o powierzchni 5 stóp.</p>"
-                }
-            }
-        },
-        "Raking Talons": {
-            "name": "Drapieżne szpony",
-            "description": "<p>@ref[actor.name]{Stworzenie} atakuje szybko swoimi szponami, zadając wiele ciosów pojedynczemu celowi.</p>",
-            "actions": {
-                "Raking Talons": {
-                    "name": "Drapieżne szpony",
-                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje szybko oboma szponami.</p><p>Jeśli co najmniej jeden atak zakończy się <strong>Krytycznym Sukcesem</strong>, powoduje on stan @Condition[bleeding] trwający <strong>2 rundy</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Drapieżne szpony"
-                        }
-                    ]
                 }
             }
         }
