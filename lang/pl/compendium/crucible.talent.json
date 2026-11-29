@@ -14,7 +14,6 @@
         "Gestures": "Gesty",
         "Runes": "Runy",
         "Miscellaneous": "Różne",
-        "Training": "Wytrenowanie",
         "Dodge": "Unik",
         "Upgrades": "Aktualizacje",
         "Willpower": "Siła woli",
@@ -31,23 +30,6 @@
         "Dual Wield": "Walka dwoma broniami",
         "General": "Ogólne",
         "Signature": "Popisowe",
-        "Actions": "Akcje",
-        "Tier 1": "Stopień 1",
-        "Ranged": "Dystansowy",
-        "Weaponry": "Uzbrojenie",
-        "Parry": "Parowanie",
-        "Heroism": "Heroizm",
-        "Inflections": "Fleksje",
-        "Tradecraft": "Rzemiosło",
-        "Armor": "Pancerz",
-        "Action": "Akcja",
-        "Focus": "Skupienie",
-        "Health": "Zdrowie",
-        "Tier 2": "Stopień 2",
-        "Heavy": "Ciężka",
-        "Scaling": "Skalowanie",
-        "Unarmed": "Nieuzbrojony",
-        "Projectile": "Miotany",
         "Alchemy": "Alchemia",
         "Arcana": "Arkany",
         "Athletics": "Atletyka",
@@ -68,9 +50,25 @@
         "Stealth": "Skradanie",
         "Tailoring": "Krawiectwo",
         "Wilderness": "Dzicz",
+        "Actions": "Akcje",
+        "Tier 1": "Stopień 1",
+        "Ranged": "Dystansowy",
+        "Parry": "Parowanie",
+        "Heroism": "Heroizm",
+        "Inflections": "Fleksje",
+        "Training": "Wytrenowanie",
+        "Armor": "Pancerz",
         "Natural": "Naturalny",
+        "Action": "Akcja",
+        "Focus": "Skupienie",
+        "Health": "Zdrowie",
+        "Tier 2": "Stopień 2",
+        "Heavy": "Ciężka",
+        "Scaling": "Skalowanie",
+        "Unarmed": "Nieuzbrojony",
         "Mechanical": "Mechaniczna",
-        "Talisman": "Talizman"
+        "Talisman": "Talizman",
+        "Projectile": "Miotany"
     },
     "entries": {
         "Acrid Earth": {
@@ -106,6 +104,10 @@
                 }
             }
         },
+        "Adroit Kinesis": {
+            "name": "Zręczna kineza",
+            "description": "<p>Władasz mocą kinetyczną z niepohamowaną szybkością, miotając niezliczone pociski zwinnymi ruchami palców. Twoja <strong>Runa kinetyki</strong> skaluje się z @Rule[ability.dexterity] zamiast z @Rule[ability.presence].</p>"
+        },
         "Alchemical Resolve": {
             "name": "Alchemiczna determinacja",
             "description": "Szybko stosujesz alchemiczne opary, które dodają twojemu sojusznikowi dodatkowej odwagi w obliczu zagrożenia.",
@@ -115,14 +117,6 @@
                     "description": "<p>Szybko podnosisz @Rule[resource.morale]{Morale} sojusznika znajdującego się w odległości do 4 stóp, stosując opary. Wykonaj test <strong>@Rule[skill.medicine]{Medycyny}</strong> przeciwko <strong>@Rule[defense.madness]{progowi mobilizacji}</strong> celu. Pomyślny test przywraca <strong>@Rule[resource.morale]{Morale}</strong>.</p>"
                 }
             }
-        },
-        "Alchemy Journeyman": {
-            "name": "Czeladnik alchemii",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w dziedzinie nauk alchemicznych i przy wystarczającej ilości czasu jesteś w stanie przeprowadzić niektóre z bardziej zaawansowanych procesów alchemicznych.</p><p>Podstawowe właściwości większości popularnych składników łatwo zapamiętać bez pomocy materiałów referencyjnych, ale w przypadku rzadziej spotykanych receptur i składników nadal potrzebne są książki.</p>"
-        },
-        "Alchemy Novice": {
-            "name": "Nowicjusz alchemii",
-            "description": "<p>Przeszedłeś szkolenie z podstaw alchemii i potrafisz pracować z większością popularnych mikstur i wywarów.</p><p>Nadal musisz korzystać z receptur i książek, aby zidentyfikować składniki alchemiczne i ich właściwości.</p>"
         },
         "Anticipate Harm": {
             "name": "Przewidywanie zagrożenia",
@@ -135,25 +129,19 @@
                 }
             }
         },
-        "Arcana Adept": {
-            "name": "Adept arkanów",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Arkany</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Arcana Journeyman": {
-            "name": "Czeladnik arkan",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Arkany</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Arcana Master": {
-            "name": "Mistrz arkan",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Arkany</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Arcana Novice": {
-            "name": "Nowicjusz arkan",
-            "description": "<p>Twoja edukacja obejmowała podstawy metafizyki i teorii magii, relacje między runami, przeciwstawną naturę porządku i chaosu oraz pobieżne wprowadzenie do istot duchowych, w tym najczęściej znanych deifikowanych i demonizowanych postaci kultu. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Arkany</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Twoja podstawowa znajomość zasad gramatyki magii wystarcza, aby rozpoznać, jakiej mniejszej runy używa zaklęcie lub rytuał, a także gestu (jeśli nie fleksji) użytego w tym celu. Potrafisz rozpoznać, czy dana postać jest pod większym wpływem chaosu, czy porządku, i dostrzec oznaki obecności powszechnych duchów (zarówno mniejszych, jak i większych). Wiesz wystarczająco dużo o zwyczajach religijnych, aby komunikować się z osobami czczącymi konkretnego ducha lub bóstwo bez narażania się na kompromitację.</p>"
-        },
         "Arcane Archer": {
             "name": "Tajemny łucznik",
             "description": "<p>Umiejętności łucznicze pozwalają ci kształtować magię i częściowo zastąpić gesty somatyczne tradycyjnego czarowania.</p><p>Gdy twoją bronią główną jest <strong>Broń miotająca</strong>, twoje @Rule[action.strike]{Uderzenia} skalują się z @Rule[ability.wisdom]{Mądrością} zamiast @Rule[ability.strength]{Siły}, obok @Rule[ability.dexterity]{Zręczności}.</p><p>Zaklęcia rzucane za pomocą @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gestu: Grot} nie wymagają wolnej ręki i mają zasięg twojej broni. Gest skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.intellect]{Intelektem}.</p><p>Natychmiast po wykonaniu <strong>Uderzenia</strong> bronią miotającą możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} zmniejszonym o 1.</p>"
+        },
+        "Arcing Bolt": {
+            "name": "Przeskakujący pocisk",
+            "description": "<p>Twój pocisk nie zatrzymuje się tam, gdzie trafi. Wypuszczony wyćwiczonym ruchem przeskakuje ku drugiemu pobliskiemu wrogowi.</p>",
+            "actions": {
+                "Arcing Bolt": {
+                    "name": "Przeskakujący pocisk",
+                    "description": "<p>Wykonujesz atak <strong>Talizmanem</strong> przeciwko jednemu celowi. Pocisk następnie przeskakuje na najbliższego innego wroga w odległości do <strong>10 stóp</strong> od celu, mającego z nim linię widzenia, i trafia go ze zmniejszonymi obrażeniami. Drugi cel jest wybierany automatycznie.</p>"
+                }
+            }
         },
         "Armor Crusher": {
             "name": "Niszczyciel zbroi",
@@ -213,47 +201,15 @@
                 }
             }
         },
-        "Assess Strength": {
-            "name": "Ocena siły",
-            "description": "<p>Poświęć chwilę na obserwację stworzenia, które widzisz, i rozwijaj intuicję dotyczącą jego mocnych stron.</p>\n<p>Wykonaj <strong>test Wiedzy</strong>, używając umiejętności wybranej przez Mistrza Gry. Jeśli test zakończy się sukcesem, dowiesz się, który rodzaj Obrony – Fizycznej, Wytrwałości, Woli lub Refleksu – jest najwyższy dla danego stworzenia. W przypadku Krytycznego Sukcesu dowiesz się, które dwa rodzaje Obrony są najwyższe.</p>",
+        "Assess Resolve": {
+            "name": "Oceń determinację",
+            "description": "<p>Poświęcasz chwilę na obserwację widocznego stworzenia, aby wyczuć, czy odporniejsze jest jego ciało, czy duch.</p><p>Wykonaj <strong>Test wiedzy</strong> odpowiednią dla tego stworzenia <strong>Umiejętnością</strong>. Przy sukcesie dowiadujesz się, czy stworzenie ma wyższe maksymalne @Rule[resource.health], czy maksymalne @Rule[resource.morale]. Przy @Rule[dice.criticalSuccess] Mistrz Gry dodatkowo opisuje, jak stworzenie prawdopodobnie zachowa się w stanie @Condition[broken].</p>",
             "actions": {
-                "Assess Strength": {
-                    "name": "Ocena siły",
-                    "description": "<p>Przyglądasz się stworzeniu, aby ocenić jego najsilniejsze strony.</p>"
+                "Assess Resolve": {
+                    "name": "Oceń determinację",
+                    "description": "<p>Obserwujesz widoczne stworzenie, aby ocenić, czy odporniejsze jest jego ciało, czy duch.</p>"
                 }
             }
-        },
-        "Athletics Adept": {
-            "name": "Adept atletyki",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Atletyka</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Athletics Journeyman": {
-            "name": "Czeladnik atletyki",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Atletyka</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Athletics Master": {
-            "name": "Mistrz atletyki",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Atletyka</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Athletics Novice": {
-            "name": "Nowicjusz atletyki",
-            "description": "<p>Przeszedłeś szkolenie z podstaw atletyki. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Atletyka</strong> i nie jesteś już uważany za osobę <strong>Niewyszkoloną</strong> w tej umiejętności.</p><p>Wiesz, czy powierzchnia wytrzyma Twój ciężar, jak znaleźć uchwyty podczas wspinaczki i jak rozłożyć ciężar ciała, aby uzyskać wyporność podczas pływania. Wiesz, jak biegać na długich dystansach i jak rozłożyć siły, aby uniknąć wyczerpania.</p>"
-        },
-        "Awareness Adept": {
-            "name": "Adept świadomości",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Świadomość</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Awareness Journeyman": {
-            "name": "Czeladnik świadomości",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Świadomość</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Awareness Master": {
-            "name": "Mistrz świadomości",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Świadomość</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Awareness Novice": {
-            "name": "Nowicjusz świadomości",
-            "description": "<p>Zostałeś przeszkolony w zakresie podstaw świadomości sytuacyjnej i potrafisz dostrzegać ważne szczegóły dotyczące swojego otoczenia. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Świadomość</strong> i nie jesteś już uważany za osobę <strong>Niewyszkoloną</strong> w tej umiejętności.</p><p>Wiesz, że po wejściu do pomieszczenia należy sprawdzić wyjścia oraz szukać ukrytej broni, pułapek i innych zagrożeń. Wiesz, jak rozpoznać, że ktoś cię śledzi, i jak przeszukiwać typowe kryjówki.</p>"
         },
         "Backstab": {
             "name": "Cios w plecy",
@@ -349,6 +305,10 @@
                 }
             }
         },
+        "Blightcaller": {
+            "name": "Siewca zarazy",
+            "description": "<p>Życie to nieograniczony wzrost, a niekontrolowany wzrost gnije. Zaklęcia tworzone za pomocą <strong>Runy życia</strong> stają się zaklęciami zarazy. Zadają obrażenia typu @Rule[damageType.poison] zasobowi @Rule[resource.health] zamiast go przywracać, a odpiera się je obroną @Rule[defense.fortitude].</p>"
+        },
         "Blood Frenzy": {
             "name": "Krwawa furia",
             "description": "<p>Twoja żądza walki pobudza cię do wzmożonej aktywności. Kiedy zadajesz <strong>@Rule[dice.criticalSuccess]{Trafienie krytyczne}</strong>, które powoduje utratę punktów @Rule[resource.health]{Zdrowia}, natychmiast zyskujesz +1 @Rule[resource.action]{Akcję}. Ta korzyść może wystąpić tylko raz na rundę.</p>"
@@ -371,6 +331,14 @@
                     "description": "<p>Atak, który zatrzymałby twój @Rule[defense.armor]{Pancerz} albo który skończyłby się <strong>Draśnięciem</strong>, traktuje się jako @Rule[defense.block]. Nie zadaje on obrażeń.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Zamiana wyniku na @Rule[defense.block] nie jest jeszcze zaimplementowana. Za działanie odpowiada na razie tylko ograniczenie określające, kiedy można użyć tej akcji talentu.</p>"
                 }
             }
+        },
+        "Breakfall": {
+            "name": "Amortyzacja upadku",
+            "description": "<p>Spadasz z wysokości wystarczająco wiele razy, by przestać traktować to jak katastrofę. Przyciągasz brodę do piersi i rozkładasz siłę uderzenia na kończyny, lądując z wyćwiczoną gracją. </p><p>Otrzymujesz @Rule[defense.reflex]{+4 Refleksu} podczas obrony przed obrażeniami od upadku z wysokości <strong>30 stóp</strong> lub mniejszej.</p>"
+        },
+        "Brutal Display": {
+            "name": "Brutalny pokaz",
+            "description": "<p>Nie poprzestajesz na pokonaniu wrogów — czynisz z nich przestrogę. Gdy zabijesz wroga, każdy przeciwnik w promieniu <strong>20 stóp</strong>, który widzi sojusznika w stanie @Condition[dead], otrzymuje obrażenia @Rule[resource.morale] równe twojej wartości @Rule[ability.strength].</p>"
         },
         "Bull Rush": {
             "name": "Szarża byka",
@@ -395,9 +363,23 @@
             "name": "Kadencja",
             "description": "<p>Jesteś wyszkolony w wykonywaniu sekwencji ataków wręcz z rytmiczną precyzją. Kiedy wykonujesz kilka <strong>uderzeń</strong> z rzędu przy użyciu jednoręcznej broni do walki wręcz, zyskujesz kumulującą się <strong>@Rule[dice.boon]{+1 Korzyść}</strong> przy każdym kolejnym ataku.</p>"
         },
+        "Camaraderie": {
+            "name": "Braterstwo",
+            "description": "<p>Wiesz, jak żołnierze i podróżnicy z wielu ludów wypoczywają: jakie opowiadają historie, jakie śpiewają pieśni i kiedy zachowują ciszę. Czas spędzony w twoim towarzystwie koi umysł.</p>",
+            "actions": {
+                "Camaraderie": {
+                    "name": "Braterstwo",
+                    "description": "<p>Po @Action[default rest] odnajdujesz wspólny język z każdym towarzyszem. Wykonujesz test @Rule[skill.society] przeciwko obronie @Rule[defense.madness] każdego z nich. Przy sukcesie tracą <strong>Obłęd</strong> równy połowie twojej wartości @Rule[ability.wisdom], a przy @Rule[dice.criticalSuccess] — pełnej wartości @Rule[ability.wisdom].</p>"
+                }
+            }
+        },
         "Carefree": {
             "name": "Beztroski",
             "description": "<p>Potrafisz oddzielać i ignorować niepowodzenia, co zapewnia Ci niezwykłą zdolność do regeneracji po utracie @Rule[resource.morale]{Morale}.</p>\n<p>Twój <strong>@Rule[defense.madness]{próg mobilizacji}</strong> zostaje zmniejszony o 1, co sprawia, że łatwiej cię wyleczyć.</p>"
+        },
+        "Chameleon": {
+            "name": "Kameleon",
+            "description": "<p>Tak doskonale wtapiajesz się w otoczenie, że ruch przestaje cię zdradzać. Gdy ukrywa cię @Action[Compendium.crucible.talent.Item.hide000000000000 hide], twoja akcja @Action[default move] otrzymuje cechę @Rule[action.subtle], pozwalając zmieniać pozycję bez ujawniania się.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Akcja Ruch automatycznie otrzymuje tę cechę podczas ukrycia, więc zmiana pozycji go nie kończy. Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu, dlatego to Mistrz Gry decyduje, czy wyjście na otwartą przestrzeń cię ujawnia. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>"
         },
         "Champion": {
             "name": "Czempion",
@@ -411,6 +393,34 @@
                             "name": "Dominacja"
                         }
                     ]
+                }
+            }
+        },
+        "Channeled Resonance": {
+            "name": "Kierowany rezonans",
+            "description": "<p>Potężny przybór trzymany oburącz rezonuje z podtrzymywaną za jego pośrednictwem magią. Gdy dzierżysz dwuręczny <strong>Talizman</strong> i podtrzymujesz efekt kosztujący @Rule[resource.focus], twoje ataki <strong>Talizmanem</strong> zadają +2 obrażenia.</p>"
+        },
+        "Channeler's Grip": {
+            "name": "Chwyt przewodnika",
+            "description": "<p>Twój chwyt magicznego przyboru jest tak pewny, że jedna ręka wystarcza do działań, które powinny wymagać dwóch. Dzierżąc jednoręczny Talizman, możesz rzucać zaklęcia wymagające dwóch rąk niezależnie od tego, co zajmuje drugą dłoń.</p>"
+        },
+        "Charged Bolt": {
+            "name": "Naładowany pocisk",
+            "description": "<p>Wlewasz część swoich rezerw w jeden palący pocisk, uderzając znacznie mocniej, niż pozwala sam przybór.</p>",
+            "actions": {
+                "Charged Bolt": {
+                    "name": "Naładowany pocisk",
+                    "description": "<p>Wykonujesz atak <strong>Talizmanem</strong> z cechą @Rule[action.empowered] przeciwko jednemu celowi.</p>"
+                }
+            }
+        },
+        "Chastening Blow": {
+            "name": "Karzący cios",
+            "description": "<p>Uczysz się uderzać bez zabijania. Cios głowicą, płaz ostrza obrócony w ostatniej chwili, uderzenie wymierzone dokładnie tam, gdzie upokorzy zamiast zranić.</p>",
+            "actions": {
+                "Chastening Blow": {
+                    "name": "Karzący cios",
+                    "description": "<p>Wykonujesz celowo nieśmiercionośne <strong>Uderzenie</strong> bronią, które zadaje obrażenia zasobowi @Rule[resource.morale] celu zamiast @Rule[resource.health].</p>"
                 }
             }
         },
@@ -454,6 +464,17 @@
                 }
             }
         },
+        "Coldwork": {
+            "name": "Obróbka na zimno",
+            "description": "<p>Lata przy kowadle uczą kowala czytać żelazo jak uczony księgę. Wiesz, gdzie okucie zespawano, gdzie je naprawiono i gdzie ustąpi.</p>",
+            "actions": {
+                "Coldwork": {
+                    "name": "Obróbka na zimno",
+                    "condition": "Masz wyposażone narzędzia kowalskie.",
+                    "description": "<p>Rozpoznajesz metal dotykiem: gdzie go obrabiano, gdzie naprawiano i gdzie pojedynczy cios go rozdzieli. Mając wyposażone <strong>Narzędzia kowalskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz przedmiot wytworzony za pomocą @Rule[skill.smithing], który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong> i to, czy jest <strong>Uszkodzony</strong>. Nie poznajesz jego zaklęć, afiksów ani historii.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast rozbijasz niemagiczne żelazne lub stalowe okucie nie grubsze od kciuka, którego możesz dotknąć — np. ogniwo łańcucha, kłódkę lub kajdany — albo posiadaną niemagiczną broń, tarczę lub zbroję, która nie jest wyposażona, uderzając w miejsce spawu, nitowania lub hartowania. Możesz też poświęcić <strong>10 minut</strong> na sabotowanie takiego wyrobu z żelaza lub stali. Określasz warunek, przy którym zawiedzie; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.smithing].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do materiałów, możesz wykuć dowolny znany ci drobny wyrób z żelaza lub stali: działającą kopię trzymanego niemagicznego klucza, zestaw haków wspinaczkowych, garść kolczatek czy kotwiczkę. Ściśle określone receptury nadal wymagają rzutu, ale takie wyroby poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
+        },
         "Combat Medicine": {
             "name": "Medycyna bojowa",
             "description": "<p>Wiedza i umiejętności w dziedzinie @Rule[skill.medicine]{Medycyny} pozwalają ci szybko oceniać, rozpoznawać i opatrywać rany.</p>",
@@ -463,6 +484,20 @@
                     "description": "<p>Szybko opatrujesz rany sojusznika znajdującego się w odległości do 4 stóp. Wykonaj <strong>test @Rule[skill.medicine]{Medycyny}</strong> przeciwko @Rule[defense.wounds]{Progowi leczenia} celu. @Rule[resource.health]{Zdrowie} sojusznika wzrasta o wartość rzutu przekraczającą próg.</p>"
                 }
             }
+        },
+        "Comforting Lie": {
+            "name": "Pocieszające kłamstwo",
+            "description": "<p>Rana nie jest taka głęboka. Most wytrzyma. Pomoc jest bliżej, niż się wydaje. Mówisz towarzyszowi to, w co potrzebuje uwierzyć, i dźwigasz ciężar znajomości prawdy.</p>",
+            "actions": {
+                "Comforting Lie": {
+                    "name": "Pocieszające kłamstwo",
+                    "description": "<p>Pocieszasz sojusznika świadomym kłamstwem, wykonując test @Rule[skill.deception] przeciwko jego obronie @Rule[defense.madness]. Przy sukcesie odzyskuje @Rule[resource.morale] równe nadwyżce wyniku testu. Jeśli przejrzy twoją fikcję, tracisz @Rule[resource.morale] równe różnicy między wymaganym a uzyskanym wynikiem.</p>"
+                }
+            }
+        },
+        "Compelling Illusion": {
+            "name": "Przekonująca iluzja",
+            "description": "<p>Dla ciebie kluczem do udanej iluzji nie jest jej drobiazgowa konstrukcja, lecz siła wiary w siebie. Twoja <strong>Runa iluzji</strong> skaluje się z @Rule[ability.presence] zamiast z @Rule[ability.intellect].</p>"
         },
         "Concussive Blows": {
             "name": "Ogłuszające ciosy",
@@ -475,18 +510,6 @@
         "Conserve Effort": {
             "name": "Oszczędzanie wysiłku",
             "description": "<p>Znajdujesz równowagę i skupienie, oszczędzając siły podczas walki. Jeśli zakończysz swoją <strong>Turę</strong> z niewykorzystaną @Rule[resource.action]{Akcją}, zyskujesz @Rule[resource.focus]{+1 punkt Skupienia}.</p>"
-        },
-        "Control Proficiency": {
-            "name": "Biegłość kontroli",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Kontroli. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeControl00000 motivate], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
-        "Cooking Journeyman": {
-            "name": "Czeladnik gotowania",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w sztuce kulinarnej i przy wystarczającej ilości czasu potrafisz stosować bardziej zaawansowane metody przygotowywania potraw.</p><p>Podstawowe właściwości większości popularnych składników łatwo zapamiętać bez pomocy dodatkowych materiałów, ale w przypadku rzadziej spotykanych przepisów i składników nadal potrzebne są książki.</p>"
-        },
-        "Cooking Novice": {
-            "name": "Nowicjusz gotowania",
-            "description": "<p>Przeszedłeś szkolenie z podstaw gotowania i potrafisz przygotować wiele popularnych potraw z dostępnych składników.</p><p>Nadal musisz korzystać z przepisów i książek, aby zidentyfikować niektóre składniki i sposoby ich przygotowania.</p>"
         },
         "Counter Evade": {
             "name": "Kontr-unik",
@@ -532,26 +555,6 @@
                 }
             }
         },
-        "Death Proficiency": {
-            "name": "Biegłość śmierci",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Śmierci. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeDeath0000000 ennervate], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
-        "Deception Adept": {
-            "name": "Adept oszustwa",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Oszustwo</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Deception Journeyman": {
-            "name": "Czeladnik oszustwa",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Oszustwo</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Deception Master": {
-            "name": "Mistrz oszustwa",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Oszustwo</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Deception Novice": {
-            "name": "Nowicjusz oszustwa",
-            "description": "<p>Jesteś kłamcą i manipulatorem, a oszustwo to umiejętność, którą ćwiczyłeś. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Oszustwo</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Wiesz, jak tworzyć proste kłamstwa i oszustwa, a także znasz charakterystyczne oznaki, które zdradzają kiepskich kłamców. Potrafisz stworzyć proste fałszerstwo większości popularnych dokumentów, ale nie przejdą one żadnej dokładnej kontroli.</p>"
-        },
         "Decisive Action": {
             "name": "Decydujące działanie",
             "description": "<p>Twój wyostrzony umysł szybko myśli w wirze walki, dostrzegając i wykorzystując okazje, które inni mogliby przeoczyć.</p>",
@@ -585,6 +588,10 @@
             "name": "Burzyciel",
             "description": "<p>Twoja niezwykła wiedza na temat amunicji pozwala ci efektywnie ją wykorzystywać w chaosie walki. W każdej turze pierwsze użycie <strong>Bomby</strong> ma obniżony koszt o <strong>-1 @Rule[resource.action]{Akcję}</strong>. </p><p>Nie jesteś już celem własnych bomb, nawet jeśli znajdujesz się w ich zasięgu działania.</p>"
         },
+        "Dependable Refocus": {
+            "name": "Niezawodne ponowne skupienie",
+            "description": "<p>Praktyka sprawia, że odzyskiwanie wewnętrznych rezerw staje się pewne i niezawodne. Twoja akcja @Action[Compendium.crucible.talent.Item.refocus000000000 refocus] otrzymuje cechy @Rule[action.accurate] i @Rule[action.keen].</p>"
+        },
         "Dervish": {
             "name": "Derwisz",
             "description": "<p>Specjalizujesz się w walce dwoma broniami. W walce stajesz się wirującym wirem broni, śmiertelnym dla każdego przeciwnika, który się zbliży.</p>",
@@ -595,21 +602,9 @@
                 }
             }
         },
-        "Diplomacy Adept": {
-            "name": "Adept dyplomacji",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Dyplomacja</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Diplomacy Journeyman": {
-            "name": "Czeladnik dyplomacji",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Dyplomacja</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Diplomacy Master": {
-            "name": "Mistrz dyplomacji",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Dyplomacja</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Diplomacy Novice": {
-            "name": "Nowicjusz dyplomacji",
-            "description": "<p>Znasz podstawy debaty i wiesz, jak używać środków retorycznych, aby Twoje argumenty były bardziej przekonujące. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Dyplomacji</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Wiesz, jak wykorzystać emocje w swoich słowach, aby zainspirować innych lub wpłynąć na ich opinie. Potrafisz przedstawić przekonujące argumenty i zazwyczaj skłaniasz innych do zgodzenia się z Twoim punktem widzenia.</p>"
+        "Dig In": {
+            "name": "Zaprzyj się",
+            "description": "<p>Bywasz już u kresu sił i dobrze znasz to uczucie. Gdy po raz pierwszy w danym starciu <strong>Bojowym</strong> atak miałby obniżyć twoje @Rule[resource.morale] do zera i nadać ci stan @Condition[broken], zamiast tego obniża je tylko do @Rule[resource.morale]{1 Morale}.</p>"
         },
         "Dirty Tricks": {
             "name": "Nieczyste zagrania",
@@ -693,17 +688,9 @@
             "name": "Zaklinacz pyłu",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Ziemi. Kiedy rzucasz zaklęcie lub wykonujesz akcję związaną z tą Runą, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują wystąpienie stanu @Condition[corroding]. </p><p>Efekt Korozji trwa przez <strong>3 rundy</strong> i zadaje połowę wartości atrybutu, od której zależy siła działania twojej <strong>Runy Ziemi</strong>, w postaci obrażeń <strong>kwasowych</strong> do <strong>@Rule[resource.health]{Zdrowia}</strong> w każdej rundzie.</p>"
         },
-        "Earth Proficiency": {
-            "name": "Biegłość ziemi",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Ziemi. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeEarth0000000 mould], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
-        "Enchanting Journeyman": {
-            "name": "Czeladnik zaklinania",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w sztuce zaklinania i przy wystarczającej ilości czasu jesteś w stanie wykonać niektóre z bardziej zaawansowanych rytuałów zaklinania.</p><p>Podstawowe właściwości większości popularnych komponentów nasyconych glifami są łatwe do zapamiętania bez pomocy materiałów źródłowych, ale nadal potrzebujesz książek, aby poznać rzadkie rytuały i odpowiednie materiały.</p>"
-        },
-        "Enchanting Novice": {
-            "name": "Nowicjusz zaklinania",
-            "description": "<p>Przeszedłeś szkolenie z podstaw zaklinania i potrafisz posługiwać się większością popularnych zaklęć i uroków.</p><p>Nadal musisz korzystać z przepisów i książek, aby zidentyfikować odpowiednie materiały i ich właściwości.</p>"
+        "Eldritch Bargain": {
+            "name": "Pradawny pakt",
+            "description": "<p>Istnieją byty starsze niż Runy, które mogą użyczyć mocy. Gdy nie pozostało ci @Rule[resource.focus], możesz wydawać zamiast niego @Rule[resource.morale]. Każdy brakujący punkt @Rule[resource.focus] kosztuje w zamian @Rule[resource.morale]{10 Morale}. Możesz dokonać tej wymiany nawet wtedy, gdy coś uniemożliwia ci wydawanie @Rule[resource.focus], na przykład stan @Condition[broken], choć taka wymiana może powodować @Rule[resource.madness].</p>"
         },
         "Evasive Armor": {
             "name": "Unikowa zbroja",
@@ -733,6 +720,14 @@
                     ]
                 }
             }
+        },
+        "Expeditious Illumination": {
+            "name": "Błyskawiczna iluminacja",
+            "description": "<p>Wywołujesz światło z prędkością niemal dorównującą jemu samemu, kierując je dokładnie tam i wtedy, gdzie odniesie największy skutek. Twoja <strong>Runa światłości</strong> skaluje się z @Rule[ability.intellect] zamiast z @Rule[ability.presence].</p>"
+        },
+        "Exploit Despair": {
+            "name": "Wykorzystaj rozpacz",
+            "description": "<p>Wróg, który stracił ducha, staje się lękliwy lub niepewny: wzdryga się przed parowaniem albo zbyt późno unosi gardę. Potrafisz dostrzegać i wykorzystywać takie luki. Twoje ataki przeciwko stworzeniu w stanie @Condition[broken] otrzymują @Rule[dice.boon]{+1 Korzyść}.</p>"
         },
         "Extoll Deeds": {
             "name": "Chwalebne czyny",
@@ -769,6 +764,10 @@
                 }
             }
         },
+        "Feral Brawler": {
+            "name": "Dziki awanturnik",
+            "description": "<p>Walczysz gołymi rękami tak, jak bestia pazurami i szczęką, oddając się dzikości, której wyszkolonych wojowników uczy się wyzbywać.</p><p>Twoje gołe ręce liczą się jako broń <strong>Naturalna</strong> oprócz broni do walki <strong>Bez broni</strong>. Możesz używać ich do każdej akcji wymagającej broni <strong>Naturalnej</strong>, stosując korzystniejszą z biegłości: w broni <strong>Naturalnej</strong> lub walce <strong>Bez broni</strong>.</p>"
+        },
         "Ferocious Leap": {
             "name": "Dziki skok",
             "description": "<p>Wskakujesz z impetem do walki, aby zadać potężny cios pobliskim wrogom swoją główną bronią.</p>",
@@ -779,9 +778,20 @@
                 }
             }
         },
-        "Flame Proficiency": {
-            "name": "Biegłość płomienia",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Płomienia. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeFlame0000000 enkindle], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
+        "Field Concoction": {
+            "name": "Polowa mikstura",
+            "description": "<p>Inni potrzebują laboratorium. Tobie wystarczy ogień, płaski kamień i to, co znajdziesz przy drodze.</p><p>Możesz wytwarzać wyroby alchemiczne bez pracowni, choć takie próby mają cechę @Rule[action.difficult]. Możesz użyć w recepturze jednego składnika o jakości niższej o jeden stopień od wymaganej, bez ponoszenia kary.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju. Ten talent opisuje działanie Alchemii po wdrożeniu wymogów dotyczących pracowni i jakości składników.</p>"
+        },
+        "Filigree": {
+            "name": "Filigran",
+            "description": "<p>Masz precyzyjne oko i pewną rękę. Potrafisz ocenić surowy kamień z drugiego końca stołu i powiedzieć, czym się stanie, gdy trochę nad nim popracujesz.</p>",
+            "actions": {
+                "Filigree": {
+                    "name": "Filigran",
+                    "condition": "Masz wyposażone narzędzia jubilerskie.",
+                    "description": "<p>Każdy kamień ma swoją strukturę i skazę. Mając wyposażone <strong>Narzędzia jubilerskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz klejnot lub przedmiot wytworzony za pomocą @Rule[skill.jewelcraft], który możesz wziąć do rąk. Poznajesz jego stopień <strong>Jakości</strong>, autentyczność kamieni, to, czy któryś wymieniono od czasu wykonania, oraz rzeczywistą wartość.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast uderzasz w skazę niemagicznego klejnotu lub ozdoby, której możesz dotknąć, rozbijając ją na bezwartościowe odłamki. Możesz też podczas własnego osadzania kamienia umieścić go tak, aby poluzował się i wypadł po spełnieniu wskazanego warunku. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.jewelcraft].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do materiałów, możesz wykonać dowolny drobny wyrób z metalu szlachetnego lub kamienia, jaki sobie wyobrazisz: łamigłówkową szkatułkę otwieraną tylko w jeden sposób, medalion z niewykrywalną skrytką, sygnet odwzorowujący badaną pieczęć, nakręcanego ptaka śpiewającego raz czy okulary dopasowane do konkretnej pary oczu. Ściśle określone receptury nadal wymagają rzutu, ale takie drobiazgi poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
         },
         "Flaming Arrow": {
             "name": "Płonąca strzała",
@@ -812,13 +822,20 @@
                 }
             }
         },
-        "Fletching Journeyman": {
-            "name": "Czeladnik łuczarstwa",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w zakresie umiejętności Łuczarstwa i z czasem możesz opanować bardziej zaawansowane techniki łucznicze oraz opierzania strzał.</p><p>Podstawowe właściwości większości popularnych komponentów opierzania strzał są łatwe do zapamiętania bez pomocy materiałów źródłowych, ale nadal potrzebujesz książek, aby prawidłowo obsługiwać rzadsze schematy i komponenty.</p>"
+        "Fletcher's Mending": {
+            "name": "Naprawa łuczarska",
+            "description": "<p>Prostujesz tyle wypaczonych drzewców i naprawiasz tyle zniszczonych strzał, że wiesz, iż drewnu trzeba tylko przywrócić właściwy kształt.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.fletching] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
         },
-        "Fletching Novice": {
-            "name": "Nowicjusz łuczarstwa",
-            "description": "<p>Przeszedłeś szkolenie z podstaw opierzania strzał i potrafisz posługiwać się większością popularnych rodzajów łuków oraz amunicją do nich.</p><p>Nadal musisz korzystać ze schematów i książek, aby zidentyfikować przydatne materiały i ich właściwości.</p>"
+        "Flourish": {
+            "name": "Popis ostrza",
+            "description": "<p>Ćwiczysz efektowne cięcia, którymi szermierze zabawiają tłum. Skierowany ku przeciwnikowi pokaz demonstruje twoją groźną skuteczność i każe mu się zastanowić, czy jest prawdziwa.</p><p>Opanowany przeciwnik uzna te ruchy za pusty teatr; ten, który się wzdrygnie, już wyobraża sobie czubek twojej klingi.</p>",
+            "actions": {
+                "Flourish": {
+                    "name": "Popis ostrza",
+                    "condition": "Twój cel cię widzi.",
+                    "description": "<p>Prezentujesz błyskawiczny manewr szermierczy, wykonując atak umiejętnością @Rule[skill.performance] przeciwko obronie @Rule[defense.reflex] celu. Przy sukcesie otrzymuje on obrażenia <strong>Kłute</strong> zadawane @Rule[resource.morale].</p>"
+                }
+            }
         },
         "Flurry": {
             "name": "Grad ciosów",
@@ -840,13 +857,23 @@
                 }
             }
         },
+        "Focal Reach": {
+            "name": "Zasięg skupienia",
+            "description": "<p>Kierujesz wolę przez swój przybór na wielką odległość. Maksymalny zasięg twoich ataków <strong>Talizmanem</strong> zwiększa się o wartość bieżącego @Rule[resource.focus].</p>"
+        },
         "Focused Anticipation": {
             "name": "Skupione oczekiwanie",
             "description": "Przewidywanie prowadzi do zdecydowanych działań. Jeśli masz najwyższy wynik <strong>Inicjatywy</strong> w rundzie walki, zyskujesz <strong>@Rule[resource.focus]{+1 Skupienia}</strong>."
         },
-        "Frost Proficiency": {
-            "name": "Biegłość mrozu",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Mrozu. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeFrost0000000 condense], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
+        "Forensic Reconstruction": {
+            "name": "Rekonstrukcja śledcza",
+            "description": "<p>Traktujesz pomieszczenie jak zbiór dowodów. Naruszony i nienaruszony kurz, kąt upuszczonego przedmiotu, rysa biegnąca w niewłaściwą stronę, jedyna rzecz, która powinna tu być, a której brak — z tych faktów odtwarzasz przebieg wydarzeń.</p>",
+            "actions": {
+                "Reconstruct": {
+                    "name": "Odtwórz wydarzenia",
+                    "description": "<p>Wypowiedz na głos teorię o tym, co wydarzyło się w tym miejscu. Jeśli <strong>Mistrz Gry</strong> uzna, że miejsce może ją potwierdzić lub podważyć, wykonaj test @Rule[skill.awareness] przeciwko <strong>ST 14</strong>.</p><ul><li><p>@Rule[dice.boon]{+2 Korzyści}, jeśli twoja teoria wynika z już zebranych dowodów.</p></li><li><p>@Rule[dice.bane]{+2 Zguby}, jeśli to jedynie domysł albo od tamtej pory miejsce posprzątano, zadeptano lub ponownie zasiedlono.</p></li></ul><p>Przy <strong>Sukcesie</strong> ustalasz jeden prawdziwy fakt dotyczący teorii, który może ją poprzeć lub obalić. Przy @Rule[dice.criticalSuccess] ustalasz drugi fakt, który <strong>Mistrz Gry</strong> może zaczerpnąć z kwestii pominiętych przez twoją teorię.</p><p>Daną teorię można zbadać tylko raz. Nieudane dochodzenie nie oznacza, że teoria jest błędna, a jedynie że nie znaleziono potwierdzających ją dowodów.</p><p>Miejsce przemawia wyłącznie fizycznymi faktami: nigdy nie wskazuje sprawcy, motywu ani wypowiedzianych słów.</p>"
+                }
+            }
         },
         "Fulcrum": {
             "name": "Wspornik",
@@ -856,6 +883,17 @@
                     "name": "Zachowanie tempa",
                     "condition": "Blokujesz, Parujesz lub Unikasz nadchodzącego ataku wręcz.",
                     "description": "<p>Przekierowujesz siłę ataku wręcz, który cię nie trafił, tak aby uderzył innego sąsiedniego wroga. Atakujący musi ponownie rzucić kostką ataku, wybierając jako cel swojego sojusznika.</p><h3 class=\"divider\">Uwagi z testów gry</h3><p>Ta akcja nie jest jeszcze zautomatyzowana.</p>"
+                }
+            }
+        },
+        "Gallows Humor": {
+            "name": "Wisielczy humor",
+            "description": "<p>Nieszczęście łatwiej znieść, gdy ktoś z niego żartuje. Masz gotową uwagę na najgorsze chwile i wypowiadasz ją dokładnie wtedy, gdy jest potrzebna.</p>",
+            "actions": {
+                "Gallows Humor": {
+                    "name": "Wisielczy humor",
+                    "condition": "Widoczny sojusznik zostaje Osłabiony lub ponosi Krytyczną porażkę.",
+                    "description": "<p>Możesz zareagować na @Rule[dice.criticalFailure] sojusznika ponurym żartem jego lub swoim kosztem, przywracając mu @Rule[resource.morale] równe połowie twojej wartości @Rule[ability.presence].</p>"
                 }
             }
         },
@@ -941,13 +979,34 @@
             "name": "Gladiator",
             "description": "<p>Raz na rundę możesz wykonać @Rule[action.reaction]{Reakcję}, która obejmuje uderzenie, nie zużywający żadnego punktu @Rule[resource.focus]{Skupienia}.</p>"
         },
-        "Glyphweaving Journeyman": {
-            "name": "Czeladnik glifotwórstwa",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w zakresie nauk runicznych i przy wystarczającej ilości czasu jesteś w stanie wykonać niektóre z bardziej zaawansowanych procesów tworzenia glifów.</p><p>Podstawowe właściwości najczęściej spotykanych glifów i ich fraz są łatwe do zapamiętania bez pomocy materiałów źródłowych, ale nadal potrzebujesz książek, aby poznać rzadkie ideogramy i ich składniki.</p>"
+        "Grainwork": {
+            "name": "Znajomość słojów",
+            "description": "<p>Drewno nigdy nie jest jednolite. Czytasz słoje jak inni księgę i wiesz, że każdy drzewiec, trzonek i promień ma linię, wzdłuż której najłatwiej pęknie.</p>",
+            "actions": {
+                "Grainwork": {
+                    "name": "Znajomość słojów",
+                    "condition": "Masz wyposażone narzędzia łuczarskie.",
+                    "description": "<p>Drewno mówi ci, gdzie rosło, jak je sezonowano i gdzie ustąpi. Mając wyposażone <strong>Narzędzia łuczarskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz przedmiot wytworzony za pomocą @Rule[skill.fletching], który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong>, to, czy jest <strong>Uszkodzony</strong>, oraz czy drewno właściwie sezonowano. Z pocisku tkwiącego w ciele lub powierzchni odczytujesz także kierunek wystrzału i przebytą odległość. Nie poznajesz zaklęć, afiksów ani historii.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast rozszczepiasz niemagiczny drewniany przedmiot wzdłuż słojów: dotykany element, np. rygiel drzwi, szczebel drabiny lub oś wozu, albo posiadaną drewnianą broń, tarczę lub talizman, które nie są wyposażone. Rozdzielasz go jednym cichym ruchem tam, gdzie topór potrzebowałby minuty i narobił hałasu. Możesz też poświęcić <strong>10 minut</strong> na sabotowanie takiego wyrobu. Określasz warunek, przy którym zawiedzie; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.fletching].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do zdrowego drewna, możesz wykonać dowolny znany ci drewniany wyrób: podporę drzwi lub uginającej się belki, zapasową szprychę, wiosło albo kołek osi przywracający pojazd do użytku, garść strzał ze świeżego drewna, które polecą celnie przez jedną bitwę, zanim się wypaczą. Ściśle określone receptury nadal wymagają rzutu, ale takie wyroby poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
         },
-        "Glyphweaving Novice": {
-            "name": "Nowicjusz glifotwórstwa",
-            "description": "<p>Przeszedłeś szkolenie z podstaw tworzenia glifów i potrafisz pracować z większością popularnych glifów i rycin.</p><p>Nadal musisz korzystać z receptur i książek, aby zidentyfikować poszczególne glify i ich właściwości.</p>"
+        "Grapple": {
+            "name": "Chwyt",
+            "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak obezwładniać lub unieruchamiać przeciwników siłą fizyczną.</p>",
+            "actions": {
+                "Grapple": {
+                    "name": "Chwyt",
+                    "description": "<p>Próbujesz fizycznie unieruchomić lub obezwładnić przeciwnika. Wykonaj atak umiejętnością @Rule[skill.athletics] przeciwko sąsiadującemu celowi, przeciwstawiony jego pasywnej umiejętności @Rule[skill.athletics]. Jeśli się powiedzie, zarówno ty, jak i cel otrzymujecie stan @Condition[restrained] na <strong>1 rundę</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Pochwycony"
+                        },
+                        {
+                            "name": "Pochwycenie"
+                        }
+                    ]
+                }
+            }
         },
         "Hamstring": {
             "name": "Podcinanie",
@@ -1007,17 +1066,40 @@
                 }
             }
         },
-        "Heavy Weapon Proficiency": {
-            "name": "Biegłość w broni ciężkiej",
-            "description": "<p>Posiadasz doskonałą znajomość posługiwania się bronią bojową. Otrzymujesz rangę <strong>Specjalisty</strong> i premię <strong>+1 do umiejętności</strong> posługiwania się bronią <strong>Prostą</strong>, <strong>Ciężką</strong> i <strong>Wyważoną</strong>.</p>"
+        "Hearthwork": {
+            "name": "Sztuka kucharska",
+            "description": "<p>To ty pilnujesz, by wszyscy się najedli. Gorąca miska podana towarzyszowi po ciężkim dniu jest istotą twojego fachu i nigdy nie pozwalasz nikomu zasnąć z głodu.</p>",
+            "actions": {
+                "Hearthwork": {
+                    "name": "Sztuka kucharska",
+                    "condition": "Masz wyposażone narzędzia kucharskie.",
+                    "description": "<p>Jedzenie niesie historię tego, co z nim zrobiono. Mając wyposażone <strong>Narzędzia kucharskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz wyrób kulinarny, który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong>, to, czy się zepsuł, oraz dodane składniki. Jedząc potrawę przygotowaną przez kogoś innego, poznajesz jej przepis.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast psujesz niemagiczne jedzenie lub napój, którego możesz dotknąć, czyniąc danie, zawartość beczki lub racje oddziału niezdatnymi do uratowania. Możesz też podczas przygotowywania jedzenia lub napoju sabotować je, zachowując zdrowy wygląd i zapach. Określasz warunek, przy którym zawiodą; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.cooking].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do składników, możesz przygotować dowolne znane ci jedzenie lub napój zgodnie ze swoim zamiarem: od polowej owsianki przez weselny tort po nalewkę raz skosztowaną w obcym kraju. Ściśle określone receptury nadal wymagają rzutu, ale potrawy poza tym systemem przygotowujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
         },
-        "Heavy Weapon Training": {
-            "name": "Szkolenie z broni ciężkiej",
-            "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+        "Heavy Strike": {
+            "name": "Mocne uderzenie",
+            "description": "<p>Wiesz, jak używać ciężkiej broni do zadawania druzgocących ciosów, wkładając całą siłę w każdy zamach.</p>",
             "actions": {
                 "Heavy Strike": {
                     "name": "Mocne uderzenie",
-                    "description": "<p>Wykonujesz potężne <strong>uderzenie</strong> bronią główną. Atak jest wolniejszy, ale <strong>Wzmocniony</strong>, aby zadać dodatkowe obrażenia.</p>"
+                    "description": "<p>Wykonujesz potężne <strong>Uderzenie</strong> bronią w głównej ręce. Atak jest wolniejszy, ale zyskuje @Rule[action.empowered], aby zadać dodatkowe obrażenia.</p>"
+                }
+            }
+        },
+        "Hide": {
+            "name": "Ukrycie",
+            "description": "<p>Wykorzystujesz osłony, cień i bezruch, aby całkowicie zniknąć z oczu, uniknąć wykrycia lub przygotować zasadzkę.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Test Skradania jest rozstrzygany i oznacza cię jako ukrytego. Ukrycie kończy się samo, gdy wykonasz akcję bez cechy @Rule[action.subtle]. Wynik Skradania jest zapisywany, więc każdy, kto później szuka cię za pomocą @Action[default search], przeciwstawia mu swoją Świadomość. Crucible nie rejestruje jeszcze osobno, które stworzenia straciły cię z oczu, więc pokonanie jednego obserwatora ukrywa cię przed wszystkimi, a różnicę rozstrzyga Mistrz Gry. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>",
+            "actions": {
+                "Hide": {
+                    "name": "Ukrycie",
+                    "condition": "Nie jesteś związany walką.",
+                    "description": "<p>Wykonujesz pojedynczy test @Rule[skill.stealth] przeciwko pasywnej umiejętności @Rule[skill.awareness] najbardziej spostrzegawczego wroga w promieniu <strong>30 stóp</strong>, otrzymując @Rule[dice.bane]{+1 Zguba} za każdego kolejnego wroga, który może cię zauważyć. Jeśli żaden wróg nie jest wystarczająco blisko, test nie jest wymagany. Przy sukcesie pozostajesz ukryty do wykonania akcji bez cechy @Rule[action.subtle].</p>",
+                    "effects": [
+                        {
+                            "name": "Ukryty"
+                        }
+                    ]
                 }
             }
         },
@@ -1028,14 +1110,6 @@
         "Hulking Physique": {
             "name": "Masywna sylwetka",
             "description": "<p>Twoja potężna sylwetka nabiera masy. Twój @Rule[movement.size] wzrasta o 1, lecz dodatkowy ciężar cię spowalnia. Twój @Rule[movement.stride] i @Rule[defense.dodge] spadają o 2.</p>"
-        },
-        "Illumination Proficiency": {
-            "name": "Biegłość światłości",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Światłości. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeIllumination reveal], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
-        "Illusion Proficiency": {
-            "name": "Biegłość iluzji",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Iluzji. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeIllusion0000 seeming], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
         },
         "Impenetrable Guard": {
             "name": "Niezłomny strażnik",
@@ -1048,6 +1122,10 @@
         "Inexorable Flame": {
             "name": "Nieustępliwy płomień",
             "description": "<p>Zdajesz sobie sprawę, że ogień może się rozprzestrzeniać w sposób nieunikniony i niepowstrzymany. Twoje użycie <strong>Runy Płomienia</strong> zależy od <strong>@Rule[ability.wisdom]{Mądrości}</strong>, a nie <strong>@Rule[ability.intellect]{Intelektu}</strong>.</p>"
+        },
+        "Infiltrator": {
+            "name": "Infiltrator",
+            "description": "<p>Opanowujesz tradycyjne skradanie, wykorzystując cień i osłony, by umknąć uwadze czujnych strażników. Korzystając z @Action[Compendium.crucible.talent.Item.sneak00000000000 sneak], możesz wybrać do trzech stworzeń jednocześnie, rozstrzygając osobny test @Rule[skill.stealth] przeciwko pasywnej umiejętności @Rule[skill.awareness] każdego z nich.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Wszystkie trzy testy są rozstrzygane, ale Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu. Pokonanie jednego celu ukrywa cię więc tak samo jak pokonanie wszystkich trzech, a różnicę rozstrzyga Mistrz Gry. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia i traktował ten talent jako zwiększenie liczby przeciwników, którym możesz jednocześnie umknąć.</p>"
         },
         "Inflection: Compose": {
             "name": "Fleksja: Kompozycja",
@@ -1154,22 +1232,6 @@
                 }
             }
         },
-        "Intimidation Adept": {
-            "name": "Adept zastraszania",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Zastraszanie</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Intimidation Journeyman": {
-            "name": "Czeladnik zastraszania",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Zastraszanie</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Intimidation Master": {
-            "name": "Mistrz zastraszania",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Zastraszanie</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Intimidation Novice": {
-            "name": "Nowicjusz zastraszania",
-            "description": "<p>Rozumiesz podstawowe zasady działania gróźb i przymusu w celu osiągnięcia pożądanych rezultatów. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Zastraszanie</strong> i nie jesteś już uważany za osobę <strong>Niewyszkoloną</strong> w tej umiejętności.</p><p>Wiesz, jak wykorzystać proste przejawy przemocy lub jawne groźby, aby skłonić innych do podążania za tobą, ale nie jesteś zbyt taktowny.</p>"
-        },
         "Intimidator": {
             "name": "Zastraszacz",
             "description": "Specjalizujesz się w wykorzystywaniu swojej onieśmielającej prezencji, aby złamać morale przeciwników.",
@@ -1202,13 +1264,9 @@
             "name": "Nieposkromiony duch",
             "description": "Twoja wytrwałość daje ci nieposkromionego ducha, który opiera się napadom rozpaczy. Na początku swojej tury, jeśli nie masz stanu @Condition[broken], zyskujesz 1 punkt @Rule[resource.morale]{Morale}."
         },
-        "Jewelcraft Journeyman": {
-            "name": "Czeladnik szlifierstwa",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w sztuce jubilerskiej i potrafisz wykonać bardziej zaawansowane szlify i projekty, jeśli tylko masz na to czas.</p><p>Podstawowe właściwości większości popularnych klejnotów i ozdobnych metali są łatwe do zapamiętania bez pomocy materiałów referencyjnych, ale nadal potrzebujesz książek, aby właściwie obchodzić się z rzadkimi schematami i komponentami.</p>"
-        },
-        "Jewelcraft Novice": {
-            "name": "Nowicjusz szlifierstwa",
-            "description": "<p>Przeszedłeś szkolenie z podstaw jubilerstwa i potrafisz pracować z większością popularnych opraw i wzorów.</p><p>Nadal musisz korzystać ze schematów i książek, aby zidentyfikować kamienie szlachetne, ozdobne metale i ich właściwości.</p>"
+        "Jeweler's Mending": {
+            "name": "Naprawa jubilerska",
+            "description": "<p>Poluzowana oprawa, pęknięta obrączka, kamień wysunięty z łapki. Naprawiasz dzieła kunsztowniejsze niż te, które większość ludzi kiedykolwiek weźmie do rąk.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.jewelcraft] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
         },
         "Juggernaut": {
             "name": "Moloch",
@@ -1238,10 +1296,6 @@
         "Justiciar": {
             "name": "Justycjariusz",
             "description": "<p>Jesteś narzędziem sprawiedliwości. @Rule[dice.criticalSuccess]{Trafienia krytyczne} zmniejszają także @Rule[resource.morale]{Morale} przeciwnika o wartość nadwyżki obrażeń.</p>"
-        },
-        "Kinesis Proficiency": {
-            "name": "Biegłość kinetyki",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Kinetyki. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeKinesis00000 propel], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
         },
         "Kineturge": {
             "name": "Kineturg",
@@ -1285,27 +1339,19 @@
             "name": "Mniejsza regeneracja",
             "description": "<p>Twoja niezwykła wytrzymałość daje ci nadprzyrodzoną zdolność do szybkiego wyleczenia się z ran. Na początku swojej tury, jeśli nie jesteś @Condition[weakened], zyskujesz +1 do <strong>@Rule[resource.health]{Zdrowia}</strong>.</p>"
         },
-        "Life Proficiency": {
-            "name": "Biegłość życia",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Życia. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeLife00000000 bloom], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
-        "Light Weapon Proficiency": {
-            "name": "Biegłość w broni lekkiej",
-            "description": "<p>Posiadasz doskonałą znajomość posługiwania się bronią bojową. Otrzymujesz rangę <strong>Specjalisty</strong> i premię <strong>+1 do umiejętności</strong> posługiwania się bronią <strong>Lekką</strong> i <strong>Wyważoną</strong>.</p>"
-        },
-        "Light Weapon Training": {
-            "name": "Szkolenie z broni lekkiej",
-            "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
-            "actions": {
-                "Lunge": {
-                    "name": "Wykrok",
-                    "description": "<p>Rzucasz się do przodu zwinnie, wykonując atak z niespodziewaną szybkością, aby wykonać <strong>uderzenie</strong> przy użyciu broni, której siła ataku zależy od <strong>Zręczności</strong> przeciwko pojedynczemu celowi z zwiększonym zasięgiem <strong>+2 stopy</strong>.</p><p>Atak jest <strong>Trudny</strong>, ale nie zmieniasz swojej aktualnej pozycji, a atak ten nie powoduje Wycofania się.</p>"
-                }
-            }
-        },
         "Lightbringer": {
             "name": "Niosący światło",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Światłości. Kiedy rzucasz zaklęcie lub wykonujesz akcję wykorzystującą tę runę, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują stan @Condition[irradiated].</p><p>Efekt Napromieniowania trwa przez <strong>1 rundę</strong> oraz zadaje obrażenia typu <strong>Świetliste</strong>, których wielkość zależy od wartości atrybutu, z którym skaluje się twoja <strong>Runa Światłości</strong>, zarówno do <strong>@Rule[resource.health]{Zdrowia}</strong>, jak i do <strong>@Rule[resource.morale]{Morale}</strong>.</p>"
+        },
+        "Lunge": {
+            "name": "Wykrok",
+            "description": "<p>Potrafisz płynnie władać lekką bronią, zachowując dużą swobodę manewru i grację w walce.</p>",
+            "actions": {
+                "Lunge": {
+                    "name": "Wykrok",
+                    "description": "<p>Zwinnie wysuwasz się naprzód i atakujesz z nagłą, niespodziewaną szybkością, wykonując <strong>Uderzenie</strong> bronią skalującą się z @Rule[ability.dexterity] przeciwko jednemu celowi, ze zwiększonym zasięgiem o <strong>+2 stopy</strong>.</p><p>Atak ma cechę @Rule[action.difficult], ale nie zmieniasz pozycji i nie prowokujesz @Action[default reactiveStrike].</p>"
+                }
+            }
         },
         "Mark Prey": {
             "name": "Naznaczenie celu",
@@ -1325,36 +1371,6 @@
         "Martial Artist": {
             "name": "Mistrz sztuk walki",
             "description": "Wytrenowałeś swoje ciało, aby stało się niebezpieczną bronią. Twoje gołe pięści są traktowane jako broń dobrej jakości, co zwiększa ich obrażenia o +1."
-        },
-        "Mechanical Weapon Proficiency": {
-            "name": "Biegłość w broni mechanicznej",
-            "description": "<p>Posiadasz biegłą znajomość obsługi kusz, broni palnej i innych rodzajów broni mechanicznej. Otrzymujesz rangę <strong>Specjalisty</strong> oraz <strong>premię +1 do umiejętności</strong> w kategorii broni <strong>Mechanicznej</strong>.</p>"
-        },
-        "Mechanical Weapon Training": {
-            "name": "Szkolenie z broni mechanicznej",
-            "description": "<p>Znasz się na konstrukcji i obsłudze kusz, broni palnej i innych podobnych rodzajów uzbrojenia. Posiadasz <strong>Wyszkolenie</strong> w zakresie broni z kategorii <strong>Mechanicznej</strong>.</p>",
-            "actions": {
-                "Rapid Reload": {
-                    "name": "Szybkie przeładowanie",
-                    "description": "<p>Skupiasz się głęboko i uspokajasz nerwy, aby <strong>przeładować</strong> swoją broń mechaniczną z niezwykłą szybkością.</p>"
-                }
-            }
-        },
-        "Medicine Adept": {
-            "name": "Adept medycyny",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Medycyna</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Medicine Journeyman": {
-            "name": "Czeladnik medycyny",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Medycyna</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Medicine Master": {
-            "name": "Mistrz medycyny",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Medycyna</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Medicine Novice": {
-            "name": "Nowicjusz medycyny",
-            "description": "<p>Posiadasz podstawową wiedzę z zakresu anatomii, fizjologii i medycyny. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Medycyna</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Nauczyłeś się podstaw leczenia typowych ran i chorób oraz prowadzisz listę znanych związków alchemicznych i ziołowych, które można stosować w leczeniu określonych schorzeń. Po krótkim zbadaniu osoby rannej, chorej lub cierpiącej na inne dolegliwości jesteś w stanie postawić podstawową diagnozę i zastosować odpowiednie leczenie.</p>"
         },
         "Mender": {
             "name": "Znachor",
@@ -1388,20 +1404,6 @@
                 }
             }
         },
-        "Natural Weapon Proficiency": {
-            "name": "Biegłość w broni naturalnej",
-            "description": "<p>Płynnie posługujesz się naturalną bronią ciała. Otrzymujesz rangę <strong>Specjalisty</strong> oraz premię <strong>+1 do umiejętności</strong> z bronią z kategorii <strong>Naturalna</strong>.</p>"
-        },
-        "Natural Weapon Training": {
-            "name": "Szkolenie z broni naturalnej",
-            "description": "<p>Posiadasz rozbudowaną znajomość wykorzystywania cech własnego ciała jako naturalnej broni, w tym pazurów, szczęk, ogonów lub innych mechanizmów samoobrony. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się bronią z kategorii <strong>Naturalnej</strong>.</p>",
-            "actions": {
-                "Wild Strike": {
-                    "name": "Dzikie uderzenie",
-                    "description": "<p>Natychmiast po wykonaniu podstawowego uderzenia wykonujesz kolejne <strong>uderzenie</strong> o zmniejszonym koszcie przeciwko temu samemu celowi, używając innej broni <strong>Naturalnej</strong>, do której masz dostęp.</p>"
-                }
-            }
-        },
         "Necromancer": {
             "name": "Nekromanta",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Śmierci. Kiedy rzucasz zaklęcie lub wykonujesz akcję związaną z tą Runą, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują wystąpienie stanu @Condition[decaying].</p><p>Efekt Gnijący trwa przez <strong>3 rundy</strong> i zadaje połowę wartości atrybutu, od której zależy siła działania twojej <strong>Runy Śmierci</strong>, w postaci obrażeń od <strong>zepsucia</strong> do <strong>@Rule[resource.health]{Zdrowia}</strong> w każdej rundzie.</p>"
@@ -1421,9 +1423,9 @@
                 }
             }
         },
-        "Oblivion Proficiency": {
-            "name": "Biegłość nicości",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Nicości. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeOblivion0000 erase], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
+        "Open Vessel": {
+            "name": "Otwarte naczynie",
+            "description": "<p>Osadzasz pierwszy glif w setkach zwykłych rzeczy i wiesz, jak chętnie przyjmuje go nieskażony wyrób.</p>\n<p>Otrzymujesz @Rule[dice.boon]{+2 Korzyści} podczas wiązania afiksu z przedmiotem, który nie jest zaklęty.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju. Ten talent opisuje działanie Zaklinania po wdrożeniu wiązania glifów.</p>"
         },
         "Operator": {
             "name": "Operator",
@@ -1443,6 +1445,21 @@
             "name": "Magia sytuacyjna",
             "description": "<p>Twoja szybka reakcja pozwala wykorzystać krótkie okazje. Możesz wykonać akcję @Action[default reactiveStrike] za pomocą gestu <strong>Dotyku</strong> zamiast ataku bronią do walki wręcz.</p>"
         },
+        "Orbiting Aegis": {
+            "name": "Krążąca egida",
+            "description": "<p>Potrafisz wprawić swój przybór w samodzielny ruch wokół siebie, aby odbijał ciosy, które inaczej by cię dosięgły.</p>",
+            "actions": {
+                "Orbiting Aegis": {
+                    "name": "Krążąca egida",
+                    "description": "<p>Wprawiasz <strong>Talizman</strong> w obronny ruch po orbicie, który trwa do odwołania. Dopóki Egida krąży, a ty masz wyposażony <strong>Talizman</strong>, otrzymujesz premię do obrony @Rule[defense.block] równą bieżącemu @Rule[resource.focus], maksymalnie +3. Za każdym razem, gdy Egida odbije cios, wydajesz @Rule[resource.focus]{1 Skupienia}.</p><p>Odwołaj Egidę, usuwając jej efekt.</p>",
+                    "effects": [
+                        {
+                            "name": "Krążąca egida"
+                        }
+                    ]
+                }
+            }
+        },
         "Overwatch": {
             "name": "Czuwający",
             "description": "<p>Masz pole bitwy na celowniku, gotowy ukarać każdego wroga, który znajdzie się w zasięgu twojego ognia. Rzucający zaklęcia przed tobą ryzykuje nie tylko trafienie z twojej broni, ale także przerwanie swojej inkantacji.</p>",
@@ -1457,6 +1474,10 @@
         "Patient Deflection": {
             "name": "Rozważne odparcie",
             "description": "Twoja biegłość w sztukach walki pozwala ci unikać lub odbijać ciosy równie skutecznie, jak ciężko opancerzony wojownik. Gdy jesteś nieuzbrojony lub posługujesz się wyłącznie bronią naturalną, połowa twojej wartości @Rule[ability.wisdom]{Mądrości} przyczynia się do twojej obrony @Rule[defense.parry]{Parowania}."
+        },
+        "Patient Soul": {
+            "name": "Cierpliwa dusza",
+            "description": "<p>Bogate doświadczenie uczy cię, że leczenia ran duszy nie można przyspieszyć — wymaga systematycznego wysiłku. Twoja <strong>Runa duszy</strong> skaluje się z @Rule[ability.wisdom] zamiast z @Rule[ability.presence].</p>"
         },
         "Peltast": {
             "name": "Peltasta",
@@ -1488,25 +1509,13 @@
                 }
             }
         },
-        "Performance Adept": {
-            "name": "Adept występów",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Występy</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Performance Journeyman": {
-            "name": "Czeladnik występów",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Występy</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Performance Master": {
-            "name": "Mistrz występów",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Występy</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Performance Novice": {
-            "name": "Nowicjusz występów",
-            "description": "<p>Nauczyłeś się podstawowych praktyk związanych ze sztuką i rozrywką. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Występów</strong>i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Znasz kilka popularnych tańców, masz zbiór znanych opowieści i prawdopodobnie potrafisz zaśpiewać lub zagrać kilka popularnych piosenek. Być może nauczyłeś się grać na jednym lub dwóch instrumentach, a Twoje umiejętności posługiwania się pędzlem lub piórem są na tyle dobre, że prawdopodobnie potrafisz stworzyć całkiem niezłe dzieło sztuki.</p>"
-        },
         "Perspicacity": {
             "name": "Przenikliwość",
             "description": "<p>Orientujesz się w otoczeniu bez zatrzymywania się i rozglądania. Możesz zrezygnować w tej <strong>rundzie</strong> ze @Rule[movement.freeMovement]{Swobodnego ruchu}, aby wykonać akcję @Action[default search] bez wydawania punktów @Rule[resource.action]{Akcji}.</p>"
+        },
+        "Piercing Bolts": {
+            "name": "Przeszywające pociski",
+            "description": "<p>Uczysz się nadawać pociskom igłowy szpic, który przenika zarówno osłony, jak i łuski. Twoje ataki <strong>Talizmanem</strong> ignorują <strong>2 punkty</strong> <strong>Odporności</strong> celu.</p>"
         },
         "Pinning Shot": {
             "name": "Strzał przyszpilający",
@@ -1624,20 +1633,6 @@
                 }
             }
         },
-        "Projectile Weapon Proficiency": {
-            "name": "Biegłość w broni miotanej",
-            "description": "<p>Posiadasz biegłą znajomość posługiwania się bronią miotającą. Otrzymujesz rangę <strong>Specjalisty</strong> oraz <strong>+1 premii do umiejętności</strong> w zakresie broni z kategorii <strong>Miotana</strong>.</p>"
-        },
-        "Projectile Weapon Training": {
-            "name": "Szkolenie z broni miotanej",
-            "description": "<p>Posiadasz podstawową wiedzę na temat łucznictwa i innych rodzajów broni miotanej. Nie jesteś już traktowany jako <strong>Niewyszkolony</strong> w zakresie broni z kategorii <strong>Miotanej</strong>.</p>",
-            "actions": {
-                "Quick Draw": {
-                    "name": "Szybkie naciągnięcie",
-                    "description": "<p>Pod presją możesz spróbować wystrzelić, choć z mniejszą dokładnością. Wykonujesz <strong>uderzenie</strong>, które jest <strong>Trudne</strong>, ale ma zmniejszony koszt Akcji.</p>"
-                }
-            }
-        },
         "Provocateur": {
             "name": "Prowokator",
             "description": "<p>Specjalizujesz się w złośliwych ripostach, które mają na celu podkreślenie wad przeciwnika. Podczas walki możesz rzucać dowcipne uwagi, które prowokują wrogów.</p>",
@@ -1658,6 +1653,27 @@
             "name": "Piromanta",
             "description": "<p>Posiadasz wysokie umiejętności w tworzeniu Runy Płomienia. Kiedy rzucasz zaklęcie lub wykonujesz akcję wykorzystującą tę Runę, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują stan @Condition[burning].</p><p>Efekt Płonący trwa przez <strong>3 rundy</strong> i zadaje połowę wartości atrybutu, od której skaluje się twoja <strong>Runa Płomienia</strong>, jako obrażenia <strong>ogniste</strong> zarówno do <strong>@Rule[resource.health]{Zdrowia}</strong>, jak i <strong>@Rule[resource.morale]{Morale}</strong>.</p>"
         },
+        "Quick Draw": {
+            "name": "Szybkie naciągnięcie",
+            "description": "<p>Masz podstawowe wyszkolenie w łucznictwie i posługiwaniu się inną bronią miotającą.</p>",
+            "actions": {
+                "Quick Draw": {
+                    "name": "Szybkie naciągnięcie",
+                    "description": "<p>Potrafisz oddać strzał pod presją, choć z mniejszą celnością. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.difficult], ale ze zmniejszonym kosztem @Rule[resource.action].</p>"
+                }
+            }
+        },
+        "Quickening": {
+            "name": "Ożywienie",
+            "description": "<p>Lata wiązania zaklęć nauczyły twoje dłonie wyczuwać magię przez skórę i stal. Niezależnie od tego, czy glif osadzono niedawno, czy dawno wniknął w strukturę materiału, wiesz, że tam jest.</p>",
+            "actions": {
+                "Quickening": {
+                    "name": "Ożywienie",
+                    "condition": "Masz wyposażone narzędzia zaklinacza.",
+                    "description": "<p>Mając wyposażone <strong>Narzędzia zaklinacza</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Wystarczy dotknąć przedmiotu, aby rozpoznać, czy jest zaklęty, niezależnie od tego, do kogo należy. Dłuższe badanie pozwala poznać jego afiksy oraz pozostałą niewykorzystaną pojemność.</p></li><li><p><strong>Zniszczenie.</strong> Dotykasz przedmiotu z drobnym zaklęciem, które wciąż czeka na spełnienie warunku, i rozpraszasz je, niezależnie od tego, czy jest twoim dziełem, czy innego zaklinacza. Sam przedmiot nie doznaje uszczerbku. Możesz też ukryć zaklęcie przedmiotu na <strong>10 minut</strong>, aby wydawał się niemagiczny każdemu, czyje pasywne @Rule[skill.enchanting] nie przewyższa twojego, choć nie traci on nic ze swojej mocy.</p></li><li><p><strong>Tworzenie.</strong> Nasycasz znaną ci <strong>Runą</strong> przedmiot, którego żaden wymiar nie przekracza stopy, nadając mu moc wykonania jednego prostego zadania po spełnieniu wskazanego warunku. Zaklęcie trwa, dopóki przedmiot nie wykona tego zadania raz lub nie upłyną <strong>24 godziny</strong>.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
+        },
         "Rallying Cry": {
             "name": "Okrzyk bojowy",
             "description": "<p>Twoja obecność jako przywódcy na polu bitwy wzmacnia i przywraca morale twoich sojuszników.</p>",
@@ -1673,9 +1689,40 @@
                 }
             }
         },
+        "Rapid Countermeasure": {
+            "name": "Szybkie przeciwdziałanie",
+            "description": "<p>Ogień, mróz, kwas i wyładowania podlegają zasadom, które wskazują również, jak im przeciwdziałać. Każdy adept nauki potrafi je wyrecytować. Niewielu jednak umie znaleźć właściwą fiolkę po omacku, gdy towarzysz wciąż płonie.</p>",
+            "actions": {
+                "Rapid Countermeasure": {
+                    "name": "Szybkie przeciwdziałanie",
+                    "condition": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
+                    "description": "<p>Tłumisz, gasisz, neutralizujesz lub uziemiasz reakcję żywiołową dotykającą sojusznika w zasięgu dotyku. Usuń z celu jedno wystąpienie stanu @Condition[burning], @Condition[freezing], @Condition[corroding] lub @Condition[shocked].</p><p>Odczynniki pochodzą z twoich <strong>Narzędzi</strong> i nie są osobno ewidencjonowane.</p>"
+                }
+            }
+        },
+        "Rapid Reload": {
+            "name": "Szybkie przeładowanie",
+            "description": "<p>Znasz budowę i zastosowanie kusz, broni palnej i podobnego uzbrojenia.</p>",
+            "actions": {
+                "Rapid Reload": {
+                    "name": "Szybkie przeładowanie",
+                    "description": "<p>Skupiasz się głęboko i uspokajasz nerwy, aby <strong>przeładować</strong> swoją broń mechaniczną z niezwykłą szybkością.</p>"
+                }
+            }
+        },
         "Recognize Spellcraft": {
             "name": "Rozpoznawanie czarów",
             "description": "<p>Potrafisz interpretować tajemnicze zaklęcia innych, aby rozpoznać naturę ich magii. Kiedy wróg znajdujący się w odległości do 40 stóp, którego widzisz i słyszysz, zaczyna rzucać zaklęcie, możesz zidentyfikować jego Runę, jeśli również znasz tę Runę.</p>"
+        },
+        "Refocus": {
+            "name": "Ponowne skupienie",
+            "description": "<p>Rozumiesz tajemne zastosowania talizmanów, kul, ognisk i podobnych przyborów do kierowania magią lub wzmacniania czaroznawstwa.</p>",
+            "actions": {
+                "Refocus": {
+                    "name": "Ponowne skupienie",
+                    "description": "<p>Używasz wyposażonego <strong>Talizmanu</strong>, aby spróbować odzyskać nieco @Rule[resource.focus]. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.harmless] przeciwko własnej obronie @Rule[defense.madness].</p><p>Przy sukcesie odzyskujesz @Rule[resource.focus]{+1 Skupienia}, jeśli używasz jednoręcznego <strong>Talizmanu</strong>, lub @Rule[resource.focus]{+2 Skupienia}, jeśli używasz dwuręcznego <strong>Talizmanu</strong>. Przy @Rule[dice.criticalSuccess] ilość odzyskanego @Rule[resource.focus] zwiększa się o dodatkowe +1.</p>"
+                }
+            }
         },
         "Repercussive Block": {
             "name": "Blok odbicia",
@@ -1695,6 +1742,10 @@
         "Rimecaller": {
             "name": "Wywoływacz mrozu",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Mrozu. Kiedy rzucasz zaklęcie lub wykonujesz akcję wykorzystującą tę Runę, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują nałożenie stanu @Condition[freezing]. </p><p>Efekt zamrożenia trwa <strong>1 rundę</strong>, przekształca połowę wartości atrybutu, od której skaluje się twoja <strong>Runa Mrozu</strong>, w obrażenia od <strong>mrozu</strong> zadane <strong>@Rule[resource.health]{Zdrowiu}</strong> oraz nakłada stan @Condition[slowed].</p>"
+        },
+        "Rout": {
+            "name": "Rozgromienie",
+            "description": "<p>Rozumiesz, że panika jest zaraźliwa — trzeba ją tylko wywołać. Gdy sprawisz, że wróg otrzyma stan @Condition[broken] lub @Condition[insane], każdy przeciwnik w promieniu <strong>10 stóp</strong>, który widzi to stworzenie, otrzymuje obrażenia @Rule[resource.morale] równe twojej wartości @Rule[ability.presence].</p>"
         },
         "Rune: Control": {
             "name": "Runa: Kontrola",
@@ -1863,25 +1914,13 @@
                 }
             }
         },
-        "Science Adept": {
-            "name": "Adept nauki",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Nauka</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Science Journeyman": {
-            "name": "Czeladnik nauki",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Nauka</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Science Master": {
-            "name": "Mistrz nauki",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Nauka</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Science Novice": {
-            "name": "Nowicjusz nauki",
-            "description": "<p>Nauczyłeś się badać otaczający Cię świat poprzez ustrukturyzowaną obserwację, matematykę, fizykę, chemię i inne dyscypliny. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Nauka</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Znasz podstawowe zasady matematyki, fizyki, chemii i innych nauk ścisłych. Wiesz, jak konstruować i używać proste maszyny w celu ułatwienia wykonywania zadań fizycznych. Znasz niektóre z bardziej powszechnie rozumianych teorii naukowych i mając odpowiednią ilość czasu na studiowanie bardziej złożonych maszyn, możesz być w stanie przynajmniej je obsługiwać.</p>"
-        },
         "Seasoned Veteran": {
             "name": "Doświadczony weteran",
             "description": "<p>Twoje doświadczenie na polu bitwy sprawia, że jesteś przyzwyczajony do walki z wieloma przeciwnikami. Twoje <strong>@Rule[movement.engagement]{Zaangażowanie}</strong> wzrasta o +1, co pozwala ci jednocześnie walczyć z większą liczbą sąsiadujących przeciwników.</p>"
+        },
+        "Second Skin": {
+            "name": "Druga skóra",
+            "description": "<p>Tak długo nosisz pancerz, że nie wydaje ci się już ciężarem. Pasy leżą tam, gdzie powinny, ciężar równomiernie spoczywa na ciele, a jego wagę przestajesz zauważać już dawno temu.</p><p>Wyposażony <strong>Pancerz</strong> wlicza się do przenoszonego obciążenia tylko w połowie swojej wagi.</p>"
         },
         "Second Wind": {
             "name": "Drugie tchnienie",
@@ -1896,6 +1935,21 @@
         "Sentinel": {
             "name": "Strażnik",
             "description": "<p>Karzesz tych, którzy próbują ominąć twoją obronę. Gdy zadasz obrażenia wrogowi za pomocą @Action[default reactiveStrike], istota ta otrzymuje @Condition[slowed] do końca swojej następnej tury.</p>"
+        },
+        "Sentinel Bolts": {
+            "name": "Strażnicze pociski",
+            "description": "<p>Otaczasz się pierścieniem wyczekujących iskier, powoli krążących wokół ciebie. Same pełnią wartę i uderzają bez rozkazu.</p>",
+            "actions": {
+                "Sentinel Bolts": {
+                    "name": "Strażnicze pociski",
+                    "description": "<p>Otaczasz się aurą towarzyszących ci iskier z cechą @Rule[action.maintained], kosztem @Rule[resource.focus]{1 Skupienia} na turę. Każdy wróg, który wejdzie w aurę lub zakończy w niej turę, zostaje zaatakowany <strong>Talizmanem</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Aura jest umieszczana i podtrzymywana, ale jej ataki przeciwko wrogom wchodzącym do niej lub kończącym w niej turę nie są jeszcze zautomatyzowane.</p>",
+                    "effects": [
+                        {
+                            "name": "Strażnicze pociski"
+                        }
+                    ]
+                }
+            }
         },
         "Shapeshifter": {
             "name": "Zmiennokształtny",
@@ -1916,6 +1970,21 @@
                 }
             }
         },
+        "Shield Bash": {
+            "name": "Uderzenie tarczą",
+            "description": "<p>Jesteś wprawiony w walce z tarczą, używając jej do uderzania przeciwników i wytrącania ich z równowagi.</p>",
+            "actions": {
+                "Shield Bash": {
+                    "name": "Uderzenie tarczą",
+                    "description": "<p>Po wykonaniu podstawowej akcji @Action[default strike] bronią główną wykonujesz <strong>Uderzenie</strong> tarczą i nakładasz stan @Condition[staggered] na <strong>1 rundę</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Uderzenie tarczą"
+                        }
+                    ]
+                }
+            }
+        },
         "Shield Charge": {
             "name": "Szarża tarczą",
             "description": "<p>Technika obronna, w której pędzisz do przodu, uderzając i odpychając przeciwników ze swojej drogi. Pędzisz do 20 stóp w linii prostej i wykonujesz <strong>uderzenie</strong> tarczą w każdego kolejnego przeciwnika na swojej drodze.</p>",
@@ -1923,25 +1992,6 @@
                 "Shield Charge": {
                     "name": "Szarża tarczą",
                     "description": "<p>Pędzisz do przodu w linii prostej, przechodząc przez przestrzeń wszystkich napotkanych stworzeń i wykonując <strong>uderzenie</strong> przeciwko każdemu kolejnemu przeciwnikowi. Każde stworzenie, które otrzymało <strong>@Rule[dice.criticalSuccess]{Trafienie krytyczne}</strong> w wyniku ataku, może zostać zepchnięte do wybranej przez ciebie sąsiedniej przestrzeni. Nie możesz zakończyć szarży w tej samej przestrzeni, co inne stworzenie.</p>"
-                }
-            }
-        },
-        "Shield Combat Proficiency": {
-            "name": "Biegłość w walce tarczą",
-            "description": "<p>Posiadasz biegłą znajomość posługiwania się tarczami w walce. Otrzymujesz rangę <strong>Specjalisty</strong> oraz <strong>+1 premii do umiejętności</strong> w zakresie broni z kategorii <strong>Tarcza</strong>.</p>"
-        },
-        "Shield Combat Training": {
-            "name": "Szkolenie z walki tarczą",
-            "description": "<p>Jesteś wprawiony w walce z tarczą, używając jej do uderzania przeciwników i wytrącania ich z równowagi. Masz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Tarcza</strong>.</p>",
-            "actions": {
-                "Shield Bash": {
-                    "name": "Uderzenie tarczą",
-                    "description": "<p>Po wykonaniu podstawowego uderzenia bronią główną, wykonujesz <strong>uderzenie</strong> tarczą, powodując stan @Condition[staggered] na jedną rundę.</p>",
-                    "effects": [
-                        {
-                            "name": "Uderzenie tarczą"
-                        }
-                    ]
                 }
             }
         },
@@ -1964,33 +2014,32 @@
                 }
             }
         },
-        "Smithing Journeyman": {
-            "name": "Czeladnik kowalstwa",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w zakresie kowalstwa i jesteś w stanie opanować niektóre z bardziej zaawansowanych technik i schematów, jeśli tylko masz na to czas.</p><p>Podstawowe właściwości większości popularnych metali są dla Ciebie łatwe do zapamiętania bez pomocy materiałów źródłowych, ale nadal potrzebujesz książek, aby zapoznać się z rzadszymi schematami i stopami.</p>"
+        "Slow Simmer": {
+            "name": "Powolne gotowanie",
+            "description": "<p>Doglądasz ognia i garnka, a twoja pomysłowość pozwala gotować w warunkach dalekich od idealnych.</p><p>Przygotowany przez ciebie posiłek działa przez <strong>16 godzin</strong> zamiast 8. Ci, którzy go zjedzą, usuwają dodatkową ilość @Rule[resource.wounds] i @Rule[resource.madness] równą połowie twojej wartości @Rule[ability.wisdom], gdy @Action[default rest] dobiegnie końca. Możesz przygotować posiłek wszędzie tam, gdzie drużyna w ogóle może <strong>Odpocząć</strong>, bez ognia czy schronienia.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Posiłki nie są jeszcze wdrożone. Ten talent opisuje działanie rzemiosła @Rule[skill.cooking], gdy przygotowywanie posiłku stanie się czynnością <strong>Odpoczynku</strong>.</p>"
         },
-        "Smithing Novice": {
-            "name": "Nowicjusz kowalstwa",
-            "description": "<p>Przeszedłeś szkolenie z podstaw kowalstwa i potrafisz pracować z większością popularnych metali.</p><p>Nadal musisz korzystać ze schematów i książek, aby zidentyfikować poszczególne stopy i ich właściwości.</p>"
+        "Smith's Mending": {
+            "name": "Naprawa kowalska",
+            "description": "<p>Naprawiasz dość zniszczonej stali, by wiedzieć, że pęknięcie to tylko sposób, w jaki metal zdradza, jak go wykonano. Z młotem i godziną czasu potrafisz przekonać go do powrotu.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.smithing] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult]. </p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
         },
         "Snakeblood": {
             "name": "Wężowa krew",
             "description": "Twoja nadprzyrodzona wytrzymałość sprawia, że jesteś odporny na trucizny i toksyny. Zyskujesz +5 do odporności na obrażenia od trucizny."
         },
-        "Society Adept": {
-            "name": "Adept społeczeństwa",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Społeczeństwo</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Society Journeyman": {
-            "name": "Czeladnik społeczeństwa",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Społeczeństwo</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Society Master": {
-            "name": "Mistrz społeczeństwa",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Społeczeństwo</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Society Novice": {
-            "name": "Nowicjusz społeczeństwa",
-            "description": "<p>Poznałeś podstawowe elementy składowe społeczeństwa, obyczaje, wierzenia, historię i politykę, które mają bezpośredni wpływ na rozwój kultury. Otrzymałeś rangę <strong>Nowicjusza</strong> w umiejętności <strong>Społeczeństwo</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Rozumiesz, że historia i polityka mają znaczący wpływ na sposób podejmowania decyzji na najwyższych i najniższych szczeblach społeczeństwa oraz na to, jak tradycja często wpływa na podgrupy społeczne, powodując ich wzajemną rywalizację.</p>"
+        "Sneak": {
+            "name": "Przekradanie",
+            "description": "<p>Poruszasz się cicho i ostrożnie, aby jeden przeciwnik stracił świadomość twojej pozycji, wymykając się jego uwadze, gdy jest zajęty czymś innym.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Test Skradania jest rozstrzygany i oznacza cię jako ukrytego na czas działania efektu. Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu, więc rozstrzyga to Mistrz Gry: cel jest traktowany jako @Condition[unaware] względem ciebie na potrzeby akcji sprawdzających ten stan, choć sam stan nie jest nakładany, a widoczność żetonu nie ulega zmianie. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>",
+            "actions": {
+                "Sneak": {
+                    "name": "Przekradanie",
+                    "description": "<p>Wybierz jednego widocznego wroga w odległości co najmniej <strong>20 stóp</strong>. Wykonaj test @Rule[skill.stealth] przeciwko jego pasywnej umiejętności @Rule[skill.awareness]. Przy sukcesie stworzenie traci cię z oczu do początku twojej następnej tury lub do chwili, gdy wykonasz wymierzoną w nie akcję bez cechy @Rule[action.subtle]. Przy @Rule[dice.criticalSuccess] efekt trwa zamiast tego <strong>2 rundy</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Przekradanie się"
+                        }
+                    ]
+                }
+            }
         },
         "Soothe": {
             "name": "Uspokojenie",
@@ -2006,13 +2055,19 @@
             "name": "Czarownik",
             "description": "<p>Twoja magia jest głęboko instynktowna, a twoja praktyka rzucania zaklęć wymyka się tradycyjnemu akademickiemu rozumieniu.</p><p>Nie możesz rzucać <strong>Zaklęć Ikonicznych</strong>, ale kiedy rzucasz zaklęcie przy użyciu <strong>Fleksji</strong>, zadaje ono dodatkowe <strong>+1 obrażeń</strong> za każde posiadane przez ciebie miejsce na Zaklęcie Ikoniczne.</p>"
         },
-        "Soul Proficiency": {
-            "name": "Biegłość duszy",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Duszy. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeSoul00000000 evoke], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
-        },
         "Spellblade": {
             "name": "Zaklęte ostrze",
             "description": "<p>Jesteś tajemniczym wojownikiem, który potrafi połączyć uderzenia i zaklęcia, wykorzystując w walce zarówno techniki walki wręcz, jak i magiczne. Fizyczne uderzenia twojej broni częściowo zastępują gesty somatyczne tradycyjnej magii.</p><p>Kiedy dzierżysz broń <strong>do walki wręcz</strong> jako broń główną, zaklęcia rzucane za pomocą <strong>Gestu: Uderzenie</strong> korzystają z premii do obrażeń twojej broni.</p><p>Natychmiast po wykonaniu <strong>ataku</strong> bronią do walki wręcz możesz rzucić zaklęcie, którego koszt <strong>@Rule[resource.action]{Akcji}</strong> zostanie zmniejszony o 1.</p>"
+        },
+        "Spellcatch": {
+            "name": "Przechwycenie zaklęcia",
+            "description": "<p>Rzucone w ciebie zaklęcie jest czymś, co można pochwycić, a nie tylko ominąć. Uczysz się techniki chwytania nadlatującego zaklęcia <strong>Talizmanem</strong> i wydobywania jego esencji do własnych celów.</p>",
+            "actions": {
+                "Spellcatch": {
+                    "name": "Przechwycenie zaklęcia",
+                    "description": "<p>Gdy stajesz się celem <strong>Zaklęcia</strong>, możesz pochwycić je swoim <strong>Talizmanem</strong>. <strong>Zaklęcie</strong> nie wywiera na ciebie wpływu, a ty odzyskujesz @Rule[resource.focus] równe ilości @Rule[resource.focus] wydanej na jego rzucenie.</p>\n<h3 class=\"divider\">Uwagi do testów gry</h3>\n<p>Ta akcja nie jest jeszcze zautomatyzowana.</p>"
+                }
+            }
         },
         "Spellmute": {
             "name": "Wyciszenie czarów",
@@ -2037,29 +2092,9 @@
                 }
             }
         },
-        "Stealth Adept": {
-            "name": "Adept skradania",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Skradanie</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Stealth Journeyman": {
-            "name": "Czeladnik skradania",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Skradanie</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Stealth Master": {
-            "name": "Mistrz skradania",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Skradanie</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Stealth Novice": {
-            "name": "Nowicjusz skradania",
-            "description": "<p>Przeszedłeś szkolenie z podstaw skradania się, infiltracji i podstępów. Otrzymujesz rangę <strong>Nowicjusza</strong> w umiejętności <strong>Skradanie się</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności.</p><p>Wiesz, jak wykorzystać światło i cień, aby ukryć swoją obecność, jak rozłożyć ciężar ciała podczas chodzenia, aby poruszać się ciszej, a także nauczyłeś się kilku sztuczek pozwalających wtopić się w tłum. Potrafisz zachowywać się niewzruszenie w otoczeniu innych osób, ukrywać się w zaciemnionym pomieszczeniu i poruszać się na tyle cicho, aby uniknąć wykrycia przez przeciętną osobę.</p>"
-        },
         "Still Lake": {
             "name": "Spokojne jezioro",
             "description": "<p>Twoje doświadczenia życiowe zapewniają spokój, który pozwala ci oprzeć się próbom manipulacji ze strony innych.</p><p><strong>Ataki umiejętności</strong> skierowane przeciwko tobie z dowolnej umiejętności <strong>Społecznej</strong> są wykonywane z @Rule[dice.bane]{+2 Zgubami}.</p>"
-        },
-        "Storm Proficiency": {
-            "name": "Biegłość burzy",
-            "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Burzy. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji @Action[Compendium.crucible.talent.Item.runeStorm0000000 energize], zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
         },
         "Strategic Repositioning": {
             "name": "Strategiczna reorganizacja",
@@ -2135,27 +2170,9 @@
                 }
             }
         },
-        "Tailoring Journeyman": {
-            "name": "Czeladnik krawiectwa",
-            "description": "<p>Posiadasz profesjonalne doświadczenie w sztuce tkactwa i przy odpowiedniej ilości czasu potrafisz wykonać niektóre z bardziej zaawansowanych technik krawieckich.</p><p>Łatwo zapamiętujesz podstawowe właściwości większości popularnych tkanin i nici bez konieczności korzystania z materiałów źródłowych, ale nadal potrzebujesz książek, aby zapoznać się z rzadziej spotykanymi wzorami i materiałami.</p>"
-        },
-        "Tailoring Novice": {
-            "name": "Nowicjusz krawiectwa",
-            "description": "<p>Przeszedłeś szkolenie z podstaw krawiectwa i potrafisz pracować z większością popularnych tkanin i wykrojów.</p><p>Nadal musisz korzystać z wzorów i książek, aby rozpoznawać tkaniny, skóry i ich właściwości.</p>"
-        },
-        "Talisman Weapon Proficiency": {
-            "name": "Biegłość w talizmanach",
-            "description": "<p>Posiadasz biegłą wiedzę na temat używania talizmanów, kul, ognisk lub innych podobnych broni. Otrzymujesz rangę <strong>Specjalisty</strong> oraz <strong>+1 premii do umiejętności</strong> w zakresie broni z kategorii <strong>Talizmanów</strong>.</p>"
-        },
-        "Talisman Weapon Training": {
-            "name": "Szkolenie z talizmanów",
-            "description": "<p>Rozumiesz tajemnicze zastosowanie talizmanów, kul, ognisk lub innych podobnych narzędzi służących do kierowania magią lub wzmacniania zaklęć. Posiadasz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Talizmanów</strong>.</p>",
-            "actions": {
-                "Refocus": {
-                    "name": "Ponowne skupienie",
-                    "description": "<p>Używasz wyposażonego Talizmanu, aby spróbować odzyskać trochę <strong>Skupienia</strong>. Wykonujesz <strong>Nieszkodliwe</strong> <strong>uderzenie</strong> przeciwko własnemu progowi <strong>Mobilizacji</strong>.</p><p>W przypadku sukcesu odzyskujesz <strong>+1 punkt Skupienia</strong>, jeśli używasz talizmanu jednoręcznego, i <strong>+2 punkty Skupienia</strong>, jeśli używasz talizmanu dwuręcznego. W przypadku krytycznego sukcesu ilość odzyskanego Skupienia wzrasta o dodatkowy +1 punkt.</p>"
-                }
-            }
+        "Tailor's Mending": {
+            "name": "Naprawa krawiecka",
+            "description": "<p>Rozdarta tkanina i pęknięta skóra nie budzą w tobie obaw. Gorsze rzeczy udaje ci się przywrócić do stanu, w którym ktoś założyłby je do walki.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.tailoring] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
         },
         "Telekinetic": {
             "name": "Telekineza",
@@ -2171,6 +2188,10 @@
                     ]
                 }
             }
+        },
+        "Tenacious Control": {
+            "name": "Nieustępliwa kontrola",
+            "description": "<p>Twoja fizyczna krzepa stanowi oparcie, dzięki któremu zyskujesz przewagę potrzebną do naginania woli wrogów. Twoja <strong>Runa kontroli</strong> skaluje się z @Rule[ability.toughness] zamiast z @Rule[ability.wisdom].</p>"
         },
         "Testudo": {
             "name": "Testudo",
@@ -2191,6 +2212,21 @@
                 "Thread the Needle": {
                     "name": "Nawlekanie igły",
                     "description": "<p>Wystrzeliwujesz precyzyjny strzał w walce wręcz, celując w wroga, z którym walczy jeden z twoich sojuszników.</p>"
+                }
+            }
+        },
+        "Tormentor": {
+            "name": "Dręczyciel",
+            "description": "<p>Ducha, którego można podnieść, można równie skutecznie złamać. Zaklęcia tworzone za pomocą <strong>Runy duszy</strong> stają się zaklęciami udręki. Zadają obrażenia typu @Rule[damageType.psychic] zasobowi @Rule[resource.morale] zamiast go przywracać, a odpiera się je obroną @Rule[defense.willpower].</p>"
+        },
+        "Tracery": {
+            "name": "Kunszt kreski",
+            "description": "<p>Lata pracy piórem nadały twojej dłoni pewność. Czy kreślisz glif, czy iluminujesz manuskrypt, twoje linie są nieskazitelne i precyzyjne.</p>",
+            "actions": {
+                "Tracery": {
+                    "name": "Kunszt kreski",
+                    "condition": "Masz wyposażone narzędzia glifotwórcy.",
+                    "description": "<p>Mając wyposażone <strong>Narzędzia glifotwórcy</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz glif lub zwój zaklęcia, który możesz wziąć do rąk, poznając jego stopień <strong>Jakości</strong> oraz zapewniany afiks lub składniki czaroznawstwa. Możesz też badać dzieło pisane lub malowane, ustalając, czy zmieniono je od czasu powstania, chyba że zrobił to ktoś, czyje pasywne @Rule[skill.glyphweaving] przewyższa twoje.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast niszczysz glif, zwój zaklęcia lub tekst, którego możesz dotknąć, uszkadzając go tak, że nie da się go odczytać ani użyć. Możesz też zmienić trzymany dokument, podmieniając jedną literę w każdym słowie bez wyraźnych śladów ingerencji. Zmianę wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.glyphweaving].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i materiały, możesz stworzyć dowolne wyobrażone dzieło pisane lub malowane bez afiksu: list cudzym charakterem pisma, łącznie z drżeniem ręki, portret pochlebny, lecz prawdziwy, pieczęć na drzwiach, której nie da się po zerwaniu odtworzyć, znak na szlaku widoczny tylko dla towarzyszy czy kredową linię lekko świecącą przez godzinę.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
                 }
             }
         },
@@ -2222,27 +2258,17 @@
             "name": "Blokowanie bez użycia broni",
             "description": "<p>Twoje wyćwiczone refleksy i wytrzymałość fizyczna pozwalają ci blokować ciosy przeciwnika gołymi kończynami. Gdy jesteś <strong>Nieuzbrojony</strong> lub posługujesz się wyłącznie bronią naturalną, połowa twojej wartości @Rule[ability.toughness]{Wytrzymałości} wlicza się do twojej obrony <strong>@Rule[defense.block]{Bloku}</strong>.</p>"
         },
-        "Unarmed Combat Proficiency": {
-            "name": "Biegłość w walce bez broni",
-            "description": "<p>Posiadasz biegłą znajomość walki wręcz i innych sztuk walki. Otrzymujesz rangę <strong>Specjalisty</strong> oraz <strong>+1 premii do umiejętności</strong> w zakresie broni z kategorii <strong>Nieuzbrojony</strong>.</p>"
+        "Undaunted": {
+            "name": "Niezrażony",
+            "description": "<p>Rozpacz odbiera ci głos i odwagę, lecz nigdy panowanie nad magią. Możesz nadal wydawać @Rule[resource.focus], nawet w stanie @Condition[broken].</p>"
         },
-        "Unarmed Combat Training": {
-            "name": "Szkolenie z walki bez broni",
-            "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak obezwładnić lub powstrzymać przeciwników, wykorzystując swoją siłę fizyczną. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się bronią z kategorii <strong>Nieuzbrojony</strong>.</p>",
-            "actions": {
-                "Grapple": {
-                    "name": "Chwyt",
-                    "description": "<p>Próbujesz fizycznie obezwładnić lub powstrzymać przeciwnika. Wykonaj atak umiejętności <strong>Atletyka</strong> przeciwko sąsiedniemu celowi. Jeśli atak się powiedzie, zarówno ty, jak i twój cel otrzymujecie @Condition[restrained] na 1 rundę.</p>",
-                    "effects": [
-                        {
-                            "name": "Pochwycony"
-                        },
-                        {
-                            "name": "Pochwycenie"
-                        }
-                    ]
-                }
-            }
+        "Undeniable Oblivion": {
+            "name": "Nieuchronne unicestwienie",
+            "description": "<p>Twoje poczucie własnego ja jest tak silne, że nie musisz obawiać się niszczycielskiej mocy pustki. Możesz więc skupić jeszcze więcej wysiłku na nieszczęsnych celach. Twoja <strong>Runa nicości</strong> skaluje się z @Rule[ability.presence] zamiast z @Rule[ability.intellect].</p>"
+        },
+        "Unravel Glyph": {
+            "name": "Rozplecenie glifu",
+            "description": "<p>Potrafisz rozłożyć gotowy glif kreska po kresce i dokładnie poznać sposób jego wykonania. Zdobyta wiedza zostaje z tobą. Glif — nie.</p><p>Możesz poświęcić <strong>1 godzinę</strong> na rozplecenie posiadanego glifu, niszcząc go. Od tej pory znasz jego schemat i możesz go wytwarzać bez fizycznej kopii, tak jakby udało ci się już wcześniej go wykonać.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju i nie śledzi jeszcze znajomości schematów. Ten talent opisuje działanie Glifotwórstwa po wdrożeniu tej funkcji.</p>"
         },
         "Unshakeable Poise": {
             "name": "Niezachwiana równowaga",
@@ -2272,9 +2298,24 @@
             "name": "Wszechstronny tłumacz",
             "description": "<p>Masz wykształcenie lingwistyczne lub intuicyjny talent do języków. Twoje umiejętności pozwalają Ci rozszyfrować podstawowe znaczenie tekstów napisanych w różnych językach.</p><p>Potrafisz przetłumaczyć tekst w języku, którego nie znasz, napisany przy użyciu wspólnego zestawu znaków lub symboli, na język, który znasz. Tworzenie takiego tłumaczenia wymaga poświęcenia jednej minuty na każde słowo, aby przepisać tekst na język, który rozumiesz.</p><p>Twoje tłumaczenia są podstawowe i często brakuje im niuansów, ale zawierają wszystkie istotne punkty tekstu.</p>"
         },
+        "Visceral Death": {
+            "name": "Brutalna śmierć",
+            "description": "<p>Niesiona przez ciebie śmierć polega mniej na sprowadzaniu rozkładu, a bardziej na fizycznym wyrywaniu siły życiowej z wrogów. Twoja <strong>Runa śmierci</strong> skaluje się z @Rule[ability.strength] zamiast z @Rule[ability.presence].</p>"
+        },
         "Voidcaller": {
             "name": "Wzywacz pustki",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Nicości. Kiedy rzucasz zaklęcie lub wykonujesz akcję związaną z tą Runą, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują wystąpienie stanu @Condition[entropy]. </p><p>Efekt entropii trwa przez <strong>1 rundę</strong>, zadaje połowę wartości atrybutu, od której skaluje się <strong>Runa Nicości</strong>, jako obrażenia od <strong>pustki</strong> zadane @Rule[resource.health]{Zdrowiu} oraz nakłada stan @Condition[frightened].</p>"
+        },
+        "Volatile Accelerant": {
+            "name": "Lotny katalizator",
+            "description": "<p>Trwająca już reakcja wymaga niewiele zachęty. Potrzebuje paliwa, powietrza lub przewodnika, a ty nosisz wszystko, co niezbędne, by ją przyspieszyć.</p>",
+            "actions": {
+                "Volatile Accelerant": {
+                    "name": "Lotny katalizator",
+                    "condition": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
+                    "description": "<p>Rzucasz miarkę oleju, sproszkowanego metalu lub żrących soli na wroga już podlegającego stanowi @Condition[burning], @Condition[freezing], @Condition[corroding] lub @Condition[shocked], wykonując atak umiejętnością @Rule[skill.science] przeciwko jego obronie @Rule[defense.fortitude].</p><p>Przy sukcesie otrzymuje obrażenia tego samego typu i tego samego zasobu co podsycona reakcja, a jej pozostały czas trwania wydłuża się o <strong>1 rundę</strong>. Przy @Rule[dice.criticalSuccess] reakcja staje się też silniejsza, zwiększając zadawane co rundę obrażenia o <strong>1</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Docelowo ta akcja ma zużywać jednostkę odczynnika alchemicznego z ekwipunku, zapewniając alternatywne zastosowanie składników używanych do wytwarzania. Ten wymóg nie został jeszcze wdrożony i czeka na opracowanie systemu rzemiosła.</p>"
+                }
+            }
         },
         "Vow of Animus": {
             "name": "Nienawistna przysięga",
@@ -2374,517 +2415,6 @@
             "name": "Słabe punkty",
             "description": "<p>Wykrywasz okazje do uderzenia w słabe punkty wroga. Atakując cel, który znajduje się w stanie @Condition[unaware], @Condition[flanked] lub @Condition[exposed], przy użyciu broni, której siła zależy od <strong>@Rule[ability.dexterity]{Zręczności}</strong>, zyskujesz +2 do obrażeń zadawanych każdym ciosem.</p>"
         },
-        "Wilderness Adept": {
-            "name": "Adept dziczy",
-            "description": "<p>Otrzymujesz rangę <strong>Znawca</strong> w umiejętności <strong>Dzicz</strong>, zapewniającą <strong>premię +2 do umiejętności</strong>.</p>"
-        },
-        "Wilderness Journeyman": {
-            "name": "Czeladnik dziczy",
-            "description": "<p>Otrzymujesz rangę <strong>Specjalista</strong> w umiejętności <strong>Dzicz</strong>, zapewniającą <strong>premię +1 do umiejętności</strong>.</p>"
-        },
-        "Wilderness Master": {
-            "name": "Mistrz dziczy",
-            "description": "<p>Otrzymujesz rangę <strong>Mistrz</strong> w umiejętności <strong>Dzicz</strong>, zapewniającą <strong>premię +3 do umiejętności</strong>.</p>"
-        },
-        "Wilderness Novice": {
-            "name": "Nowicjusz dziczy",
-            "description": "<p>Przeszedłeś szkolenie z podstaw przetrwania i poruszania się w dziczy. Otrzymujesz rangę <strong>Nowicjusz</strong> w umiejętności <strong>Dzicz</strong> i nie jesteś już uważany za <strong>Niewyszkolonego</strong> w tej umiejętności. </p><p>Wiesz, jak znaleźć i zbudować bezpieczne schronienie przed żywiołami, rozniecić ogień, aby się ogrzać, oraz jak zachować chłód w gorącym otoczeniu. Potrafisz znaleźć bezpieczną wodę pitną w większości miejsc oraz rozpoznać rośliny i zwierzęta, które mogą służyć jako bezpieczne źródło pożywienia.</p>"
-        },
-        "Wildspeaker": {
-            "name": "Dziki mówca",
-            "description": "<p>Masz nadprzyrodzoną umiejętność komunikowania się ze zwierzętami. Dzięki mowie ciała i dźwiękom potrafisz interpretować i porozumiewać się w języku dziczy.</p>",
-            "actions": {
-                "Wildspeak": {
-                    "name": "Język dzikich zwierząt",
-                    "description": "<p>Jeśli uda Ci się wykonać test [[/skillCheck wilderness 14]], możesz zadawać proste pytania <strong>Bestii</strong>, która Cię dostrzega. Jeśli stworzenie nie jest wrogie, odpowie zgodnie z posiadaną wiedzą.</p><ul><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> równej zero nie są w stanie Cię zrozumieć.</p></li><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> równej 1 mogą odpowiadać tylko \"tak\" lub \"nie\".</p></li><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> większej niż 1 mogą udzielać prostych odpowiedzi składających się z kilku słów.</p></li></ul>"
-                }
-            }
-        },
-        "Wizard": {
-            "name": "Mag",
-            "description": "<p>Jesteś wybitnym znawcą sztuki magicznej, potrafiącym zachować płynność i dynamikę w rzucaniu zaklęć. Raz na turę, gdy rzucasz <strong>zaklęcie</strong>, możesz przenieść część jego mocy, aby zmniejszyć koszt <strong>@Rule[resource.focus]{skupienia}</strong> bezpośrednio następującego po nim zaklęcia o 1.</p>"
-        },
-        "Wrestler": {
-            "name": "Zapaśnik",
-            "description": "<p>Wykorzystując siłę i technikę, potrafisz obezwładnić i utrzymać w uścisku stworzenia znacznie większe od ciebie. @Rule[movement.size] stworzeń, wobec których możesz użyć akcji @Action[Compendium.crucible.talent.Item.grapple000000000 grapple] i które mogą obezwładnić ciebie, wzrasta o 1.</p>"
-        },
-        "Zealous Smite": {
-            "name": "Gorliwy cios",
-            "description": "<p>Możesz wzbogacić swoje uderzenie mocą sprawiedliwości, używając broni skalującej się z @Rule[ability.strength]{Siłą}.</p>",
-            "actions": {
-                "Zealous Smite": {
-                    "name": "Gorliwy cios",
-                    "condition": "Atakujesz wroga bronią opartą na Sile.",
-                    "description": "<p><strong>Uderzasz</strong> bronią skalującą się z @Rule[ability.strength]{Siłą}. Atak zyskuje cechę @Rule[action.deadly], a wszelkie zadane obrażenia są <strong>Świetliste</strong>.</p>"
-                }
-            }
-        },
-        "Adroit Kinesis": {
-            "name": "Zręczna kineza",
-            "description": "<p>Władasz mocą kinetyczną z niepohamowaną szybkością, miotając niezliczone pociski zwinnymi ruchami palców. Twoja <strong>Runa kinetyki</strong> skaluje się z @Rule[ability.dexterity] zamiast z @Rule[ability.presence].</p>"
-        },
-        "Arcing Bolt": {
-            "name": "Przeskakujący pocisk",
-            "description": "<p>Twój pocisk nie zatrzymuje się tam, gdzie trafi. Wypuszczony wyćwiczonym ruchem przeskakuje ku drugiemu pobliskiemu wrogowi.</p>",
-            "actions": {
-                "Arcing Bolt": {
-                    "name": "Przeskakujący pocisk",
-                    "description": "<p>Wykonujesz atak <strong>Talizmanem</strong> przeciwko jednemu celowi. Pocisk następnie przeskakuje na najbliższego innego wroga w odległości do <strong>10 stóp</strong> od celu, mającego z nim linię widzenia, i trafia go ze zmniejszonymi obrażeniami. Drugi cel jest wybierany automatycznie.</p>"
-                }
-            }
-        },
-        "Assess Resolve": {
-            "name": "Oceń determinację",
-            "description": "<p>Poświęcasz chwilę na obserwację widocznego stworzenia, aby wyczuć, czy odporniejsze jest jego ciało, czy duch.</p><p>Wykonaj <strong>Test wiedzy</strong> odpowiednią dla tego stworzenia <strong>Umiejętnością</strong>. Przy sukcesie dowiadujesz się, czy stworzenie ma wyższe maksymalne @Rule[resource.health], czy maksymalne @Rule[resource.morale]. Przy @Rule[dice.criticalSuccess] Mistrz Gry dodatkowo opisuje, jak stworzenie prawdopodobnie zachowa się w stanie @Condition[broken].</p>",
-            "actions": {
-                "Assess Resolve": {
-                    "name": "Oceń determinację",
-                    "description": "<p>Obserwujesz widoczne stworzenie, aby ocenić, czy odporniejsze jest jego ciało, czy duch.</p>"
-                }
-            }
-        },
-        "Blightcaller": {
-            "name": "Siewca zarazy",
-            "description": "<p>Życie to nieograniczony wzrost, a niekontrolowany wzrost gnije. Zaklęcia tworzone za pomocą <strong>Runy życia</strong> stają się zaklęciami zarazy. Zadają obrażenia typu @Rule[damageType.poison] zasobowi @Rule[resource.health] zamiast go przywracać, a odpiera się je obroną @Rule[defense.fortitude].</p>"
-        },
-        "Breakfall": {
-            "name": "Amortyzacja upadku",
-            "description": "<p>Spadasz z wysokości wystarczająco wiele razy, by przestać traktować to jak katastrofę. Przyciągasz brodę do piersi i rozkładasz siłę uderzenia na kończyny, lądując z wyćwiczoną gracją. </p><p>Otrzymujesz @Rule[defense.reflex]{+4 Refleksu} podczas obrony przed obrażeniami od upadku z wysokości <strong>30 stóp</strong> lub mniejszej.</p>"
-        },
-        "Brutal Display": {
-            "name": "Brutalny pokaz",
-            "description": "<p>Nie poprzestajesz na pokonaniu wrogów — czynisz z nich przestrogę. Gdy zabijesz wroga, każdy przeciwnik w promieniu <strong>20 stóp</strong>, który widzi sojusznika w stanie @Condition[dead], otrzymuje obrażenia @Rule[resource.morale] równe twojej wartości @Rule[ability.strength].</p>"
-        },
-        "Camaraderie": {
-            "name": "Braterstwo",
-            "description": "<p>Wiesz, jak żołnierze i podróżnicy z wielu ludów wypoczywają: jakie opowiadają historie, jakie śpiewają pieśni i kiedy zachowują ciszę. Czas spędzony w twoim towarzystwie koi umysł.</p>",
-            "actions": {
-                "Camaraderie": {
-                    "name": "Braterstwo",
-                    "description": "<p>Po @Action[default rest] odnajdujesz wspólny język z każdym towarzyszem. Wykonujesz test @Rule[skill.society] przeciwko obronie @Rule[defense.madness] każdego z nich. Przy sukcesie tracą <strong>Obłęd</strong> równy połowie twojej wartości @Rule[ability.wisdom], a przy @Rule[dice.criticalSuccess] — pełnej wartości @Rule[ability.wisdom].</p>"
-                }
-            }
-        },
-        "Chameleon": {
-            "name": "Kameleon",
-            "description": "<p>Tak doskonale wtapiajesz się w otoczenie, że ruch przestaje cię zdradzać. Gdy ukrywa cię @Action[Compendium.crucible.talent.Item.hide000000000000 hide], twoja akcja @Action[default move] otrzymuje cechę @Rule[action.subtle], pozwalając zmieniać pozycję bez ujawniania się.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Akcja Ruch automatycznie otrzymuje tę cechę podczas ukrycia, więc zmiana pozycji go nie kończy. Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu, dlatego to Mistrz Gry decyduje, czy wyjście na otwartą przestrzeń cię ujawnia. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>"
-        },
-        "Channeled Resonance": {
-            "name": "Kierowany rezonans",
-            "description": "<p>Potężny przybór trzymany oburącz rezonuje z podtrzymywaną za jego pośrednictwem magią. Gdy dzierżysz dwuręczny <strong>Talizman</strong> i podtrzymujesz efekt kosztujący @Rule[resource.focus], twoje ataki <strong>Talizmanem</strong> zadają +2 obrażenia.</p>"
-        },
-        "Channeler's Grip": {
-            "name": "Chwyt przewodnika",
-            "description": "<p>Twój chwyt magicznego przyboru jest tak pewny, że jedna ręka wystarcza do działań, które powinny wymagać dwóch. Dzierżąc jednoręczny Talizman, możesz rzucać zaklęcia wymagające dwóch rąk niezależnie od tego, co zajmuje drugą dłoń.</p>"
-        },
-        "Charged Bolt": {
-            "name": "Naładowany pocisk",
-            "description": "<p>Wlewasz część swoich rezerw w jeden palący pocisk, uderzając znacznie mocniej, niż pozwala sam przybór.</p>",
-            "actions": {
-                "Charged Bolt": {
-                    "name": "Naładowany pocisk",
-                    "description": "<p>Wykonujesz atak <strong>Talizmanem</strong> z cechą @Rule[action.empowered] przeciwko jednemu celowi.</p>"
-                }
-            }
-        },
-        "Chastening Blow": {
-            "name": "Karzący cios",
-            "description": "<p>Uczysz się uderzać bez zabijania. Cios głowicą, płaz ostrza obrócony w ostatniej chwili, uderzenie wymierzone dokładnie tam, gdzie upokorzy zamiast zranić.</p>",
-            "actions": {
-                "Chastening Blow": {
-                    "name": "Karzący cios",
-                    "description": "<p>Wykonujesz celowo nieśmiercionośne <strong>Uderzenie</strong> bronią, które zadaje obrażenia zasobowi @Rule[resource.morale] celu zamiast @Rule[resource.health].</p>"
-                }
-            }
-        },
-        "Coldwork": {
-            "name": "Obróbka na zimno",
-            "description": "<p>Lata przy kowadle uczą kowala czytać żelazo jak uczony księgę. Wiesz, gdzie okucie zespawano, gdzie je naprawiono i gdzie ustąpi.</p>",
-            "actions": {
-                "Coldwork": {
-                    "name": "Obróbka na zimno",
-                    "condition": "Masz wyposażone narzędzia kowalskie.",
-                    "description": "<p>Rozpoznajesz metal dotykiem: gdzie go obrabiano, gdzie naprawiano i gdzie pojedynczy cios go rozdzieli. Mając wyposażone <strong>Narzędzia kowalskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz przedmiot wytworzony za pomocą @Rule[skill.smithing], który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong> i to, czy jest <strong>Uszkodzony</strong>. Nie poznajesz jego zaklęć, afiksów ani historii.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast rozbijasz niemagiczne żelazne lub stalowe okucie nie grubsze od kciuka, którego możesz dotknąć — np. ogniwo łańcucha, kłódkę lub kajdany — albo posiadaną niemagiczną broń, tarczę lub zbroję, która nie jest wyposażona, uderzając w miejsce spawu, nitowania lub hartowania. Możesz też poświęcić <strong>10 minut</strong> na sabotowanie takiego wyrobu z żelaza lub stali. Określasz warunek, przy którym zawiedzie; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.smithing].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do materiałów, możesz wykuć dowolny znany ci drobny wyrób z żelaza lub stali: działającą kopię trzymanego niemagicznego klucza, zestaw haków wspinaczkowych, garść kolczatek czy kotwiczkę. Ściśle określone receptury nadal wymagają rzutu, ale takie wyroby poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Comforting Lie": {
-            "name": "Pocieszające kłamstwo",
-            "description": "<p>Rana nie jest taka głęboka. Most wytrzyma. Pomoc jest bliżej, niż się wydaje. Mówisz towarzyszowi to, w co potrzebuje uwierzyć, i dźwigasz ciężar znajomości prawdy.</p>",
-            "actions": {
-                "Comforting Lie": {
-                    "name": "Pocieszające kłamstwo",
-                    "description": "<p>Pocieszasz sojusznika świadomym kłamstwem, wykonując test @Rule[skill.deception] przeciwko jego obronie @Rule[defense.madness]. Przy sukcesie odzyskuje @Rule[resource.morale] równe nadwyżce wyniku testu. Jeśli przejrzy twoją fikcję, tracisz @Rule[resource.morale] równe różnicy między wymaganym a uzyskanym wynikiem.</p>"
-                }
-            }
-        },
-        "Compelling Illusion": {
-            "name": "Przekonująca iluzja",
-            "description": "<p>Dla ciebie kluczem do udanej iluzji nie jest jej drobiazgowa konstrukcja, lecz siła wiary w siebie. Twoja <strong>Runa iluzji</strong> skaluje się z @Rule[ability.presence] zamiast z @Rule[ability.intellect].</p>"
-        },
-        "Dependable Refocus": {
-            "name": "Niezawodne ponowne skupienie",
-            "description": "<p>Praktyka sprawia, że odzyskiwanie wewnętrznych rezerw staje się pewne i niezawodne. Twoja akcja @Action[Compendium.crucible.talent.Item.refocus000000000 refocus] otrzymuje cechy @Rule[action.accurate] i @Rule[action.keen].</p>"
-        },
-        "Dig In": {
-            "name": "Zaprzyj się",
-            "description": "<p>Bywasz już u kresu sił i dobrze znasz to uczucie. Gdy po raz pierwszy w danym starciu <strong>Bojowym</strong> atak miałby obniżyć twoje @Rule[resource.morale] do zera i nadać ci stan @Condition[broken], zamiast tego obniża je tylko do @Rule[resource.morale]{1 Morale}.</p>"
-        },
-        "Eldritch Bargain": {
-            "name": "Pradawny pakt",
-            "description": "<p>Istnieją byty starsze niż Runy, które mogą użyczyć mocy. Gdy nie pozostało ci @Rule[resource.focus], możesz wydawać zamiast niego @Rule[resource.morale]. Każdy brakujący punkt @Rule[resource.focus] kosztuje w zamian @Rule[resource.morale]{10 Morale}. Możesz dokonać tej wymiany nawet wtedy, gdy coś uniemożliwia ci wydawanie @Rule[resource.focus], na przykład stan @Condition[broken], choć taka wymiana może powodować @Rule[resource.madness].</p>"
-        },
-        "Expeditious Illumination": {
-            "name": "Błyskawiczna iluminacja",
-            "description": "<p>Wywołujesz światło z prędkością niemal dorównującą jemu samemu, kierując je dokładnie tam i wtedy, gdzie odniesie największy skutek. Twoja <strong>Runa światłości</strong> skaluje się z @Rule[ability.intellect] zamiast z @Rule[ability.presence].</p>"
-        },
-        "Exploit Despair": {
-            "name": "Wykorzystaj rozpacz",
-            "description": "<p>Wróg, który stracił ducha, staje się lękliwy lub niepewny: wzdryga się przed parowaniem albo zbyt późno unosi gardę. Potrafisz dostrzegać i wykorzystywać takie luki. Twoje ataki przeciwko stworzeniu w stanie @Condition[broken] otrzymują @Rule[dice.boon]{+1 Korzyść}.</p>"
-        },
-        "Feral Brawler": {
-            "name": "Dziki awanturnik",
-            "description": "<p>Walczysz gołymi rękami tak, jak bestia pazurami i szczęką, oddając się dzikości, której wyszkolonych wojowników uczy się wyzbywać.</p><p>Twoje gołe ręce liczą się jako broń <strong>Naturalna</strong> oprócz broni do walki <strong>Bez broni</strong>. Możesz używać ich do każdej akcji wymagającej broni <strong>Naturalnej</strong>, stosując korzystniejszą z biegłości: w broni <strong>Naturalnej</strong> lub walce <strong>Bez broni</strong>.</p>"
-        },
-        "Field Concoction": {
-            "name": "Polowa mikstura",
-            "description": "<p>Inni potrzebują laboratorium. Tobie wystarczy ogień, płaski kamień i to, co znajdziesz przy drodze.</p><p>Możesz wytwarzać wyroby alchemiczne bez pracowni, choć takie próby mają cechę @Rule[action.difficult]. Możesz użyć w recepturze jednego składnika o jakości niższej o jeden stopień od wymaganej, bez ponoszenia kary.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju. Ten talent opisuje działanie Alchemii po wdrożeniu wymogów dotyczących pracowni i jakości składników.</p>"
-        },
-        "Filigree": {
-            "name": "Filigran",
-            "description": "<p>Masz precyzyjne oko i pewną rękę. Potrafisz ocenić surowy kamień z drugiego końca stołu i powiedzieć, czym się stanie, gdy trochę nad nim popracujesz.</p>",
-            "actions": {
-                "Filigree": {
-                    "name": "Filigran",
-                    "condition": "Masz wyposażone narzędzia jubilerskie.",
-                    "description": "<p>Każdy kamień ma swoją strukturę i skazę. Mając wyposażone <strong>Narzędzia jubilerskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz klejnot lub przedmiot wytworzony za pomocą @Rule[skill.jewelcraft], który możesz wziąć do rąk. Poznajesz jego stopień <strong>Jakości</strong>, autentyczność kamieni, to, czy któryś wymieniono od czasu wykonania, oraz rzeczywistą wartość.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast uderzasz w skazę niemagicznego klejnotu lub ozdoby, której możesz dotknąć, rozbijając ją na bezwartościowe odłamki. Możesz też podczas własnego osadzania kamienia umieścić go tak, aby poluzował się i wypadł po spełnieniu wskazanego warunku. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.jewelcraft].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do materiałów, możesz wykonać dowolny drobny wyrób z metalu szlachetnego lub kamienia, jaki sobie wyobrazisz: łamigłówkową szkatułkę otwieraną tylko w jeden sposób, medalion z niewykrywalną skrytką, sygnet odwzorowujący badaną pieczęć, nakręcanego ptaka śpiewającego raz czy okulary dopasowane do konkretnej pary oczu. Ściśle określone receptury nadal wymagają rzutu, ale takie drobiazgi poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Fletcher's Mending": {
-            "name": "Naprawa łuczarska",
-            "description": "<p>Prostujesz tyle wypaczonych drzewców i naprawiasz tyle zniszczonych strzał, że wiesz, iż drewnu trzeba tylko przywrócić właściwy kształt.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.fletching] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
-        },
-        "Flourish": {
-            "name": "Popis ostrza",
-            "description": "<p>Ćwiczysz efektowne cięcia, którymi szermierze zabawiają tłum. Skierowany ku przeciwnikowi pokaz demonstruje twoją groźną skuteczność i każe mu się zastanowić, czy jest prawdziwa.</p><p>Opanowany przeciwnik uzna te ruchy za pusty teatr; ten, który się wzdrygnie, już wyobraża sobie czubek twojej klingi.</p>",
-            "actions": {
-                "Flourish": {
-                    "name": "Popis ostrza",
-                    "condition": "Twój cel cię widzi.",
-                    "description": "<p>Prezentujesz błyskawiczny manewr szermierczy, wykonując atak umiejętnością @Rule[skill.performance] przeciwko obronie @Rule[defense.reflex] celu. Przy sukcesie otrzymuje on obrażenia <strong>Kłute</strong> zadawane @Rule[resource.morale].</p>"
-                }
-            }
-        },
-        "Focal Reach": {
-            "name": "Zasięg skupienia",
-            "description": "<p>Kierujesz wolę przez swój przybór na wielką odległość. Maksymalny zasięg twoich ataków <strong>Talizmanem</strong> zwiększa się o wartość bieżącego @Rule[resource.focus].</p>"
-        },
-        "Forensic Reconstruction": {
-            "name": "Rekonstrukcja śledcza",
-            "description": "<p>Traktujesz pomieszczenie jak zbiór dowodów. Naruszony i nienaruszony kurz, kąt upuszczonego przedmiotu, rysa biegnąca w niewłaściwą stronę, jedyna rzecz, która powinna tu być, a której brak — z tych faktów odtwarzasz przebieg wydarzeń.</p>",
-            "actions": {
-                "Reconstruct": {
-                    "name": "Odtwórz wydarzenia",
-                    "description": "<p>Wypowiedz na głos teorię o tym, co wydarzyło się w tym miejscu. Jeśli <strong>Mistrz Gry</strong> uzna, że miejsce może ją potwierdzić lub podważyć, wykonaj test @Rule[skill.awareness] przeciwko <strong>ST 14</strong>.</p><ul><li><p>@Rule[dice.boon]{+2 Korzyści}, jeśli twoja teoria wynika z już zebranych dowodów.</p></li><li><p>@Rule[dice.bane]{+2 Zguby}, jeśli to jedynie domysł albo od tamtej pory miejsce posprzątano, zadeptano lub ponownie zasiedlono.</p></li></ul><p>Przy <strong>Sukcesie</strong> ustalasz jeden prawdziwy fakt dotyczący teorii, który może ją poprzeć lub obalić. Przy @Rule[dice.criticalSuccess] ustalasz drugi fakt, który <strong>Mistrz Gry</strong> może zaczerpnąć z kwestii pominiętych przez twoją teorię.</p><p>Daną teorię można zbadać tylko raz. Nieudane dochodzenie nie oznacza, że teoria jest błędna, a jedynie że nie znaleziono potwierdzających ją dowodów.</p><p>Miejsce przemawia wyłącznie fizycznymi faktami: nigdy nie wskazuje sprawcy, motywu ani wypowiedzianych słów.</p>"
-                }
-            }
-        },
-        "Gallows Humor": {
-            "name": "Wisielczy humor",
-            "description": "<p>Nieszczęście łatwiej znieść, gdy ktoś z niego żartuje. Masz gotową uwagę na najgorsze chwile i wypowiadasz ją dokładnie wtedy, gdy jest potrzebna.</p>",
-            "actions": {
-                "Gallows Humor": {
-                    "name": "Wisielczy humor",
-                    "condition": "Widoczny sojusznik zostaje Osłabiony lub ponosi Krytyczną porażkę.",
-                    "description": "<p>Możesz zareagować na @Rule[dice.criticalFailure] sojusznika ponurym żartem jego lub swoim kosztem, przywracając mu @Rule[resource.morale] równe połowie twojej wartości @Rule[ability.presence].</p>"
-                }
-            }
-        },
-        "Grainwork": {
-            "name": "Znajomość słojów",
-            "description": "<p>Drewno nigdy nie jest jednolite. Czytasz słoje jak inni księgę i wiesz, że każdy drzewiec, trzonek i promień ma linię, wzdłuż której najłatwiej pęknie.</p>",
-            "actions": {
-                "Grainwork": {
-                    "name": "Znajomość słojów",
-                    "condition": "Masz wyposażone narzędzia łuczarskie.",
-                    "description": "<p>Drewno mówi ci, gdzie rosło, jak je sezonowano i gdzie ustąpi. Mając wyposażone <strong>Narzędzia łuczarskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz przedmiot wytworzony za pomocą @Rule[skill.fletching], który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong>, to, czy jest <strong>Uszkodzony</strong>, oraz czy drewno właściwie sezonowano. Z pocisku tkwiącego w ciele lub powierzchni odczytujesz także kierunek wystrzału i przebytą odległość. Nie poznajesz zaklęć, afiksów ani historii.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast rozszczepiasz niemagiczny drewniany przedmiot wzdłuż słojów: dotykany element, np. rygiel drzwi, szczebel drabiny lub oś wozu, albo posiadaną drewnianą broń, tarczę lub talizman, które nie są wyposażone. Rozdzielasz go jednym cichym ruchem tam, gdzie topór potrzebowałby minuty i narobił hałasu. Możesz też poświęcić <strong>10 minut</strong> na sabotowanie takiego wyrobu. Określasz warunek, przy którym zawiedzie; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.fletching].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do zdrowego drewna, możesz wykonać dowolny znany ci drewniany wyrób: podporę drzwi lub uginającej się belki, zapasową szprychę, wiosło albo kołek osi przywracający pojazd do użytku, garść strzał ze świeżego drewna, które polecą celnie przez jedną bitwę, zanim się wypaczą. Ściśle określone receptury nadal wymagają rzutu, ale takie wyroby poza tym systemem wykonujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Grapple": {
-            "name": "Chwyt",
-            "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak obezwładniać lub unieruchamiać przeciwników siłą fizyczną.</p>",
-            "actions": {
-                "Grapple": {
-                    "name": "Chwyt",
-                    "description": "<p>Próbujesz fizycznie unieruchomić lub obezwładnić przeciwnika. Wykonaj atak umiejętnością @Rule[skill.athletics] przeciwko sąsiadującemu celowi, przeciwstawiony jego pasywnej umiejętności @Rule[skill.athletics]. Jeśli się powiedzie, zarówno ty, jak i cel otrzymujecie stan @Condition[restrained] na <strong>1 rundę</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Pochwycony"
-                        },
-                        {
-                            "name": "Pochwycenie"
-                        }
-                    ]
-                }
-            }
-        },
-        "Hearthwork": {
-            "name": "Sztuka kucharska",
-            "description": "<p>To ty pilnujesz, by wszyscy się najedli. Gorąca miska podana towarzyszowi po ciężkim dniu jest istotą twojego fachu i nigdy nie pozwalasz nikomu zasnąć z głodu.</p>",
-            "actions": {
-                "Hearthwork": {
-                    "name": "Sztuka kucharska",
-                    "condition": "Masz wyposażone narzędzia kucharskie.",
-                    "description": "<p>Jedzenie niesie historię tego, co z nim zrobiono. Mając wyposażone <strong>Narzędzia kucharskie</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz wyrób kulinarny, który wyraźnie widzisz w odległości do <strong>30 stóp</strong>, poznając jego stopień <strong>Jakości</strong>, to, czy się zepsuł, oraz dodane składniki. Jedząc potrawę przygotowaną przez kogoś innego, poznajesz jej przepis.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast psujesz niemagiczne jedzenie lub napój, którego możesz dotknąć, czyniąc danie, zawartość beczki lub racje oddziału niezdatnymi do uratowania. Możesz też podczas przygotowywania jedzenia lub napoju sabotować je, zachowując zdrowy wygląd i zapach. Określasz warunek, przy którym zawiodą; gdy zostanie spełniony, <strong>Mistrz Gry</strong> ustala skutki. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.cooking].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do składników, możesz przygotować dowolne znane ci jedzenie lub napój zgodnie ze swoim zamiarem: od polowej owsianki przez weselny tort po nalewkę raz skosztowaną w obcym kraju. Ściśle określone receptury nadal wymagają rzutu, ale potrawy poza tym systemem przygotowujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Heavy Strike": {
-            "name": "Mocne uderzenie",
-            "description": "<p>Wiesz, jak używać ciężkiej broni do zadawania druzgocących ciosów, wkładając całą siłę w każdy zamach.</p>",
-            "actions": {
-                "Heavy Strike": {
-                    "name": "Mocne uderzenie",
-                    "description": "<p>Wykonujesz potężne <strong>Uderzenie</strong> bronią w głównej ręce. Atak jest wolniejszy, ale zyskuje @Rule[action.empowered], aby zadać dodatkowe obrażenia.</p>"
-                }
-            }
-        },
-        "Hide": {
-            "name": "Ukrycie",
-            "description": "<p>Wykorzystujesz osłony, cień i bezruch, aby całkowicie zniknąć z oczu, uniknąć wykrycia lub przygotować zasadzkę.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Test Skradania jest rozstrzygany i oznacza cię jako ukrytego. Ukrycie kończy się samo, gdy wykonasz akcję bez cechy @Rule[action.subtle]. Wynik Skradania jest zapisywany, więc każdy, kto później szuka cię za pomocą @Action[default search], przeciwstawia mu swoją Świadomość. Crucible nie rejestruje jeszcze osobno, które stworzenia straciły cię z oczu, więc pokonanie jednego obserwatora ukrywa cię przed wszystkimi, a różnicę rozstrzyga Mistrz Gry. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>",
-            "actions": {
-                "Hide": {
-                    "name": "Ukrycie",
-                    "condition": "Nie jesteś związany walką.",
-                    "description": "<p>Wykonujesz pojedynczy test @Rule[skill.stealth] przeciwko pasywnej umiejętności @Rule[skill.awareness] najbardziej spostrzegawczego wroga w promieniu <strong>30 stóp</strong>, otrzymując @Rule[dice.bane]{+1 Zguba} za każdego kolejnego wroga, który może cię zauważyć. Jeśli żaden wróg nie jest wystarczająco blisko, test nie jest wymagany. Przy sukcesie pozostajesz ukryty do wykonania akcji bez cechy @Rule[action.subtle].</p>",
-                    "effects": [
-                        {
-                            "name": "Ukryty"
-                        }
-                    ]
-                }
-            }
-        },
-        "Infiltrator": {
-            "name": "Infiltrator",
-            "description": "<p>Opanowujesz tradycyjne skradanie, wykorzystując cień i osłony, by umknąć uwadze czujnych strażników. Korzystając z @Action[Compendium.crucible.talent.Item.sneak00000000000 sneak], możesz wybrać do trzech stworzeń jednocześnie, rozstrzygając osobny test @Rule[skill.stealth] przeciwko pasywnej umiejętności @Rule[skill.awareness] każdego z nich.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Wszystkie trzy testy są rozstrzygane, ale Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu. Pokonanie jednego celu ukrywa cię więc tak samo jak pokonanie wszystkich trzech, a różnicę rozstrzyga Mistrz Gry. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia i traktował ten talent jako zwiększenie liczby przeciwników, którym możesz jednocześnie umknąć.</p>"
-        },
-        "Jeweler's Mending": {
-            "name": "Naprawa jubilerska",
-            "description": "<p>Poluzowana oprawa, pęknięta obrączka, kamień wysunięty z łapki. Naprawiasz dzieła kunsztowniejsze niż te, które większość ludzi kiedykolwiek weźmie do rąk.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.jewelcraft] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
-        },
-        "Lunge": {
-            "name": "Wykrok",
-            "description": "<p>Potrafisz płynnie władać lekką bronią, zachowując dużą swobodę manewru i grację w walce.</p>",
-            "actions": {
-                "Lunge": {
-                    "name": "Wykrok",
-                    "description": "<p>Zwinnie wysuwasz się naprzód i atakujesz z nagłą, niespodziewaną szybkością, wykonując <strong>Uderzenie</strong> bronią skalującą się z @Rule[ability.dexterity] przeciwko jednemu celowi, ze zwiększonym zasięgiem o <strong>+2 stopy</strong>.</p><p>Atak ma cechę @Rule[action.difficult], ale nie zmieniasz pozycji i nie prowokujesz @Action[default reactiveStrike].</p>"
-                }
-            }
-        },
-        "Open Vessel": {
-            "name": "Otwarte naczynie",
-            "description": "<p>Osadzasz pierwszy glif w setkach zwykłych rzeczy i wiesz, jak chętnie przyjmuje go nieskażony wyrób.</p>\n<p>Otrzymujesz @Rule[dice.boon]{+2 Korzyści} podczas wiązania afiksu z przedmiotem, który nie jest zaklęty.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju. Ten talent opisuje działanie Zaklinania po wdrożeniu wiązania glifów.</p>"
-        },
-        "Orbiting Aegis": {
-            "name": "Krążąca egida",
-            "description": "<p>Potrafisz wprawić swój przybór w samodzielny ruch wokół siebie, aby odbijał ciosy, które inaczej by cię dosięgły.</p>",
-            "actions": {
-                "Orbiting Aegis": {
-                    "name": "Krążąca egida",
-                    "description": "<p>Wprawiasz <strong>Talizman</strong> w obronny ruch po orbicie, który trwa do odwołania. Dopóki Egida krąży, a ty masz wyposażony <strong>Talizman</strong>, otrzymujesz premię do obrony @Rule[defense.block] równą bieżącemu @Rule[resource.focus], maksymalnie +3. Za każdym razem, gdy Egida odbije cios, wydajesz @Rule[resource.focus]{1 Skupienia}.</p><p>Odwołaj Egidę, usuwając jej efekt.</p>",
-                    "effects": [
-                        {
-                            "name": "Krążąca egida"
-                        }
-                    ]
-                }
-            }
-        },
-        "Patient Soul": {
-            "name": "Cierpliwa dusza",
-            "description": "<p>Bogate doświadczenie uczy cię, że leczenia ran duszy nie można przyspieszyć — wymaga systematycznego wysiłku. Twoja <strong>Runa duszy</strong> skaluje się z @Rule[ability.wisdom] zamiast z @Rule[ability.presence].</p>"
-        },
-        "Piercing Bolts": {
-            "name": "Przeszywające pociski",
-            "description": "<p>Uczysz się nadawać pociskom igłowy szpic, który przenika zarówno osłony, jak i łuski. Twoje ataki <strong>Talizmanem</strong> ignorują <strong>2 punkty</strong> <strong>Odporności</strong> celu.</p>"
-        },
-        "Quick Draw": {
-            "name": "Szybkie naciągnięcie",
-            "description": "<p>Masz podstawowe wyszkolenie w łucznictwie i posługiwaniu się inną bronią miotającą.</p>",
-            "actions": {
-                "Quick Draw": {
-                    "name": "Szybkie naciągnięcie",
-                    "description": "<p>Potrafisz oddać strzał pod presją, choć z mniejszą celnością. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.difficult], ale ze zmniejszonym kosztem @Rule[resource.action].</p>"
-                }
-            }
-        },
-        "Quickening": {
-            "name": "Ożywienie",
-            "description": "<p>Lata wiązania zaklęć nauczyły twoje dłonie wyczuwać magię przez skórę i stal. Niezależnie od tego, czy glif osadzono niedawno, czy dawno wniknął w strukturę materiału, wiesz, że tam jest.</p>",
-            "actions": {
-                "Quickening": {
-                    "name": "Ożywienie",
-                    "condition": "Masz wyposażone narzędzia zaklinacza.",
-                    "description": "<p>Mając wyposażone <strong>Narzędzia zaklinacza</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Wystarczy dotknąć przedmiotu, aby rozpoznać, czy jest zaklęty, niezależnie od tego, do kogo należy. Dłuższe badanie pozwala poznać jego afiksy oraz pozostałą niewykorzystaną pojemność.</p></li><li><p><strong>Zniszczenie.</strong> Dotykasz przedmiotu z drobnym zaklęciem, które wciąż czeka na spełnienie warunku, i rozpraszasz je, niezależnie od tego, czy jest twoim dziełem, czy innego zaklinacza. Sam przedmiot nie doznaje uszczerbku. Możesz też ukryć zaklęcie przedmiotu na <strong>10 minut</strong>, aby wydawał się niemagiczny każdemu, czyje pasywne @Rule[skill.enchanting] nie przewyższa twojego, choć nie traci on nic ze swojej mocy.</p></li><li><p><strong>Tworzenie.</strong> Nasycasz znaną ci <strong>Runą</strong> przedmiot, którego żaden wymiar nie przekracza stopy, nadając mu moc wykonania jednego prostego zadania po spełnieniu wskazanego warunku. Zaklęcie trwa, dopóki przedmiot nie wykona tego zadania raz lub nie upłyną <strong>24 godziny</strong>.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Rapid Countermeasure": {
-            "name": "Szybkie przeciwdziałanie",
-            "description": "<p>Ogień, mróz, kwas i wyładowania podlegają zasadom, które wskazują również, jak im przeciwdziałać. Każdy adept nauki potrafi je wyrecytować. Niewielu jednak umie znaleźć właściwą fiolkę po omacku, gdy towarzysz wciąż płonie.</p>",
-            "actions": {
-                "Rapid Countermeasure": {
-                    "name": "Szybkie przeciwdziałanie",
-                    "condition": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
-                    "description": "<p>Tłumisz, gasisz, neutralizujesz lub uziemiasz reakcję żywiołową dotykającą sojusznika w zasięgu dotyku. Usuń z celu jedno wystąpienie stanu @Condition[burning], @Condition[freezing], @Condition[corroding] lub @Condition[shocked].</p><p>Odczynniki pochodzą z twoich <strong>Narzędzi</strong> i nie są osobno ewidencjonowane.</p>"
-                }
-            }
-        },
-        "Rapid Reload": {
-            "name": "Szybkie przeładowanie",
-            "description": "<p>Znasz budowę i zastosowanie kusz, broni palnej i podobnego uzbrojenia.</p>",
-            "actions": {
-                "Rapid Reload": {
-                    "name": "Szybkie przeładowanie",
-                    "description": "<p>Skupiasz się głęboko i uspokajasz nerwy, aby <strong>przeładować</strong> swoją broń mechaniczną z niezwykłą szybkością.</p>"
-                }
-            }
-        },
-        "Refocus": {
-            "name": "Ponowne skupienie",
-            "description": "<p>Rozumiesz tajemne zastosowania talizmanów, kul, ognisk i podobnych przyborów do kierowania magią lub wzmacniania czaroznawstwa.</p>",
-            "actions": {
-                "Refocus": {
-                    "name": "Ponowne skupienie",
-                    "description": "<p>Używasz wyposażonego <strong>Talizmanu</strong>, aby spróbować odzyskać nieco @Rule[resource.focus]. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.harmless] przeciwko własnej obronie @Rule[defense.madness].</p><p>Przy sukcesie odzyskujesz @Rule[resource.focus]{+1 Skupienia}, jeśli używasz jednoręcznego <strong>Talizmanu</strong>, lub @Rule[resource.focus]{+2 Skupienia}, jeśli używasz dwuręcznego <strong>Talizmanu</strong>. Przy @Rule[dice.criticalSuccess] ilość odzyskanego @Rule[resource.focus] zwiększa się o dodatkowe +1.</p>"
-                }
-            }
-        },
-        "Rout": {
-            "name": "Rozgromienie",
-            "description": "<p>Rozumiesz, że panika jest zaraźliwa — trzeba ją tylko wywołać. Gdy sprawisz, że wróg otrzyma stan @Condition[broken] lub @Condition[insane], każdy przeciwnik w promieniu <strong>10 stóp</strong>, który widzi to stworzenie, otrzymuje obrażenia @Rule[resource.morale] równe twojej wartości @Rule[ability.presence].</p>"
-        },
-        "Second Skin": {
-            "name": "Druga skóra",
-            "description": "<p>Tak długo nosisz pancerz, że nie wydaje ci się już ciężarem. Pasy leżą tam, gdzie powinny, ciężar równomiernie spoczywa na ciele, a jego wagę przestajesz zauważać już dawno temu.</p><p>Wyposażony <strong>Pancerz</strong> wlicza się do przenoszonego obciążenia tylko w połowie swojej wagi.</p>"
-        },
-        "Sentinel Bolts": {
-            "name": "Strażnicze pociski",
-            "description": "<p>Otaczasz się pierścieniem wyczekujących iskier, powoli krążących wokół ciebie. Same pełnią wartę i uderzają bez rozkazu.</p>",
-            "actions": {
-                "Sentinel Bolts": {
-                    "name": "Strażnicze pociski",
-                    "description": "<p>Otaczasz się aurą towarzyszących ci iskier z cechą @Rule[action.maintained], kosztem @Rule[resource.focus]{1 Skupienia} na turę. Każdy wróg, który wejdzie w aurę lub zakończy w niej turę, zostaje zaatakowany <strong>Talizmanem</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Aura jest umieszczana i podtrzymywana, ale jej ataki przeciwko wrogom wchodzącym do niej lub kończącym w niej turę nie są jeszcze zautomatyzowane.</p>",
-                    "effects": [
-                        {
-                            "name": "Strażnicze pociski"
-                        }
-                    ]
-                }
-            }
-        },
-        "Shield Bash": {
-            "name": "Uderzenie tarczą",
-            "description": "<p>Jesteś wprawiony w walce z tarczą, używając jej do uderzania przeciwników i wytrącania ich z równowagi.</p>",
-            "actions": {
-                "Shield Bash": {
-                    "name": "Uderzenie tarczą",
-                    "description": "<p>Po wykonaniu podstawowej akcji @Action[default strike] bronią główną wykonujesz <strong>Uderzenie</strong> tarczą i nakładasz stan @Condition[staggered] na <strong>1 rundę</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Uderzenie tarczą"
-                        }
-                    ]
-                }
-            }
-        },
-        "Slow Simmer": {
-            "name": "Powolne gotowanie",
-            "description": "<p>Doglądasz ognia i garnka, a twoja pomysłowość pozwala gotować w warunkach dalekich od idealnych.</p><p>Przygotowany przez ciebie posiłek działa przez <strong>16 godzin</strong> zamiast 8. Ci, którzy go zjedzą, usuwają dodatkową ilość @Rule[resource.wounds] i @Rule[resource.madness] równą połowie twojej wartości @Rule[ability.wisdom], gdy @Action[default rest] dobiegnie końca. Możesz przygotować posiłek wszędzie tam, gdzie drużyna w ogóle może <strong>Odpocząć</strong>, bez ognia czy schronienia.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Posiłki nie są jeszcze wdrożone. Ten talent opisuje działanie rzemiosła @Rule[skill.cooking], gdy przygotowywanie posiłku stanie się czynnością <strong>Odpoczynku</strong>.</p>"
-        },
-        "Smith's Mending": {
-            "name": "Naprawa kowalska",
-            "description": "<p>Naprawiasz dość zniszczonej stali, by wiedzieć, że pęknięcie to tylko sposób, w jaki metal zdradza, jak go wykonano. Z młotem i godziną czasu potrafisz przekonać go do powrotu.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.smithing] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult]. </p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
-        },
-        "Sneak": {
-            "name": "Przekradanie",
-            "description": "<p>Poruszasz się cicho i ostrożnie, aby jeden przeciwnik stracił świadomość twojej pozycji, wymykając się jego uwadze, gdy jest zajęty czymś innym.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Test Skradania jest rozstrzygany i oznacza cię jako ukrytego na czas działania efektu. Crucible nie rejestruje jeszcze, które stworzenia straciły cię z oczu, więc rozstrzyga to Mistrz Gry: cel jest traktowany jako @Condition[unaware] względem ciebie na potrzeby akcji sprawdzających ten stan, choć sam stan nie jest nakładany, a widoczność żetonu nie ulega zmianie. Planowany efekt skradania będzie śledził wykrycie osobno dla każdego stworzenia.</p>",
-            "actions": {
-                "Sneak": {
-                    "name": "Przekradanie",
-                    "description": "<p>Wybierz jednego widocznego wroga w odległości co najmniej <strong>20 stóp</strong>. Wykonaj test @Rule[skill.stealth] przeciwko jego pasywnej umiejętności @Rule[skill.awareness]. Przy sukcesie stworzenie traci cię z oczu do początku twojej następnej tury lub do chwili, gdy wykonasz wymierzoną w nie akcję bez cechy @Rule[action.subtle]. Przy @Rule[dice.criticalSuccess] efekt trwa zamiast tego <strong>2 rundy</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Przekradanie się"
-                        }
-                    ]
-                }
-            }
-        },
-        "Spellcatch": {
-            "name": "Przechwycenie zaklęcia",
-            "description": "<p>Rzucone w ciebie zaklęcie jest czymś, co można pochwycić, a nie tylko ominąć. Uczysz się techniki chwytania nadlatującego zaklęcia <strong>Talizmanem</strong> i wydobywania jego esencji do własnych celów.</p>",
-            "actions": {
-                "Spellcatch": {
-                    "name": "Przechwycenie zaklęcia",
-                    "description": "<p>Gdy stajesz się celem <strong>Zaklęcia</strong>, możesz pochwycić je swoim <strong>Talizmanem</strong>. <strong>Zaklęcie</strong> nie wywiera na ciebie wpływu, a ty odzyskujesz @Rule[resource.focus] równe ilości @Rule[resource.focus] wydanej na jego rzucenie.</p>\n<h3 class=\"divider\">Uwagi do testów gry</h3>\n<p>Ta akcja nie jest jeszcze zautomatyzowana.</p>"
-                }
-            }
-        },
-        "Tailor's Mending": {
-            "name": "Naprawa krawiecka",
-            "description": "<p>Rozdarta tkanina i pęknięta skóra nie budzą w tobie obaw. Gorsze rzeczy udaje ci się przywrócić do stanu, w którym ktoś założyłby je do walki.</p><p>Naprawy wykonywane przy użyciu rzemiosła @Rule[skill.tailoring] korzystają z <strong>Fachowej naprawy</strong>:</p><ul><li><p>Możesz podejmować takie naprawy bez warsztatu, choć wtedy mają cechę @Rule[action.difficult].</p></li><li><p>Udana naprawa nigdy nie obniża stopnia <strong>Jakości</strong> przedmiotu.</p></li></ul><h3 class=\"divider\">Uwagi do testów gry</h3><p>Naprawa nie jest jeszcze zautomatyzowana. Jej zasady opisuje wpis @UUID[Compendium.crucible.rules.JournalEntry.crucibleCrafting.JournalEntryPage.repair0000000000]{Naprawa}.</p>"
-        },
-        "Tenacious Control": {
-            "name": "Nieustępliwa kontrola",
-            "description": "<p>Twoja fizyczna krzepa stanowi oparcie, dzięki któremu zyskujesz przewagę potrzebną do naginania woli wrogów. Twoja <strong>Runa kontroli</strong> skaluje się z @Rule[ability.toughness] zamiast z @Rule[ability.wisdom].</p>"
-        },
-        "Tormentor": {
-            "name": "Dręczyciel",
-            "description": "<p>Ducha, którego można podnieść, można równie skutecznie złamać. Zaklęcia tworzone za pomocą <strong>Runy duszy</strong> stają się zaklęciami udręki. Zadają obrażenia typu @Rule[damageType.psychic] zasobowi @Rule[resource.morale] zamiast go przywracać, a odpiera się je obroną @Rule[defense.willpower].</p>"
-        },
-        "Tracery": {
-            "name": "Kunszt kreski",
-            "description": "<p>Lata pracy piórem nadały twojej dłoni pewność. Czy kreślisz glif, czy iluminujesz manuskrypt, twoje linie są nieskazitelne i precyzyjne.</p>",
-            "actions": {
-                "Tracery": {
-                    "name": "Kunszt kreski",
-                    "condition": "Masz wyposażone narzędzia glifotwórcy.",
-                    "description": "<p>Mając wyposażone <strong>Narzędzia glifotwórcy</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz glif lub zwój zaklęcia, który możesz wziąć do rąk, poznając jego stopień <strong>Jakości</strong> oraz zapewniany afiks lub składniki czaroznawstwa. Możesz też badać dzieło pisane lub malowane, ustalając, czy zmieniono je od czasu powstania, chyba że zrobił to ktoś, czyje pasywne @Rule[skill.glyphweaving] przewyższa twoje.</p></li><li><p><strong>Zniszczenie.</strong> Natychmiast niszczysz glif, zwój zaklęcia lub tekst, którego możesz dotknąć, uszkadzając go tak, że nie da się go odczytać ani użyć. Możesz też zmienić trzymany dokument, podmieniając jedną literę w każdym słowie bez wyraźnych śladów ingerencji. Zmianę wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.glyphweaving].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i materiały, możesz stworzyć dowolne wyobrażone dzieło pisane lub malowane bez afiksu: list cudzym charakterem pisma, łącznie z drżeniem ręki, portret pochlebny, lecz prawdziwy, pieczęć na drzwiach, której nie da się po zerwaniu odtworzyć, znak na szlaku widoczny tylko dla towarzyszy czy kredową linię lekko świecącą przez godzinę.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
-                }
-            }
-        },
-        "Undaunted": {
-            "name": "Niezrażony",
-            "description": "<p>Rozpacz odbiera ci głos i odwagę, lecz nigdy panowanie nad magią. Możesz nadal wydawać @Rule[resource.focus], nawet w stanie @Condition[broken].</p>"
-        },
-        "Undeniable Oblivion": {
-            "name": "Nieuchronne unicestwienie",
-            "description": "<p>Twoje poczucie własnego ja jest tak silne, że nie musisz obawiać się niszczycielskiej mocy pustki. Możesz więc skupić jeszcze więcej wysiłku na nieszczęsnych celach. Twoja <strong>Runa nicości</strong> skaluje się z @Rule[ability.presence] zamiast z @Rule[ability.intellect].</p>"
-        },
-        "Unravel Glyph": {
-            "name": "Rozplecenie glifu",
-            "description": "<p>Potrafisz rozłożyć gotowy glif kreska po kresce i dokładnie poznać sposób jego wykonania. Zdobyta wiedza zostaje z tobą. Glif — nie.</p><p>Możesz poświęcić <strong>1 godzinę</strong> na rozplecenie posiadanego glifu, niszcząc go. Od tej pory znasz jego schemat i możesz go wytwarzać bez fizycznej kopii, tak jakby udało ci się już wcześniej go wykonać.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>System rzemiosła jest we wczesnej fazie rozwoju i nie śledzi jeszcze znajomości schematów. Ten talent opisuje działanie Glifotwórstwa po wdrożeniu tej funkcji.</p>"
-        },
-        "Visceral Death": {
-            "name": "Brutalna śmierć",
-            "description": "<p>Niesiona przez ciebie śmierć polega mniej na sprowadzaniu rozkładu, a bardziej na fizycznym wyrywaniu siły życiowej z wrogów. Twoja <strong>Runa śmierci</strong> skaluje się z @Rule[ability.strength] zamiast z @Rule[ability.presence].</p>"
-        },
-        "Volatile Accelerant": {
-            "name": "Lotny katalizator",
-            "description": "<p>Trwająca już reakcja wymaga niewiele zachęty. Potrzebuje paliwa, powietrza lub przewodnika, a ty nosisz wszystko, co niezbędne, by ją przyspieszyć.</p>",
-            "actions": {
-                "Volatile Accelerant": {
-                    "name": "Lotny katalizator",
-                    "condition": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
-                    "description": "<p>Rzucasz miarkę oleju, sproszkowanego metalu lub żrących soli na wroga już podlegającego stanowi @Condition[burning], @Condition[freezing], @Condition[corroding] lub @Condition[shocked], wykonując atak umiejętnością @Rule[skill.science] przeciwko jego obronie @Rule[defense.fortitude].</p><p>Przy sukcesie otrzymuje obrażenia tego samego typu i tego samego zasobu co podsycona reakcja, a jej pozostały czas trwania wydłuża się o <strong>1 rundę</strong>. Przy @Rule[dice.criticalSuccess] reakcja staje się też silniejsza, zwiększając zadawane co rundę obrażenia o <strong>1</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Docelowo ta akcja ma zużywać jednostkę odczynnika alchemicznego z ekwipunku, zapewniając alternatywne zastosowanie składników używanych do wytwarzania. Ten wymóg nie został jeszcze wdrożony i czeka na opracowanie systemu rzemiosła.</p>"
-                }
-            }
-        },
         "Whipstitch": {
             "name": "Ścieg obrzucający",
             "description": "<p>Oku krawca nie umyka nic w ubraniu: warsztat, z którego pochodzi, ręka, która je przerabiała, i ciało, na które je skrojono. Ręka krawca nie zostawia śladów.</p>",
@@ -2903,6 +2433,16 @@
                 "Wild Strike": {
                     "name": "Dzikie uderzenie",
                     "description": "<p>Natychmiast po wykonaniu podstawowej akcji @Action[default strike] wykonujesz kolejne <strong>Uderzenie</strong> o zmniejszonym koszcie przeciwko temu samemu celowi, używając innej dostępnej ci broni <strong>Naturalnej</strong>.</p>"
+                }
+            }
+        },
+        "Wildspeaker": {
+            "name": "Dziki mówca",
+            "description": "<p>Masz nadprzyrodzoną umiejętność komunikowania się ze zwierzętami. Dzięki mowie ciała i dźwiękom potrafisz interpretować i porozumiewać się w języku dziczy.</p>",
+            "actions": {
+                "Wildspeak": {
+                    "name": "Język dzikich zwierząt",
+                    "description": "<p>Jeśli uda Ci się wykonać test [[/skillCheck wilderness 14]], możesz zadawać proste pytania <strong>Bestii</strong>, która Cię dostrzega. Jeśli stworzenie nie jest wrogie, odpowie zgodnie z posiadaną wiedzą.</p><ul><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> równej zero nie są w stanie Cię zrozumieć.</p></li><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> równej 1 mogą odpowiadać tylko \"tak\" lub \"nie\".</p></li><li><p>Bestie o wartości <strong>@Rule[ability.intellect]{Intelektu}</strong> większej niż 1 mogą udzielać prostych odpowiedzi składających się z kilku słów.</p></li></ul>"
                 }
             }
         },
@@ -2925,6 +2465,10 @@
                 }
             }
         },
+        "Wizard": {
+            "name": "Mag",
+            "description": "<p>Jesteś wybitnym znawcą sztuki magicznej, potrafiącym zachować płynność i dynamikę w rzucaniu zaklęć. Raz na turę, gdy rzucasz <strong>zaklęcie</strong>, możesz przenieść część jego mocy, aby zmniejszyć koszt <strong>@Rule[resource.focus]{skupienia}</strong> bezpośrednio następującego po nim zaklęcia o 1.</p>"
+        },
         "Wortcunning": {
             "name": "Znawstwo eliksirów",
             "description": "<p>Wiesz, z czego składają się rzeczy. Lata przy alembiku i moździerzu nauczyły cię wydobywać esencję z korzenia i odczytywać, co cudza ręka wlała do flaszki.</p>",
@@ -2933,6 +2477,21 @@
                     "name": "Znawstwo eliksirów",
                     "condition": "Masz wyposażone narzędzia alchemika.",
                     "description": "<p>Każdy preparat pozostawia swój ślad. Mając wyposażone <strong>Narzędzia alchemika</strong>, możesz wywołać jeden z następujących efektów:</p><ul><li><p><strong>Odczyt.</strong> Badasz wytworzony alchemicznie przedmiot, który możesz wziąć do rąk, poznając jego stopień <strong>Jakości</strong>, działanie i to, czy nie uległ rozkładowi uniemożliwiającemu użycie. Po samych pozostałościach — plamie, rozbitej flaszce lub osmalonym kamieniu — rozpoznajesz, co tam przygotowano, jeśli znasz recepturę.</p></li><li><p><strong>Zniszczenie.</strong> Poświęcasz <strong>10 minut</strong> na zepsucie niemagicznego wyrobu alchemicznego, którego możesz dotknąć, pozbawiając miksturę działania lub zmieniając bombę w niewypał. Możesz też podczas własnej pracy sprawić, by wyrób wyglądał na sprawny, lecz przy następnym użyciu nie zadziałał. Sabotaż wykrywa tylko celowy test @Rule[skill.awareness], którego wynik przewyższy twoje pasywne @Rule[skill.alchemy].</p></li><li><p><strong>Tworzenie.</strong> Mając czas i odpowiedni dostęp do składników, możesz przygotować dowolny znany ci drobny wyrób alchemiczny: atramenty i barwniki, klej wiążący pod wodą, perfumy pachnące przez cały dzień, trójkolorowe fajerwerki czy kwas wystarczający do wytrawienia imienia w stali. Ściśle określone receptury nadal wymagają rzutu, ale takie wyroby poza tym systemem przygotowujesz bez rzutu kośćmi.</p></li></ul><p>Możesz próbować innych podobnych zastosowań; ich skuteczność określa <strong>Mistrz Gry</strong>.</p>"
+                }
+            }
+        },
+        "Wrestler": {
+            "name": "Zapaśnik",
+            "description": "<p>Wykorzystując siłę i technikę, potrafisz obezwładnić i utrzymać w uścisku stworzenia znacznie większe od ciebie. @Rule[movement.size] stworzeń, wobec których możesz użyć akcji @Action[Compendium.crucible.talent.Item.grapple000000000 grapple] i które mogą obezwładnić ciebie, wzrasta o 1.</p>"
+        },
+        "Zealous Smite": {
+            "name": "Gorliwy cios",
+            "description": "<p>Możesz wzbogacić swoje uderzenie mocą sprawiedliwości, używając broni skalującej się z @Rule[ability.strength]{Siłą}.</p>",
+            "actions": {
+                "Zealous Smite": {
+                    "name": "Gorliwy cios",
+                    "condition": "Atakujesz wroga bronią opartą na Sile.",
+                    "description": "<p><strong>Uderzasz</strong> bronią skalującą się z @Rule[ability.strength]{Siłą}. Atak zyskuje cechę @Rule[action.deadly], a wszelkie zadane obrażenia są <strong>Świetliste</strong>.</p>"
                 }
             }
         }
