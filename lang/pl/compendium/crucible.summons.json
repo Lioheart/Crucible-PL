@@ -46,585 +46,6 @@
                 }
             }
         },
-        "Bony Claws": {
-            "name": "Kościste pazury"
-        },
-        "Cold Absorption": {
-            "name": "Absorpcja zimna"
-        },
-        "Deathly Armor": {
-            "name": "Pancerz śmierci"
-        },
-        "Earth Sprite": {
-            "name": "Duch ziemi",
-            "items": {
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
-                },
-                "Earthen Claw": {
-                    "name": "Ziemski pazur",
-                    "description": {}
-                },
-                "Rune: Earth": {
-                    "name": "Runa: Ziemia",
-                    "description": "Opanowujesz Rune Ziemi, co pozwala ci kontrolować siły tektoniczne i korozyjne.",
-                    "actions": {
-                        "Mould": {
-                            "name": "Formowanie",
-                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Gesture: Ray": {
-                    "name": "Gest: Promień",
-                    "description": "Nauczysz się gestu Promienia, który pozwoli ci skupić energię tajemną w postaci skoncentrowanej linii."
-                },
-                "Acid Absorption": {
-                    "name": "Absorpcja kwasu",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w środowiskach kwaśnych. Jego odporność na <strong>Kwas</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "False Appearance": {
-                    "name": "Fałszywy wygląd",
-                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Caustic Limb": {
-                    "name": "Żrąca kończyna",
-                    "description": {
-                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
-                    }
-                },
-                "Stone Skin": {
-                    "name": "Kamienna skóra",
-                    "description": {
-                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
-                    }
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Duch żywiołów",
-                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak ziemi",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ziemi.</p>"
-            }
-        },
-        "Earth Visitor": {
-            "name": "Przybysz ziemi",
-            "items": {
-                "Rune: Earth": {
-                    "name": "Runa: Ziemia",
-                    "description": "<p>Siła uporządkowana żywiołu ziemi, odpowiedzialna za materię fizyczną. Runa Ziemi rządzi zdrowiem i sprawami związanymi z rozwojem biologicznym. Jej przeciwieństwem jest chaotyczna runa Burzy.</p>\n<p>Runa Ziemi skaluje się przy użyciu <strong>Mądrości</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>kwasowe</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
-                    "actions": {
-                        "Mould": {
-                            "name": "Formowanie",
-                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Acid Absorption": {
-                    "name": "Absorpcja kwasu",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w środowiskach kwaśnych. Jego odporność na <strong>Kwas</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Earthen Claw": {
-                    "name": "Ziemski pazur",
-                    "description": {}
-                },
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
-                },
-                "Gesture: Aspect": {
-                    "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
-                },
-                "Caustic Limb": {
-                    "name": "Żrąca kończyna",
-                    "description": {
-                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
-                    }
-                },
-                "Stone Skin": {
-                    "name": "Kamienna skóra",
-                    "description": {
-                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
-                    }
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Przybysz żywiołów",
-                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak ziemi",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ziemi.</p>"
-            }
-        },
-        "Earthen Claw": {
-            "name": "Ziemski pazur"
-        },
-        "Electricity Absorption": {
-            "name": "Absorpcja elektryczności"
-        },
-        "Elemental Armor": {
-            "name": "Pancerz żywiołów"
-        },
-        "False Appearance": {
-            "name": "Fałszywy wygląd"
-        },
-        "Fire Absorption": {
-            "name": "Absorpcja ognia"
-        },
-        "Flame Claw": {
-            "name": "Płomienny pazur"
-        },
-        "Flame Sprite": {
-            "name": "Duch ognia",
-            "items": {
-                "Rune: Flame": {
-                    "name": "Runa: Płomień",
-                    "description": "Nauczyłeś się Runy Płomienia, pozwalającej ci splatać tajemny żywioł ognia.",
-                    "actions": {
-                        "Enkindle": {
-                            "name": "Rozpalanie",
-                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
-                },
-                "Flame Claw": {
-                    "name": "Płomienny pazur",
-                    "description": {}
-                },
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Fire Absorption": {
-                    "name": "Absorpcja ognia",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przetrwania w ekstremalnie gorącym środowisku. Jego odporność na <strong>Ogień</strong> jest podwojona, a jeśli ta odporność spowoduje zmniejszenie ilości obrażeń poniżej zera, ujemna wartość zostanie zamieniona na <strong>Uzdrawianie</strong>.</p>"
-                },
-                "False Appearance": {
-                    "name": "Fałszywy wygląd",
-                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Duch żywiołów",
-                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak ognia",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ognia.</p>"
-            }
-        },
-        "Flame Visitor": {
-            "name": "Przybysz ognia",
-            "items": {
-                "Rune: Flame": {
-                    "name": "Runa: Płomień",
-                    "description": "<p>Chaotyczna siła żywiołowej energii cieplnej. Runa Płomienia rządzi ogniem i ciepłem. Jej przeciwieństwem jest uporządkowana runa Mrozu.</p>\n<p>Runa Płomienia skaluje się w oparciu o <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>ogniste</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
-                    "actions": {
-                        "Enkindle": {
-                            "name": "Rozpalanie",
-                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Fire Absorption": {
-                    "name": "Absorpcja ognia",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przetrwania w ekstremalnie gorącym środowisku. Jego odporność na <strong>Ogień</strong> jest podwojona, a jeśli ta odporność spowoduje zmniejszenie ilości obrażeń poniżej zera, ujemna wartość zostanie zamieniona na <strong>Uzdrawianie</strong>.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Flame Claw": {
-                    "name": "Płomienny pazur",
-                    "description": {}
-                },
-                "Gesture: Aspect": {
-                    "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Przybysz żywiołów",
-                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak ognia",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ognia.</p>"
-            }
-        },
-        "Frost Claw": {
-            "name": "Mroźny pazur"
-        },
-        "Frost Sprite": {
-            "name": "Duch mrozu",
-            "items": {
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Icy Claw": {
-                    "name": "Lodowy pazur",
-                    "description": {}
-                },
-                "Rune: Frost": {
-                    "name": "Runa: Mróz",
-                    "description": "Nauczyłeś się Runy Mrozu, która pozwala ci kierować magicznym żywiołem lodu.",
-                    "actions": {
-                        "Condense": {
-                            "name": "Kondensacja",
-                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
-                        }
-                    }
-                },
-                "Gesture: Influence": {
-                    "name": "Gest: Wpływ",
-                    "description": "<p>Uczysz się gestu Wpływu, który pozwala ci wzmocnić lub osłabić magiczne zjawisko na bliskim dystansie.</p>\n<p>Gest Wpływu to silniejsza ewolucja gestu Dotyku, zadająca więcej obrażeń lub lecząca, ale wymagająca 2 Akcji do wykonania.</p>"
-                },
-                "Cold Absorption": {
-                    "name": "Absorpcja zimna",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w ekstremalnie zimnym środowisku. Jego odporność na <strong>Zimno</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "Amorphous": {
-                    "name": "Amorficzny",
-                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
-                },
-                "Aqueous Transmission": {
-                    "name": "Transmisja wodna",
-                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
-                    "actions": {
-                        "Aqueous Transmission": {
-                            "name": "Transmisja wodna",
-                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
-                        }
-                    }
-                },
-                "False Appearance": {
-                    "name": "Fałszywy wygląd",
-                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Duch żywiołów",
-                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak mrozu",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
-            },
-            "tokenName": "Twór mrozu"
-        },
-        "Frost Visitor": {
-            "name": "Przybysz mrozu",
-            "items": {
-                "Cold Absorption": {
-                    "name": "Absorpcja zimna",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w ekstremalnie zimnym środowisku. Jego odporność na <strong>Zimno</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "Amorphous": {
-                    "name": "Amorficzny",
-                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
-                },
-                "Rune: Frost": {
-                    "name": "Runa: Mróz",
-                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny oraz zmieniać ich stan skupienia między ciekłym a stałym.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje <strong>Obrażenia od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
-                    "actions": {
-                        "Condense": {
-                            "name": "Kondensacja",
-                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
-                        }
-                    }
-                },
-                "Aqueous Transmission": {
-                    "name": "Transmisja wodna",
-                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
-                    "actions": {
-                        "Aqueous Transmission": {
-                            "name": "Transmisja wodna",
-                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
-                        }
-                    }
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Frost Claw": {
-                    "name": "Mroźny pazur",
-                    "description": {}
-                },
-                "Gesture: Aspect": {
-                    "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Przybysz żywiołów",
-                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak mrozu",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
-            }
-        },
-        "Gesture: Arrow": {
-            "name": "Gest: Grot"
-        },
-        "Gesture: Aspect": {
-            "name": "Gest: Aspekt"
-        },
-        "Gesture: Fan": {
-            "name": "Gest: Wachlarz"
-        },
-        "Gesture: Influence": {
-            "name": "Gest: Wpływ"
-        },
-        "Gesture: Ray": {
-            "name": "Gest: Promień"
-        },
-        "Icy Claw": {
-            "name": "Lodowy pazur"
-        },
-        "Moldy Skeleton": {
-            "name": "Twór śmierci",
-            "items": {
-                "Deathly Armor": {
-                    "name": "Pancerz śmierci",
-                    "description": {}
-                },
-                "Bony Claws": {
-                    "name": "Kościste pazury",
-                    "description": {}
-                },
-                "Rune: Death": {
-                    "name": "Runa: Śmierć",
-                    "description": "Uczysz się Runy Śmierci, która pozwala ci manipulować nieświętą mocą.",
-                    "actions": {
-                        "Ennervate": {
-                            "name": "Osłabianie",
-                            "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
-                        }
-                    }
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
-                },
-                "False Appearance": {
-                    "name": "Fałszywy wygląd",
-                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Duch żywiołów",
-                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
-            },
-            "taxonomy": {
-                "name": "Szkielet",
-                "description": "<p>Nieumarli mieszkańcy z kości i ścięgien.</p>"
-            }
-        },
-        "Rune: Death": {
-            "name": "Runa: Śmierć",
-            "actions": {
-                "Ennervate": {
-                    "name": "Osłabianie",
-                    "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
-                }
-            }
-        },
-        "Rune: Earth": {
-            "name": "Runa: Ziemia",
-            "actions": {
-                "Mould": {
-                    "name": "Formowanie",
-                    "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                }
-            }
-        },
-        "Rune: Flame": {
-            "name": "Runa: Płomień",
-            "actions": {
-                "Enkindle": {
-                    "name": "Rozpalanie",
-                    "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
-                }
-            }
-        },
-        "Rune: Frost": {
-            "name": "Runa: Mróz",
-            "actions": {
-                "Condense": {
-                    "name": "Kondensacja",
-                    "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
-                }
-            }
-        },
-        "Rune: Storm": {
-            "name": "Runa: Burza",
-            "actions": {
-                "Energize": {
-                    "name": "Energetyzacja",
-                    "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                }
-            }
-        },
-        "Storm Sprite": {
-            "name": "Duch burzy",
-            "items": {
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Voltaic Claw": {
-                    "name": "Elektryczny pazur",
-                    "description": {}
-                },
-                "Gesture: Arrow": {
-                    "name": "Gest: Grot",
-                    "description": "<p>Uczysz się gestu Grot, pozwalającego ci ciskać ukierunkowany pocisk mocy tajemnej w kierunku odległego celu.</p>\n<p>Gest Strzały zadaje obrażenia odpowiadające użytej Runie pojedynczemu wrogiemu celowi w zasięgu.</p>"
-                },
-                "Rune: Storm": {
-                    "name": "Runa: Burza",
-                    "description": "Opanowujesz Runę Burzy, która pozwala ci kontrolować gwałtowne, tajemnicze wyładowania elektryczne.",
-                    "actions": {
-                        "Energize": {
-                            "name": "Energetyzacja",
-                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Electricity Absorption": {
-                    "name": "Absorpcja elektryczności",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przyjmowania uderzeń pioruna bez mrugnięcia okiem. Jego odporność na <strong>Elektryczność</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "False Appearance": {
-                    "name": "Fałszywy wygląd",
-                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Duch żywiołów",
-                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak burzy",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi burzy.</p>"
-            },
-            "tokenName": "Twór burzy"
-        },
-        "Storm Visitor": {
-            "name": "Przybysz burzy",
-            "items": {
-                "Rune: Storm": {
-                    "name": "Runa: Burza",
-                    "description": "<p>Chaotyczna siła surowej, elektrycznej energii. Runa Burzy zarządza źródłami energii elektrycznej i wyładowaniami elektrycznymi. Przeciwstawia się jej uporządkowana runa Ziemi.</p>\n<p>Runa Burzy skaluje się przy użyciu <strong>Intelektu</strong>, celuje w <strong>Refleks</strong> i zadaje obrażenia <strong>Elektryczne</strong> do <strong>Zdrowia</strong>.</p>",
-                    "actions": {
-                        "Energize": {
-                            "name": "Energetyzacja",
-                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
-                        }
-                    }
-                },
-                "Electricity Absorption": {
-                    "name": "Absorpcja elektryczności",
-                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przyjmowania uderzeń pioruna bez mrugnięcia okiem. Jego odporność na <strong>Elektryczność</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
-                },
-                "Gesture: Fan": {
-                    "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
-                },
-                "Voltaic Claw": {
-                    "name": "Elektryczny pazur",
-                    "description": {}
-                },
-                "Elemental Armor": {
-                    "name": "Pancerz żywiołów",
-                    "description": {}
-                },
-                "Gesture: Aspect": {
-                    "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
-                },
-                "Summoned": {
-                    "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
-                }
-            },
-            "archetype": {
-                "name": "Przybysz żywiołów",
-                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
-            },
-            "taxonomy": {
-                "name": "Żywiołak burzy",
-                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi burzy.</p>"
-            }
-        },
-        "Voltaic Claw": {
-            "name": "Elektryczny pazur"
-        },
         "Battle-Worn": {
             "name": "Wyczerpany walką"
         },
@@ -637,11 +58,17 @@
         "Blindsight": {
             "name": "Ślepowidzenie"
         },
+        "Bony Claws": {
+            "name": "Kościste pazury"
+        },
         "Caustic Limb": {
             "name": "Żrąca kończyna"
         },
         "Claws": {
             "name": "Pazury"
+        },
+        "Cold Absorption": {
+            "name": "Absorpcja zimna"
         },
         "Companion of the Air": {
             "name": "Powietrzny towarzysz",
@@ -904,8 +331,134 @@
         "Darkvision": {
             "name": "Widzenie w ciemności"
         },
+        "Deathly Armor": {
+            "name": "Pancerz śmierci"
+        },
+        "Earth Sprite": {
+            "name": "Duch ziemi",
+            "items": {
+                "Earthen Claw": {
+                    "name": "Ziemski pazur",
+                    "description": {}
+                },
+                "Gesture: Ray": {
+                    "name": "Gest: Promień",
+                    "description": "Nauczysz się gestu Promienia, który pozwoli ci skupić energię tajemną w postaci skoncentrowanej linii."
+                },
+                "Acid Absorption": {
+                    "name": "Absorpcja kwasu",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w środowiskach kwaśnych. Jego odporność na <strong>Kwas</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "False Appearance": {
+                    "name": "Fałszywy wygląd",
+                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Rune: Earth": {
+                    "name": "Runa: Ziemia",
+                    "description": "Opanowujesz Rune Ziemi, co pozwala ci kontrolować siły tektoniczne i korozyjne.",
+                    "actions": {
+                        "Mould": {
+                            "name": "Formowanie",
+                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Caustic Limb": {
+                    "name": "Żrąca kończyna",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
+                    }
+                },
+                "Stone Skin": {
+                    "name": "Kamienna skóra",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Duch żywiołów",
+                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak ziemi",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ziemi.</p>"
+            }
+        },
+        "Earth Visitor": {
+            "name": "Przybysz ziemi",
+            "items": {
+                "Acid Absorption": {
+                    "name": "Absorpcja kwasu",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w środowiskach kwaśnych. Jego odporność na <strong>Kwas</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Earthen Claw": {
+                    "name": "Ziemski pazur",
+                    "description": {}
+                },
+                "Gesture: Aspect": {
+                    "name": "Gest: Aspekt",
+                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Rune: Earth": {
+                    "name": "Runa: Ziemia",
+                    "description": "<p>Siła uporządkowana żywiołu ziemi, odpowiedzialna za materię fizyczną. Runa Ziemi rządzi zdrowiem i sprawami związanymi z rozwojem biologicznym. Jej przeciwieństwem jest chaotyczna runa Burzy.</p>\n<p>Runa Ziemi skaluje się przy użyciu <strong>Mądrości</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>kwasowe</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "actions": {
+                        "Mould": {
+                            "name": "Formowanie",
+                            "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Caustic Limb": {
+                    "name": "Żrąca kończyna",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} atakuje ociekającą kończyną, z której wycieka żrąca posoka.</p>"
+                    }
+                },
+                "Stone Skin": {
+                    "name": "Kamienna skóra",
+                    "description": {
+                        "public": "<p>@ref[actor.name]{Stworzenie} ma chropowatą, przypominającą skałę skórę.</p>"
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Przybysz żywiołów",
+                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak ziemi",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ziemi.</p>"
+            }
+        },
+        "Earthen Claw": {
+            "name": "Ziemski pazur"
+        },
         "Echolocation": {
             "name": "Echolokacja"
+        },
+        "Electricity Absorption": {
+            "name": "Absorpcja elektryczności"
+        },
+        "Elemental Armor": {
+            "name": "Pancerz żywiołów"
         },
         "Ensnare": {
             "name": "Zwabianie",
@@ -919,6 +472,109 @@
                         }
                     ]
                 }
+            }
+        },
+        "False Appearance": {
+            "name": "Fałszywy wygląd"
+        },
+        "Fire Absorption": {
+            "name": "Absorpcja ognia"
+        },
+        "Flame Claw": {
+            "name": "Płomienny pazur"
+        },
+        "Flame Sprite": {
+            "name": "Duch ognia",
+            "items": {
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
+                },
+                "Flame Claw": {
+                    "name": "Płomienny pazur",
+                    "description": {}
+                },
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Fire Absorption": {
+                    "name": "Absorpcja ognia",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przetrwania w ekstremalnie gorącym środowisku. Jego odporność na <strong>Ogień</strong> jest podwojona, a jeśli ta odporność spowoduje zmniejszenie ilości obrażeń poniżej zera, ujemna wartość zostanie zamieniona na <strong>Uzdrawianie</strong>.</p>"
+                },
+                "False Appearance": {
+                    "name": "Fałszywy wygląd",
+                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Rune: Flame": {
+                    "name": "Runa: Płomień",
+                    "description": "Nauczyłeś się Runy Płomienia, pozwalającej ci splatać tajemny żywioł ognia.",
+                    "actions": {
+                        "Enkindle": {
+                            "name": "Rozpalanie",
+                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Duch żywiołów",
+                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak ognia",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ognia.</p>"
+            }
+        },
+        "Flame Visitor": {
+            "name": "Przybysz ognia",
+            "items": {
+                "Fire Absorption": {
+                    "name": "Absorpcja ognia",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przetrwania w ekstremalnie gorącym środowisku. Jego odporność na <strong>Ogień</strong> jest podwojona, a jeśli ta odporność spowoduje zmniejszenie ilości obrażeń poniżej zera, ujemna wartość zostanie zamieniona na <strong>Uzdrawianie</strong>.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Flame Claw": {
+                    "name": "Płomienny pazur",
+                    "description": {}
+                },
+                "Gesture: Aspect": {
+                    "name": "Gest: Aspekt",
+                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Rune: Flame": {
+                    "name": "Runa: Płomień",
+                    "description": "<p>Chaotyczna siła żywiołowej energii cieplnej. Runa Płomienia rządzi ogniem i ciepłem. Jej przeciwieństwem jest uporządkowana runa Mrozu.</p>\n<p>Runa Płomienia skaluje się w oparciu o <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>ogniste</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "actions": {
+                        "Enkindle": {
+                            "name": "Rozpalanie",
+                            "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Przybysz żywiołów",
+                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak ognia",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi ognia.</p>"
             }
         },
         "Flanking Maneuver": {
@@ -935,6 +591,151 @@
                 }
             }
         },
+        "Frost Claw": {
+            "name": "Mroźny pazur"
+        },
+        "Frost Sprite": {
+            "name": "Duch mrozu",
+            "items": {
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Icy Claw": {
+                    "name": "Lodowy pazur",
+                    "description": {}
+                },
+                "Gesture: Influence": {
+                    "name": "Gest: Wpływ",
+                    "description": "<p>Uczysz się gestu Wpływu, który pozwala ci wzmocnić lub osłabić magiczne zjawisko na bliskim dystansie.</p>\n<p>Gest Wpływu to silniejsza ewolucja gestu Dotyku, zadająca więcej obrażeń lub lecząca, ale wymagająca 2 Akcji do wykonania.</p>"
+                },
+                "Cold Absorption": {
+                    "name": "Absorpcja zimna",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w ekstremalnie zimnym środowisku. Jego odporność na <strong>Zimno</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "Amorphous": {
+                    "name": "Amorficzny",
+                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
+                },
+                "Aqueous Transmission": {
+                    "name": "Transmisja wodna",
+                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
+                    "actions": {
+                        "Aqueous Transmission": {
+                            "name": "Transmisja wodna",
+                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                        }
+                    }
+                },
+                "False Appearance": {
+                    "name": "Fałszywy wygląd",
+                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Rune: Frost": {
+                    "name": "Runa: Mróz",
+                    "description": "Nauczyłeś się Runy Mrozu, która pozwala ci kierować magicznym żywiołem lodu.",
+                    "actions": {
+                        "Condense": {
+                            "name": "Kondensacja",
+                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                        }
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Duch żywiołów",
+                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak mrozu",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
+            },
+            "tokenName": "Twór mrozu"
+        },
+        "Frost Visitor": {
+            "name": "Przybysz mrozu",
+            "items": {
+                "Cold Absorption": {
+                    "name": "Absorpcja zimna",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w ekstremalnie zimnym środowisku. Jego odporność na <strong>Zimno</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "Amorphous": {
+                    "name": "Amorficzny",
+                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
+                },
+                "Aqueous Transmission": {
+                    "name": "Transmisja wodna",
+                    "description": "<p>@ref[actor.name] jest w stanie poruszać się błyskawicznie w wodzie.</p>",
+                    "actions": {
+                        "Aqueous Transmission": {
+                            "name": "Transmisja wodna",
+                            "description": "<p>@ref[actor.name] znajdujący się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                        }
+                    }
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Frost Claw": {
+                    "name": "Mroźny pazur",
+                    "description": {}
+                },
+                "Gesture: Aspect": {
+                    "name": "Gest: Aspekt",
+                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Rune: Frost": {
+                    "name": "Runa: Mróz",
+                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny oraz zmieniać ich stan skupienia między ciekłym a stałym.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje <strong>Obrażenia od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
+                    "actions": {
+                        "Condense": {
+                            "name": "Kondensacja",
+                            "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                        }
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Przybysz żywiołów",
+                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak mrozu",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
+            }
+        },
+        "Gesture: Arrow": {
+            "name": "Gest: Grot"
+        },
+        "Gesture: Aspect": {
+            "name": "Gest: Aspekt"
+        },
+        "Gesture: Fan": {
+            "name": "Gest: Wachlarz"
+        },
+        "Gesture: Influence": {
+            "name": "Gest: Wpływ"
+        },
+        "Gesture: Ray": {
+            "name": "Gest: Promień"
+        },
         "Glider": {
             "name": "Szybowanie",
             "actions": {
@@ -943,6 +744,9 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} raczej szybuje niż spada, kontrolując swój lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli stworzenie zakończy szybowanie, będąc wciąż w powietrzu, zyskuje stan @Condition[flying].</p>"
                 }
             }
+        },
+        "Icy Claw": {
+            "name": "Lodowy pazur"
         },
         "Loyal Protector": {
             "name": "Wierny obrońca",
@@ -956,6 +760,49 @@
                         }
                     ]
                 }
+            }
+        },
+        "Moldy Skeleton": {
+            "name": "Twór śmierci",
+            "items": {
+                "Deathly Armor": {
+                    "name": "Pancerz śmierci",
+                    "description": {}
+                },
+                "Bony Claws": {
+                    "name": "Kościste pazury",
+                    "description": {}
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
+                },
+                "False Appearance": {
+                    "name": "Fałszywy wygląd",
+                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Rune: Death": {
+                    "name": "Runa: Śmierć",
+                    "description": "Uczysz się Runy Śmierci, która pozwala ci manipulować nieświętą mocą.",
+                    "actions": {
+                        "Ennervate": {
+                            "name": "Osłabianie",
+                            "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
+                        }
+                    }
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Duch żywiołów",
+                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
+            },
+            "taxonomy": {
+                "name": "Szkielet",
+                "description": "<p>Nieumarli mieszkańcy z kości i ścięgien.</p>"
             }
         },
         "Pack Hunter": {
@@ -989,6 +836,51 @@
                 }
             }
         },
+        "Rune: Death": {
+            "name": "Runa: Śmierć",
+            "actions": {
+                "Ennervate": {
+                    "name": "Osłabianie",
+                    "description": "<p>Twoja znajomość Runy Śmierci pozwala na podstawową komunikację ze zmarłymi i elementarną manipulację nieświętymi siłami, wywołując jeden z następujących efektów:</p><ul><li><p>Rozprzestrzenianie rozkładu na obiekcie nie większym niż sześcian o boku 1 stopy, powodując więdnięcie roślin, rdzewienie metalowych przedmiotów, gnicie drewna, psucie się żywności lub szybki rozkład zwłok. Magiczne przedmioty zazwyczaj pozostają nietknięte.</p></li><li><p>Spraw, że zwłoki, które nie są martwe dłużej niż siedem dni lub zostały w inny sposób zakonserwowane, odtworzą bez życia swoje ostatnie chwile. Ich ruchy naśladują te, które miały miejsce podczas ostatnich 30 sekund życia stworzenia. Nie masz kontroli nad stworzeniem, ani nie możesz się z nim komunikować w żaden inny sposób.</p></li><li><p>Przyspieszenie śmierci chętnej istoty, która obecnie umiera, powodując jej szybkie i spokojne odejście.</p></li></ul><p>Osłabienie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry. </p>"
+                }
+            }
+        },
+        "Rune: Earth": {
+            "name": "Runa: Ziemia",
+            "actions": {
+                "Mould": {
+                    "name": "Formowanie",
+                    "description": "<p>Twoja znajomość Runy Ziemi pozwala ci w podstawowy sposób manipulować surowymi siłami skał, minerałów i gleby, wywołując jeden z następujących efektów:</p><ul><li><p>Szybkie ukształtowanie do jednej stopy sześciennej dostępnego materiału w prostą formę geometryczną, taką jak prostopadłościan, elipsoida lub wielościan.</p></li><li><p>Precyzyjnie skopiować fizyczny kształt trzymanego przedmiotu, który jest mniejszy niż sześcian o boku 6 cali, odtwarzając go z dostępnej gliny, kamienia lub metalu. Replika nie zachowuje żadnych użytecznych właściwości poza swoją fizyczną formą.</p></li><li><p>Oddzielić i zebrać cząsteczki ziemi z powierzchni przedmiotu, stworzenia lub płynu, którego dotkniesz, całkowicie oczyszczając lub odkażając obiekt w ciągu kilku chwil. </p></li></ul><p>Formowanie może dotyczyć tylko stworzeń lub przedmiotów, których można fizycznie dotknąć. Można próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                }
+            }
+        },
+        "Rune: Flame": {
+            "name": "Runa: Płomień",
+            "actions": {
+                "Enkindle": {
+                    "name": "Rozpalanie",
+                    "description": "<p>Twoja znajomość Runy Płomienia pozwala ci manipulować ogniem i energią cieplną w kreatywny sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Wywołaj wybuch elementarnego płomienia w kuli o średnicy jednego cala, który może zapalić świecę, pochodnię lub inne łatwopalne materiały.</p></li><li><p>Nakładanie na swoje ciało chwilowej osłony termicznej, która zapewnia odporność na obrażenia od ognia podczas natychmiastowej kolejnej akcji, która kosztuje <strong>1 Akcję</strong> lub mniej.</p></li><li><p>Kontroluj ruch płomieni na niewielkim obszarze, powodując ich migotanie, tańczenie lub przemieszczanie się w ożywionym spektaklu światła i cienia.</p></li></ul><p>Rozpalanie może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność decyduje Mistrz Gry.</p>"
+                }
+            }
+        },
+        "Rune: Frost": {
+            "name": "Runa: Mróz",
+            "actions": {
+                "Condense": {
+                    "name": "Kondensacja",
+                    "description": "<p>Twoja znajomość Runy Mrozu pozwala ci manipulować cieczami i ich właściwościami termicznymi, wywołując jeden z następujących efektów:</p><ul><li><p>Pobierz do jednego litra świeżej wody z atmosfery do pojemnika lub na powierzchnię, której dotkniesz. Na utworzoną wodę mogą mieć wpływ odpowiednie właściwości atmosferyczne twojej aktualnej lokalizacji.</p></li><li><p>Manipuluj temperaturą wody do 1 litra pojemności, powodując jej natychmiastowe zamarznięcie lub rozmrożenie. Woda nie musi znajdować się w pojemniku; technikę tę można wykorzystać do pokrycia powierzchni lub połączenia dwóch obiektów poprzez reglację. Lód utworzony w ten sposób pozostaje zamrożony tak długo, jak pozwala na to temperatura otoczenia.</p></li><li><p>Zbierz do sześciu stóp sześciennych śniegu z okolicy, formując go w utwardzoną rzeźbę, kształt lub schronienie.</p></li></ul><p>Kondensacja może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, których skuteczność zależy od decyzji Mistrza Gry.</p>"
+                }
+            }
+        },
+        "Rune: Storm": {
+            "name": "Runa: Burza",
+            "actions": {
+                "Energize": {
+                    "name": "Energetyzacja",
+                    "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                }
+            }
+        },
         "Slippery Form": {
             "name": "Śliska postać",
             "actions": {
@@ -1001,6 +893,105 @@
         "Stone Skin": {
             "name": "Kamienna skóra"
         },
+        "Storm Sprite": {
+            "name": "Duch burzy",
+            "items": {
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Voltaic Claw": {
+                    "name": "Elektryczny pazur",
+                    "description": {}
+                },
+                "Gesture: Arrow": {
+                    "name": "Gest: Grot",
+                    "description": "<p>Uczysz się gestu Grot, pozwalającego ci ciskać ukierunkowany pocisk mocy tajemnej w kierunku odległego celu.</p>\n<p>Gest Strzały zadaje obrażenia odpowiadające użytej Runie pojedynczemu wrogiemu celowi w zasięgu.</p>"
+                },
+                "Rune: Storm": {
+                    "name": "Runa: Burza",
+                    "description": "Opanowujesz Runę Burzy, która pozwala ci kontrolować gwałtowne, tajemnicze wyładowania elektryczne.",
+                    "actions": {
+                        "Energize": {
+                            "name": "Energetyzacja",
+                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Electricity Absorption": {
+                    "name": "Absorpcja elektryczności",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przyjmowania uderzeń pioruna bez mrugnięcia okiem. Jego odporność na <strong>Elektryczność</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "False Appearance": {
+                    "name": "Fałszywy wygląd",
+                    "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Duch żywiołów",
+                "description": "<p>Duszki są mniejszymi żywiołakami, które są ucieleśnieniem swojego pierwotnego żywiołu, ale nie posiadają inteligencji swoich większych krewnych.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak burzy",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi burzy.</p>"
+            },
+            "tokenName": "Twór burzy"
+        },
+        "Storm Visitor": {
+            "name": "Przybysz burzy",
+            "items": {
+                "Rune: Storm": {
+                    "name": "Runa: Burza",
+                    "description": "<p>Chaotyczna siła surowej, elektrycznej energii. Runa Burzy zarządza źródłami energii elektrycznej i wyładowaniami elektrycznymi. Przeciwstawia się jej uporządkowana runa Ziemi.</p>\n<p>Runa Burzy skaluje się przy użyciu <strong>Intelektu</strong>, celuje w <strong>Refleks</strong> i zadaje obrażenia <strong>Elektryczne</strong> do <strong>Zdrowia</strong>.</p>",
+                    "actions": {
+                        "Energize": {
+                            "name": "Energetyzacja",
+                            "description": "<p>Twoja znajomość Runy Burzy pozwala ci kierować przepływem powietrza i elektryczności, manipulując ładunkiem i aerodynamiką, aby uzyskać jeden z następujących efektów:</p><ul><li><p>Wprowadź ładunek elektromagnetyczny do metalowego przedmiotu, którego dotykasz, nie większego niż sześcian o boku 30 cm, powodując, że silnie przylega on do innych metali. W danym momencie można naładować w ten sposób tylko jeden przedmiot. Rzucenie tego zaklęcia na inny przedmiot powoduje utratę efektu magnetycznego przez poprzedni przedmiot.</p></li><li><p>Zbierz burzę wiatru w miejscu, w którym się znajdujesz, w promieniu sześciu stóp, która wieje albo jako podmuch w jednym kontrolowanym kierunku, albo jako cyklon z siłą dośrodkową we wszystkich kierunkach. Efekty powietrzne w najbliższym otoczeniu są rozpraszane, a niezabezpieczone przedmioty o masie mniejszej niż 1 są wyrzucane w kierunku podmuchu.</p></li><li><p>Wytwórz ogłuszający dźwięk grzmotu w miejscu widocznym w promieniu 15 stóp od aktualnej pozycji.</p></li></ul><p>Energetyzacja może oddziaływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                        }
+                    }
+                },
+                "Electricity Absorption": {
+                    "name": "Absorpcja elektryczności",
+                    "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przyjmowania uderzeń pioruna bez mrugnięcia okiem. Jego odporność na <strong>Elektryczność</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
+                },
+                "Gesture: Fan": {
+                    "name": "Gest: Wachlarz",
+                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                },
+                "Voltaic Claw": {
+                    "name": "Elektryczny pazur",
+                    "description": {}
+                },
+                "Elemental Armor": {
+                    "name": "Pancerz żywiołów",
+                    "description": {}
+                },
+                "Gesture: Aspect": {
+                    "name": "Gest: Aspekt",
+                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                },
+                "Summoned": {
+                    "name": "Przywołany",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                }
+            },
+            "archetype": {
+                "name": "Przybysz żywiołów",
+                "description": "<p>Przybysze są ucieleśnieniem surowej energii żywiołów, która przybiera formy przypominające nieco ludzkie postacie. W przeciwieństwie do swoich mniej znaczących krewnych, Przybysze Żywiołów potrafią się komunikować i rozumieć, chociaż ich motywacje rzadko pokrywają się z motywacjami śmiertelników.</p>"
+            },
+            "taxonomy": {
+                "name": "Żywiołak burzy",
+                "description": "<p>Istoty żywiołowe odpowiadające żywiołowi burzy.</p>"
+            }
+        },
         "Summoned": {
             "name": "Przywołany"
         },
@@ -1012,6 +1003,9 @@
         },
         "Thick Hide": {
             "name": "Gruba skóra"
+        },
+        "Voltaic Claw": {
+            "name": "Elektryczny pazur"
         }
     },
     "mapping": {
