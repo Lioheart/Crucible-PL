@@ -15,6 +15,7 @@
         "Scrolls": "Zwoje",
         "Flasks": "Fiolki",
         "Heavy": "Ciężka",
+        "Talisman (2h)": "Talizman (2r)",
         "Jewelry": "Biżuteria",
         "Wilderness": "Dzicz",
         "Ingredients": "Składniki",
@@ -30,10 +31,8 @@
         "Summons": "Przywołania",
         "Adventuring Gear": "Sprzęt poszukiwaczy przygód",
         "Shields": "Tarcze",
-        "Talisman": "Talizman",
-        "Crafting Kits": "Zestawy rzemieślnicze",
-        "Talisman (2h)": "Talizman (2r)",
-        "Talisman (1h)": "Talizman (1r)"
+        "Talisman (1h)": "Talizman (1r)",
+        "Crafting Kits": "Zestawy rzemieślnicze"
     },
     "entries": {
         "Alchemist's Fire": {
@@ -116,6 +115,32 @@
                 "public": "<p>Miecz bękarci, znany również jako miecz półtoraręczny, jest wszechstronną bronią o prostym, obosiecznym ostrzu o długości około 1 metra. Broń ta została wykuta tak, aby zapewnić zarówno zwinność podczas walki jedną ręką, jak i siłę podczas walki dwoma rękami.</p>"
             }
         },
+        "Battering Snare": {
+            "name": "Pułapka obuchowa",
+            "description": {
+                "public": "<p>Ta pułapka składa się z płaskiego kamienia lub metalowej płyty utrzymywanej w miejscu przez sprężynę albo giętką gałąź.</p>"
+            },
+            "actions": {
+                "Arm Battering Snare": {
+                    "name": "Uzbrój pułapkę obuchową",
+                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, płaski przedmiot zatacza łuk i uderza stworzenie, zadając obrażenia typu @Rule[damageType.bludgeoning]. Jeśli atak to @Rule[dice.criticalSuccess], stworzenie dodatkowo otrzymuje stan @Condition[stunned] do końca swojej następnej tury. Podstawowe obrażenia pułapki zależą od jej jakości.</p><ul><li><p><strong>Tandetna</strong> - 2 obrażenia</p></li><li><p><strong>Standardowa</strong> - 4 obrażenia</p></li><li><p><strong>Dobra</strong> - 8 obrażeń</p></li><li><p><strong>Wybitna</strong> - 12 obrażeń</p></li><li><p><strong>Mistrzowska</strong> - 20 obrażeń</p></li></ul>",
+                    "regionBehavior": {
+                        "name": "Uruchom pułapkę obuchową",
+                        "system": {
+                            "action": {
+                                "name": "Uruchom pułapkę obuchową",
+                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, płaski przedmiot zatacza łuk i uderza stworzenie, zadając obrażenia typu @Rule[damageType.bludgeoning]. Jeśli atak to @Rule[dice.criticalSuccess], stworzenie dodatkowo otrzymuje stan @Condition[stunned] do końca swojej następnej tury.</p>",
+                                "effects": {
+                                    "0": {
+                                        "name": "Pułapka obuchowa"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "Battle Axe": {
             "name": "Topór bojowy",
             "description": {
@@ -148,10 +173,22 @@
                 }
             }
         },
+        "Blighted Bough": {
+            "name": "Uschnięty konar",
+            "description": {
+                "public": "<p>Gruby konar wyrwany z chorego drzewa; z jego kory sączy się sok, od którego więdnie wszystko, czego dotknie. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.poison].</p>"
+            }
+        },
         "Bo Staff": {
             "name": "Kostur bo",
             "description": {
                 "public": "<p>Wyważona laska z twardego drewna, ceniona przez adeptów sztuk walki, lżejsza i zwinniejsza w ręku niż zwykła laska. Jej równomierny rozkład ciężaru pozwala zręcznemu użytkownikowi na płynne wykonywanie parowań pomiędzy serią szybkich ciosów.</p>"
+            }
+        },
+        "Bone Crook": {
+            "name": "Kościany pastorał",
+            "description": {
+                "public": "<p>Pasterski kostur ze zrośniętych kości istot, które powinny były pozostać pogrzebane. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.corruption].</p>"
             }
         },
         "Book": {
@@ -177,6 +214,44 @@
             "name": "Puklerz",
             "description": {
                 "public": "<p>Mała, okrągła metalowa tarcza wielkości talerza obiadowego, puklerz jest narzędziem szermierza służącym do odbijania ciosów i kontrolowania przestrzeni, noszonym na przedramieniu lub trzymywanym jak broń.</p>"
+            }
+        },
+        "Burning Torch": {
+            "name": "Płonąca pochodnia",
+            "description": {
+                "public": "<p>Zapalona pochodnia z nasączonych olejem szmat owiniętych wokół pręta z kości lub innego niepalnego materiału. Trzymana w dłoni rzuca migotliwe światło na rozległy obszar. Można nią walczyć lub rzucić ją w oddalone miejsce, gdzie będzie płonąć aż do jej odzyskania.</p>"
+            },
+            "actions": {
+                "Throw Torch": {
+                    "name": "Rzuć pochodnię",
+                    "description": "<p>Rzucasz @ref[item.name] w wybrany obszar zamiast w konkretne stworzenie, tworząc tam tymczasowe źródło światła lub rozprzestrzeniając płomienie na inne łatwopalne przedmioty.</p>"
+                }
+            }
+        },
+        "Caltrop Snare": {
+            "name": "Pułapka z kolczatkami",
+            "description": {
+                "public": "<p>Ta pułapka składa się z ukrytego pojemnika z kolczatkami połączonego z linką wyzwalającą. Po uruchomieniu rozrzuca kolczatki po pobliskim obszarze.</p>"
+            },
+            "actions": {
+                "Arm Caltrop Snare": {
+                    "name": "Uzbrój pułapkę z kolczatkami",
+                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu pułapka rozrzuca kolczatki, a obszar pozostaje niebezpieczny. Stworzenie, które ją rozstawiło, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia wchodzącego na ten obszar lub rozpoczynającego w nim turę, najwyżej raz na rundę. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] oraz stany @Condition[bleeding] i @Condition[slowed]. Obrażenia od krwawienia i czas trwania obu stanów zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> - 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> - 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> - 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> - 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> - 6 obrażeń, 6 rund</p></li></ul>",
+                    "regionBehavior": {
+                        "name": "Uruchom pułapkę z kolczatkami",
+                        "system": {
+                            "action": {
+                                "name": "Uruchom pułapkę z kolczatkami",
+                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia wchodzącego na ten obszar lub rozpoczynającego w nim turę, najwyżej raz na rundę. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] oraz stany @Condition[bleeding] i @Condition[slowed].</p>",
+                                "effects": {
+                                    "0": {
+                                        "name": "Pułapka z kolczatkami"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
             }
         },
         "Candle": {
@@ -263,6 +338,12 @@
                 }
             }
         },
+        "Cinder Wand": {
+            "name": "Żarząca różdżka",
+            "description": {
+                "public": "<p>Osmalona różdżka, na której czubku nieustannie tli się żar. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.fire].</p>"
+            }
+        },
         "Claw Hammer": {
             "name": "Młotek stolarski",
             "description": {
@@ -311,6 +392,12 @@
                 }
             }
         },
+        "Clothing": {
+            "name": "Ubranie",
+            "description": {
+                "public": "<p>Porządnie uszyta koszula, spodnie lub spódnica, kaftan lub kamizelka, bielizna, pończochy i solidne buty. Przyzwoity codzienny ubiór mieszczanina lub rzemieślnika.</p>"
+            }
+        },
         "Club": {
             "name": "Maczuga",
             "description": {
@@ -321,6 +408,12 @@
             "name": "Zwykłe ubranie",
             "description": {
                 "public": "<p>Koszula, spodnie, bielizna, skarpety oraz buty lub trzewiki odpowiednie do prac fizycznych lub podróży.</p>"
+            }
+        },
+        "Compass": {
+            "name": "Kompas",
+            "description": {
+                "public": "<p>Kawałek żelaznego metalu zawieszony w tarczy wypełnionej cieczą. Trzymany równolegle do ziemi zapewnia dość wiarygodny kierunek nawigacji.</p><p></p><p>To narzędzie zapewnia @Advantage[2] przy nawigacji na lądzie i morzu.</p>"
             }
         },
         "Cook's Toolkit": {
@@ -407,6 +500,24 @@
                 "public": "<p>Rozszerzony pas podręczny w formie pasa wielofunkcyjnego, bandolieru lub zestawu kieszeni przyszytych do wyposażenia.</p><p>Ten przedmiot zapewnia dodatkowe miejsca w pasie podręcznym w zależności od poziomu jakości:</p><ul><li><p><strong>Standardowa jakość</strong>: +1 miejsce w pasie podręcznym</p></li><li><p><strong>Dobra jakość</strong>: +2 miejsca w pasie podręcznym</p></li><li><p><strong>Wybitna jakość</strong>: +3 miejsca w pasie podręcznym</p></li><li><p><strong>Mistrzowska jakość</strong>: +4 miejsca w pasie podręcznym</p></li></ul>"
             }
         },
+        "Eyes of the Inspector": {
+            "name": "Oczy śledczego",
+            "description": {
+                "public": "<p>Starannie wypolerowane okulary o oprawkach pokrytych glifami i pieczęciami.</p><p>Nosząc te okulary po <strong>Dostrojeniu</strong>, zyskujesz większą zdolność dedukcji. Otrzymujesz @Rule[dice.boon]{+2 Korzyści} podczas korzystania z @Action[default search] oraz <strong>+1 premii zaklinania</strong> do wszystkich testów @Rule[skill.awareness].</p>"
+            },
+            "effects": {
+                "Awareness": {
+                    "name": "Świadomość",
+                    "description": "<p>Zwiększ <strong>premię zaklinania</strong> do testów umiejętności <strong>Świadomość</strong> o 1 za każdy <strong>stopień</strong> tego prefiksu.</p>",
+                    "adjective": "Percepcji"
+                },
+                "Inspection": {
+                    "name": "Inspekcja",
+                    "description": "<p>Test na @Action[default search] otrzymuje @Rule[dice.boon]{+2 Korzyści}.</p>",
+                    "adjective": "Inspekcja"
+                }
+            }
+        },
         "Firestarter": {
             "name": "Hubka i krzesiwo",
             "description": {
@@ -453,6 +564,12 @@
                         }
                     }
                 }
+            }
+        },
+        "Frost Spire": {
+            "name": "Lodowa iglica",
+            "description": {
+                "public": "<p>Wysoki lodowy trzon, który nigdy nie topnieje, niezależnie od ciepła trzymającej go dłoni. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.cold].</p>"
             }
         },
         "Frostdrop Phial": {
@@ -511,6 +628,23 @@
                             }
                         }
                     }
+                }
+            }
+        },
+        "Geyser Stone": {
+            "name": "Kamień gejzeru",
+            "description": {
+                "public": "<p>Gładki niebieski kamień wibrujący mocą runy mrozu. Wrzucony do strumienia, stawu lub źródła sprawia, że woda wybucha gwałtownym gejzerem. Ulubieniec oszustów, którzy chcą przedstawić tanią sztuczkę jako prawdziwą magię.</p>"
+            },
+            "actions": {
+                "Geyser Stone": {
+                    "name": "Kamień gejzeru",
+                    "description": "<p>Rzucasz @ref[item.name] do wody w odległości do 20 stóp, a ta wybucha w postaci <strong>Promienia</strong> o długości 30 stóp w wybranym kierunku. Stworzenia w promieniu, które nie unikną wybuchu, otrzymują obrażenia <strong>Obuchowe</strong> i zostają odepchnięte o 15 stóp od miejsca erupcji. Przy @Rule[dice.criticalSuccess] cel dodatkowo otrzymuje stan @Condition[prone].</p><p>Podstawowe obrażenia wybuchu zależą od jakości przedmiotu @ref[item.name]:</p><ul><li><p><strong>Tandetna</strong> - 2 obrażenia</p></li><li><p><strong>Standardowa</strong> - 3 obrażenia</p></li><li><p><strong>Dobra</strong> - 4 obrażenia</p></li><li><p><strong>Wybitna</strong> - 6 obrażeń</p></li><li><p><strong>Mistrzowska</strong> - 8 obrażeń</p></li></ul>",
+                    "effects": [
+                        {
+                            "name": "Kamień gejzeru"
+                        }
+                    ]
                 }
             }
         },
@@ -685,14 +819,7 @@
         "Holy Symbol": {
             "name": "Święty symbol",
             "description": {
-                "public": "<p>Amulet ze znakiem boskiego patrona, który jarzy się słabo w obecności wiary. Możesz kierować przez ten talizman moc zaklęć albo uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.radiant].</p>",
-                "private": "<p>Rodzaj obrażeń zadawanych przez ten talizman można dostosować do domeny bóstwa, które czci jego posiadacz.</p>"
-            }
-        },
-        "Ice Staff": {
-            "name": "Kostur lodu",
-            "description": {
-                "public": "<p>Ta magiczna laska jest talizmanem, który pomaga w rzucaniu zaklęć lub wystrzeliwaniu lodowych pocisków w kierunku wrogów.</p>"
+                "public": "<p>Amulet ze znakiem boskiego patrona, który jarzy się słabo w obecności wiary. Możesz kierować przez ten talizman moc zaklęć albo uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.radiant].</p>"
             }
         },
         "Incense": {
@@ -770,6 +897,18 @@
             "name": "Skórznia",
             "description": {
                 "public": "<p>Wykonana z grubej, gotowanej skóry utwardzonej w formie płytek lub pasów, skórzana zbroja zapewnia lekką ochronę, idealną dla zwiadowców, łotrzyków i lekko uzbrojonych harcowników.</p>"
+            }
+        },
+        "Light Hides": {
+            "name": "Lekkie skóry",
+            "description": {
+                "public": "<p>Utwardzone skóry pozyskane z dzikich bestii. Ten wytrzymały pancerz zapewnia umiarkowaną ochronę, a zarazem jest na tyle lekki, że chętnie wybierają go myśliwi i mieszkańcy dziczy przemierzający duże odległości.</p>"
+            }
+        },
+        "Lightning Rod": {
+            "name": "Piorunochron",
+            "description": {
+                "public": "<p>Żelazny pręt zwieńczony miedzią, który przyciąga na swój czubek ładunek burzy. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.electricity].</p>"
             }
         },
         "Lockpicks": {
@@ -933,6 +1072,32 @@
                 "public": "<p>Najwyższy poziom ochrony osobistej – zbroja płytowa otacza ciało starannie dopasowanymi stalowymi płytami, zapewniając niemal całkowitą ochronę, a jednocześnie imponującą swobodę ruchów dla wyszkolonego użytkownika.</p>"
             }
         },
+        "Poison Barb Snare": {
+            "name": "Pułapka z zatrutymi kolcami",
+            "description": {
+                "public": "<p>Krąg kolców pokrytych jadem, zamaskowany tak, by zlewał się z otoczeniem. Po uzbrojeniu uruchamia go stworzenie, które wejdzie na obszar pułapki.</p>"
+            },
+            "actions": {
+                "Arm Poison Barb Snare": {
+                    "name": "Uzbrój pułapkę z zatrutymi kolcami",
+                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned]. Obrażenia od trucizny i czas trwania stanu zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> - 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> - 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> - 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> - 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> - 6 obrażeń, 6 rund</p></li></ul>",
+                    "regionBehavior": {
+                        "name": "Uruchom pułapkę z zatrutymi kolcami",
+                        "system": {
+                            "action": {
+                                "name": "Uruchom pułapkę z zatrutymi kolcami",
+                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned].</p>",
+                                "effects": {
+                                    "0": {
+                                        "name": "Pułapka z zatrutymi kolcami"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "Poison Vial": {
             "name": "Fiolka z trucizną",
             "description": {
@@ -960,10 +1125,37 @@
                 "public": "<p>Drewniane pudełko owinięte skórą z wygrawerowanym ozdobnym haftem krzyżykowym, aby wyraźnie zaznaczyć, że zawiera niebezpieczne przedmioty. Zawiera kamienny moździerz i tłuczek, miejsce na kilka zakorkowanych fiolek z trującymi składnikami, srebrną łyżkę oraz małą składaną żelazną ramę i mały mosiężny garnek do mieszania składników nad ogniem.</p>"
             }
         },
+        "Potion of Gliding": {
+            "name": "Mikstura szybowania",
+            "description": {
+                "public": "<p>Smukła fiolka lśniącego jasnoniebieskiego płynu wydaje się niemal nieważka w dłoni. Jej zawartość łagodnie wiruje, jakby unosił ją niewidzialny prąd powietrza.</p>"
+            },
+            "actions": {
+                "Potion of Gliding": {
+                    "name": "Mikstura szybowania",
+                    "description": "<p>Przez czas działania mikstury pijący korzysta z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}, jak stworzenie posiadające tę cechę, zmieniając upadki w kontrolowane <strong>Szybowanie</strong>.</p><p>Jakość mikstury określa czas trwania efektu:</p><ul><li><p><strong>Tandetna</strong> - 10 minut</p></li><li><p><strong>Standardowa</strong> - 1 godzina</p></li><li><p><strong>Dobra</strong> - 4 godziny</p></li><li><p><strong>Wybitna</strong> - 12 godzin</p></li><li><p><strong>Mistrzowska</strong> - 24 godziny</p></li></ul>",
+                    "effects": [
+                        {
+                            "name": "Mikstura szybowania"
+                        }
+                    ]
+                },
+                "Glide": {
+                    "name": "Szybowanie",
+                    "description": "<p>Zamiast spadać, szybujesz, kontrolując lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli zakończysz szybowanie, będąc wciąż w powietrzu, zyskujesz stan @Condition[flying].</p>"
+                }
+            }
+        },
         "Primordial Seed": {
             "name": "Pierwotne ziarno",
             "description": {
                 "public": "<p>Sękata łupina nasienna prastarej rośliny, nabrzmiała od mocnego, gorzkiego soku. Możesz kierować przez ten talizman moc zaklęć albo uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.poison].</p>"
+            }
+        },
+        "Prismatic Spindle": {
+            "name": "Pryzmatyczne wrzeciono",
+            "description": {
+                "public": "<p>Długie, smukłe wrzeciono z fasetowanego kryształu, które zbiera światło i splata je w palące pryzmatyczne promienie. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.radiant].</p>"
             }
         },
         "Quarterstaff": {
@@ -1019,16 +1211,10 @@
                 "public": "<p>Szczególnie ostre ostrze używane do golenia lub, w niektórych przypadkach, do zabiegów chirurgicznych.</p>"
             }
         },
-        "Repair Kit (smith)": {
-            "name": "Zestaw naprawczy (kowalski)",
+        "Rime Crystal": {
+            "name": "Kryształ szronu",
             "description": {
-                "public": "<p>Skórzana torba zawierająca kamienie do ostrzenia i szlifierkę, mały młotek, mały tygiel do topienia metalu oraz zestaw małych kawałków złomu. Może służyć do naprawy metalowej zbroi, broni i akcesoriów.</p>"
-            }
-        },
-        "Repair Kit (tailor)": {
-            "name": "Zestaw naprawczy (krawiecki)",
-            "description": {
-                "public": "<p>Skórzana torba zawierająca nożyczki, igły, ramkę tkacką oraz zestaw małych kawałków materiału, skóry, nici i sznurka. Może służyć do naprawy odzieży i skórzanej zbroi oraz akcesoriów.</p>"
+                "public": "<p>Odłamek błękitnobiałego kryształu, zimny w dotyku i pokryty cienką warstwą szronu. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.cold].</p>"
             }
         },
         "Ring": {
@@ -1070,10 +1256,6 @@
                     "description": "<p>Zapewnia akcję <strong>@UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}</strong>, umożliwiającą posiadaczowi poruszanie się poziomo podczas upadku. Długość szybowania zależy od <strong>Stopnia</strong> tego przyrostka I.</p>",
                     "adjective": "Szybowania",
                     "actions": {
-                        "gliding": {
-                            "name": "Szybowanie",
-                            "description": "<p>Jeśli użyjesz tej zdolności podczas stanu @Condition[falling], możesz podczas lotu przesunąć się na bok o określoną liczbę pól od swojego początkowego położenia. Odległość szybowania zależy od <strong>stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> <strong>1 stopa</strong> na każde 20 stóp opadania. </p></li><li><p><strong>Poziom 2:</strong> <strong>2 stopy</strong> na każde 20 stóp opadania.</p></li><li><p><strong>Poziom 3:</strong> <strong>4 stopy</strong> na każde 20 stóp opadania. </p></li></ul><p>Nie otrzymujesz obrażeń od upadku po wylądowaniu, ani nie zostajesz @Condition[prone].</p>"
-                        },
                         "fallGlide": {
                             "name": "Szybowanie",
                             "description": "<p>Zamiast spadać, szybujesz, kontrolując lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli zakończysz szybowanie, będąc wciąż w powietrzu, zyskujesz stan @Condition[flying].</p>"
@@ -1188,6 +1370,23 @@
             "name": "Zestaw narzędzi kowala",
             "description": {
                 "public": "<p>Skórzana torba podróżna z drewnianym dnem. Zawiera szydła, szczypce, złom i małe kowadło, a także miejsce do przechowywania kawałków złomu.</p>"
+            }
+        },
+        "Smoke Jar": {
+            "name": "Dzban dymny",
+            "description": {
+                "public": "<p>Ciężki gliniany dzban wypełniony tlącymi się odczynnikami i zapieczętowany woskiem. Po zetknięciu z powietrzem zawartość wybucha szybko płonącymi iskrami i gęstym szarym dymem, który zasłania rozległy obszar, zanim samoistnie się rozwieje. Lubiany przez oszustów, bandytów i harcowników do osłaniania ucieczki.</p>"
+            },
+            "actions": {
+                "Smoke Jar": {
+                    "name": "Dzban dymny",
+                    "description": "<p>Po rzuceniu @ref[name] roztrzaskuje się przy uderzeniu, uwalniając kłębiącą się chmurę dymu wypełniającą <strong>Wybuch</strong> o promieniu <strong>10 stóp</strong>. Dym jest niemagiczny i @Rule[action.harmless], ale silnie ogranicza widoczność: stworzenia nie mogą widzieć przez chmurę ani wewnątrz niej przy użyciu wzroku opartego na świetle. Dym rozprasza się samoistnie po <strong>3 rundach</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Dzban dymny"
+                        }
+                    ]
+                }
             }
         },
         "Soap": {
@@ -1324,15 +1523,6 @@
                             }
                         }
                     }
-                },
-                "Trigger Steel-Jaw Trap": {
-                    "name": "Aktywacja wnyków",
-                    "description": "<p>W momencie wyzwolenia pułapki, istota, która ją zastawiła, wykonuje atak umiejętnością <strong>Dziczy</strong> przeciwko obronie na <strong>Refleks</strong> pojedynczego celu. Jeśli atak zakończy się sukcesem, zadaje on obrażenia kłute i nakłada stan @Condition[restrained]. Obrażenia bazowe zależą od jakości wykonania pułapki.</p><ul><li><p><strong>Tandetna jakość</strong> - 1 obrażeń</p></li><li><p><strong>Standardowa jakość</strong> - 2 obrażenia</p></li><li><p><strong>Dobra jakość</strong> - 4 obrażeń</p></li><li><p><strong>Wybitna jakość</strong> - 8 obrażeń</p></li><li><p><strong>Mistrzowska jakość</strong> - 16 obrażeń</p></li></ul><p></p>",
-                    "effects": [
-                        {
-                            "name": "Pułapka z metalowymi szczękami"
-                        }
-                    ]
                 }
             }
         },
@@ -1386,12 +1576,7 @@
             "actions": {
                 "Light Torch": {
                     "name": "Zapalenie pochodni",
-                    "description": "<p>@ref[item.name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
-                    "effects": [
-                        {
-                            "name": "Pochodnia"
-                        }
-                    ]
+                    "description": "<p>@ref[item.name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>"
                 }
             }
         },
@@ -1405,259 +1590,6 @@
             "name": "Kufel podróżny",
             "description": {
                 "public": "<p>Gliniany dzbanek z korkiem, owinięty skórą, który można przymocować do paska lub na zewnątrz plecaka, aby zapewnić wygodę użytkowania. Pomieści 1 litr płynu.</p>"
-            }
-        },
-        "War Hammer": {
-            "name": "Młot bojowy",
-            "description": {
-                "public": "<p>Młot bojowy, stworzony do miażdżenia tarcz i rozbijania osłon, posiada ciężką, tępo zakończoną głowicę zamontowaną na wzmocnionym trzonku, siejąc spustoszenie w rękach tych, którzy przedkładają siłę nad finezję.</p>"
-            }
-        },
-        "War Lance": {
-            "name": "Bojowa kopia",
-            "description": {
-                "public": "<p>Zaprojektowana do walki konnej, kopia bojowa jest długą, zwężającą się bronią służącą do rozbijania zbroi dzięki pędowi szarżującego rumaka. Jej trzonek jest wzmocniony, aby zapewnić niszczycielskie uderzenie.</p>"
-            }
-        },
-        "Weather Clothing": {
-            "name": "Ubranie na każdą pogodę",
-            "description": {
-                "public": "<p>Zestaw ubrań zaprojektowany w celu ochrony użytkownika przed niekorzystnymi warunkami pogodowymi, takimi jak ekstremalne temperatury, wiatr lub wilgotność.</p>"
-            }
-        },
-        "Wetskin": {
-            "name": "Bukłak",
-            "description": {
-                "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
-            }
-        },
-        "Whistle": {
-            "name": "Gwizdek",
-            "description": {
-                "public": "<p>Instrument wykonany z rzeźbionego drewna lub kości, który po dmuchnięciu wydaje pojedynczy, przenikliwy dźwięk słyszalny z dużej odległości. Często używany przez myśliwych i rybaków do sygnalizowania sobie nawzajem obecności na pustkowiu lub morzu.</p>"
-            }
-        },
-        "Battering Snare": {
-            "name": "Pułapka obuchowa",
-            "description": {
-                "public": "<p>Ta pułapka składa się z płaskiego kamienia lub metalowej płyty utrzymywanej w miejscu przez sprężynę albo giętką gałąź.</p>"
-            },
-            "actions": {
-                "Arm Battering Snare": {
-                    "name": "Uzbrój pułapkę obuchową",
-                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, płaski przedmiot zatacza łuk i uderza stworzenie, zadając obrażenia typu @Rule[damageType.bludgeoning]. Jeśli atak to @Rule[dice.criticalSuccess], stworzenie dodatkowo otrzymuje stan @Condition[stunned] do końca swojej następnej tury. Podstawowe obrażenia pułapki zależą od jej jakości.</p><ul><li><p><strong>Tandetna</strong> - 2 obrażenia</p></li><li><p><strong>Standardowa</strong> - 4 obrażenia</p></li><li><p><strong>Dobra</strong> - 8 obrażeń</p></li><li><p><strong>Wybitna</strong> - 12 obrażeń</p></li><li><p><strong>Mistrzowska</strong> - 20 obrażeń</p></li></ul>",
-                    "regionBehavior": {
-                        "name": "Uruchom pułapkę obuchową",
-                        "system": {
-                            "action": {
-                                "name": "Uruchom pułapkę obuchową",
-                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, płaski przedmiot zatacza łuk i uderza stworzenie, zadając obrażenia typu @Rule[damageType.bludgeoning]. Jeśli atak to @Rule[dice.criticalSuccess], stworzenie dodatkowo otrzymuje stan @Condition[stunned] do końca swojej następnej tury.</p>",
-                                "effects": {
-                                    "0": {
-                                        "name": "Pułapka obuchowa"
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "Blighted Bough": {
-            "name": "Uschnięty konar",
-            "description": {
-                "public": "<p>Gruby konar wyrwany z chorego drzewa; z jego kory sączy się sok, od którego więdnie wszystko, czego dotknie. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.poison].</p>"
-            }
-        },
-        "Bone Crook": {
-            "name": "Kościany pastorał",
-            "description": {
-                "public": "<p>Pasterski kostur ze zrośniętych kości istot, które powinny były pozostać pogrzebane. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.corruption].</p>"
-            }
-        },
-        "Burning Torch": {
-            "name": "Płonąca pochodnia",
-            "description": {
-                "public": "<p>Zapalona pochodnia z nasączonych olejem szmat owiniętych wokół pręta z kości lub innego niepalnego materiału. Trzymana w dłoni rzuca migotliwe światło na rozległy obszar. Można nią walczyć lub rzucić ją w oddalone miejsce, gdzie będzie płonąć aż do jej odzyskania.</p>"
-            },
-            "actions": {
-                "Throw Torch": {
-                    "name": "Rzuć pochodnię",
-                    "description": "<p>Rzucasz @ref[item.name] w wybrany obszar zamiast w konkretne stworzenie, tworząc tam tymczasowe źródło światła lub rozprzestrzeniając płomienie na inne łatwopalne przedmioty.</p>"
-                }
-            }
-        },
-        "Caltrop Snare": {
-            "name": "Pułapka z kolczatkami",
-            "description": {
-                "public": "<p>Ta pułapka składa się z ukrytego pojemnika z kolczatkami połączonego z linką wyzwalającą. Po uruchomieniu rozrzuca kolczatki po pobliskim obszarze.</p>"
-            },
-            "actions": {
-                "Arm Caltrop Snare": {
-                    "name": "Uzbrój pułapkę z kolczatkami",
-                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu pułapka rozrzuca kolczatki, a obszar pozostaje niebezpieczny. Stworzenie, które ją rozstawiło, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia wchodzącego na ten obszar lub rozpoczynającego w nim turę, najwyżej raz na rundę. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] oraz stany @Condition[bleeding] i @Condition[slowed]. Obrażenia od krwawienia i czas trwania obu stanów zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> - 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> - 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> - 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> - 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> - 6 obrażeń, 6 rund</p></li></ul>",
-                    "regionBehavior": {
-                        "name": "Uruchom pułapkę z kolczatkami",
-                        "system": {
-                            "action": {
-                                "name": "Uruchom pułapkę z kolczatkami",
-                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia wchodzącego na ten obszar lub rozpoczynającego w nim turę, najwyżej raz na rundę. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] oraz stany @Condition[bleeding] i @Condition[slowed].</p>",
-                                "effects": {
-                                    "0": {
-                                        "name": "Pułapka z kolczatkami"
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "Cinder Wand": {
-            "name": "Żarząca różdżka",
-            "description": {
-                "public": "<p>Osmalona różdżka, na której czubku nieustannie tli się żar. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.fire].</p>"
-            }
-        },
-        "Clothing": {
-            "name": "Ubranie",
-            "description": {
-                "public": "<p>Porządnie uszyta koszula, spodnie lub spódnica, kaftan lub kamizelka, bielizna, pończochy i solidne buty. Przyzwoity codzienny ubiór mieszczanina lub rzemieślnika.</p>"
-            }
-        },
-        "Compass": {
-            "name": "Kompas",
-            "description": {
-                "public": "<p>Kawałek żelaznego metalu zawieszony w tarczy wypełnionej cieczą. Trzymany równolegle do ziemi zapewnia dość wiarygodny kierunek nawigacji.</p><p></p><p>To narzędzie zapewnia @Advantage[2] przy nawigacji na lądzie i morzu.</p>"
-            }
-        },
-        "Eyes of the Inspector": {
-            "name": "Oczy śledczego",
-            "description": {
-                "public": "<p>Starannie wypolerowane okulary o oprawkach pokrytych glifami i pieczęciami.</p><p>Nosząc te okulary po <strong>Dostrojeniu</strong>, zyskujesz większą zdolność dedukcji. Otrzymujesz @Rule[dice.boon]{+2 Korzyści} podczas korzystania z @Action[default search] oraz <strong>+1 premii zaklinania</strong> do wszystkich testów @Rule[skill.awareness].</p>"
-            },
-            "effects": {
-                "Awareness": {
-                    "name": "Świadomość",
-                    "description": "<p>Zwiększ <strong>premię zaklinania</strong> do testów umiejętności <strong>Świadomość</strong> o 1 za każdy <strong>stopień</strong> tego prefiksu.</p>",
-                    "adjective": "Percepcji"
-                },
-                "Inspection": {
-                    "name": "Inspekcja",
-                    "description": "<p>Test na @Action[default search] otrzymuje @Rule[dice.boon]{+2 Korzyści}.</p>",
-                    "adjective": "Inspekcja"
-                }
-            }
-        },
-        "Frost Spire": {
-            "name": "Lodowa iglica",
-            "description": {
-                "public": "<p>Wysoki lodowy trzon, który nigdy nie topnieje, niezależnie od ciepła trzymającej go dłoni. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.cold].</p>"
-            }
-        },
-        "Geyser Stone": {
-            "name": "Kamień gejzeru",
-            "description": {
-                "public": "<p>Gładki niebieski kamień wibrujący mocą runy mrozu. Wrzucony do strumienia, stawu lub źródła sprawia, że woda wybucha gwałtownym gejzerem. Ulubieniec oszustów, którzy chcą przedstawić tanią sztuczkę jako prawdziwą magię.</p>"
-            },
-            "actions": {
-                "Geyser Stone": {
-                    "name": "Kamień gejzeru",
-                    "description": "<p>Rzucasz @ref[item.name] do wody w odległości do 20 stóp, a ta wybucha w postaci <strong>Promienia</strong> o długości 30 stóp w wybranym kierunku. Stworzenia w promieniu, które nie unikną wybuchu, otrzymują obrażenia <strong>Obuchowe</strong> i zostają odepchnięte o 15 stóp od miejsca erupcji. Przy @Rule[dice.criticalSuccess] cel dodatkowo otrzymuje stan @Condition[prone].</p><p>Podstawowe obrażenia wybuchu zależą od jakości przedmiotu @ref[item.name]:</p><ul><li><p><strong>Tandetna</strong> - 2 obrażenia</p></li><li><p><strong>Standardowa</strong> - 3 obrażenia</p></li><li><p><strong>Dobra</strong> - 4 obrażenia</p></li><li><p><strong>Wybitna</strong> - 6 obrażeń</p></li><li><p><strong>Mistrzowska</strong> - 8 obrażeń</p></li></ul>",
-                    "effects": [
-                        {
-                            "name": "Kamień gejzeru"
-                        }
-                    ]
-                }
-            }
-        },
-        "Light Hides": {
-            "name": "Lekkie skóry",
-            "description": {
-                "public": "<p>Utwardzone skóry pozyskane z dzikich bestii. Ten wytrzymały pancerz zapewnia umiarkowaną ochronę, a zarazem jest na tyle lekki, że chętnie wybierają go myśliwi i mieszkańcy dziczy przemierzający duże odległości.</p>"
-            }
-        },
-        "Lightning Rod": {
-            "name": "Piorunochron",
-            "description": {
-                "public": "<p>Żelazny pręt zwieńczony miedzią, który przyciąga na swój czubek ładunek burzy. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.electricity].</p>"
-            }
-        },
-        "Poison Barb Snare": {
-            "name": "Pułapka z zatrutymi kolcami",
-            "description": {
-                "public": "<p>Krąg kolców pokrytych jadem, zamaskowany tak, by zlewał się z otoczeniem. Po uzbrojeniu uruchamia go stworzenie, które wejdzie na obszar pułapki.</p>"
-            },
-            "actions": {
-                "Arm Poison Barb Snare": {
-                    "name": "Uzbrój pułapkę z zatrutymi kolcami",
-                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned]. Obrażenia od trucizny i czas trwania stanu zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> - 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> - 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> - 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> - 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> - 6 obrażeń, 6 rund</p></li></ul>",
-                    "regionBehavior": {
-                        "name": "Uruchom pułapkę z zatrutymi kolcami",
-                        "system": {
-                            "action": {
-                                "name": "Uruchom pułapkę z zatrutymi kolcami",
-                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned].</p>",
-                                "effects": {
-                                    "0": {
-                                        "name": "Pułapka z zatrutymi kolcami"
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "Potion of Gliding": {
-            "name": "Mikstura szybowania",
-            "description": {
-                "public": "<p>Smukła fiolka lśniącego jasnoniebieskiego płynu wydaje się niemal nieważka w dłoni. Jej zawartość łagodnie wiruje, jakby unosił ją niewidzialny prąd powietrza.</p>"
-            },
-            "actions": {
-                "Potion of Gliding": {
-                    "name": "Mikstura szybowania",
-                    "description": "<p>Przez czas działania mikstury pijący korzysta z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}, jak stworzenie posiadające tę cechę, zmieniając upadki w kontrolowane <strong>Szybowanie</strong>.</p><p>Jakość mikstury określa czas trwania efektu:</p><ul><li><p><strong>Tandetna</strong> - 10 minut</p></li><li><p><strong>Standardowa</strong> - 1 godzina</p></li><li><p><strong>Dobra</strong> - 4 godziny</p></li><li><p><strong>Wybitna</strong> - 12 godzin</p></li><li><p><strong>Mistrzowska</strong> - 24 godziny</p></li></ul>",
-                    "effects": [
-                        {
-                            "name": "Mikstura szybowania"
-                        }
-                    ]
-                },
-                "Glide": {
-                    "name": "Szybowanie",
-                    "description": "<p>Zamiast spadać, szybujesz, kontrolując lot w dół. Ruch ten musi przebiegać w dół i nie powoduje obrażeń od upadku. Jeśli zakończysz szybowanie, będąc wciąż w powietrzu, zyskujesz stan @Condition[flying].</p>"
-                }
-            }
-        },
-        "Prismatic Spindle": {
-            "name": "Pryzmatyczne wrzeciono",
-            "description": {
-                "public": "<p>Długie, smukłe wrzeciono z fasetowanego kryształu, które zbiera światło i splata je w palące pryzmatyczne promienie. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.radiant].</p>"
-            }
-        },
-        "Rime Crystal": {
-            "name": "Kryształ szronu",
-            "description": {
-                "public": "<p>Odłamek błękitnobiałego kryształu, zimny w dotyku i pokryty cienką warstwą szronu. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.cold].</p>"
-            }
-        },
-        "Smoke Jar": {
-            "name": "Dzban dymny",
-            "description": {
-                "public": "<p>Ciężki gliniany dzban wypełniony tlącymi się odczynnikami i zapieczętowany woskiem. Po zetknięciu z powietrzem zawartość wybucha szybko płonącymi iskrami i gęstym szarym dymem, który zasłania rozległy obszar, zanim samoistnie się rozwieje. Lubiany przez oszustów, bandytów i harcowników do osłaniania ucieczki.</p>"
-            },
-            "actions": {
-                "Smoke Jar": {
-                    "name": "Dzban dymny",
-                    "description": "<p>Po rzuceniu @ref[name] roztrzaskuje się przy uderzeniu, uwalniając kłębiącą się chmurę dymu wypełniającą <strong>Wybuch</strong> o promieniu <strong>10 stóp</strong>. Dym jest niemagiczny i @Rule[action.harmless], ale silnie ogranicza widoczność: stworzenia nie mogą widzieć przez chmurę ani wewnątrz niej przy użyciu wzroku opartego na świetle. Dym rozprasza się samoistnie po <strong>3 rundach</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Dzban dymny"
-                        }
-                    ]
-                }
             }
         },
         "Unblinking Eye": {
@@ -1678,10 +1610,40 @@
                 "public": "<p>Skórzany bęben, którego rytm wzbudza grozę lub furię we wszystkich słuchaczach. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.psychic].</p>"
             }
         },
+        "War Hammer": {
+            "name": "Młot bojowy",
+            "description": {
+                "public": "<p>Młot bojowy, stworzony do miażdżenia tarcz i rozbijania osłon, posiada ciężką, tępo zakończoną głowicę zamontowaną na wzmocnionym trzonku, siejąc spustoszenie w rękach tych, którzy przedkładają siłę nad finezję.</p>"
+            }
+        },
+        "War Lance": {
+            "name": "Bojowa kopia",
+            "description": {
+                "public": "<p>Zaprojektowana do walki konnej, kopia bojowa jest długą, zwężającą się bronią służącą do rozbijania zbroi dzięki pędowi szarżującego rumaka. Jej trzonek jest wzmocniony, aby zapewnić niszczycielskie uderzenie.</p>"
+            }
+        },
+        "Weather Clothing": {
+            "name": "Ubranie na każdą pogodę",
+            "description": {
+                "public": "<p>Zestaw ubrań zaprojektowany w celu ochrony użytkownika przed niekorzystnymi warunkami pogodowymi, takimi jak ekstremalne temperatury, wiatr lub wilgotność.</p>"
+            }
+        },
         "Weeping Geode": {
             "name": "Płacząca geoda",
             "description": {
                 "public": "<p>Rozłupana geoda, której lśniące wnętrze nieustannie pokrywa się kroplami syczącej, żrącej rosy. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia typu @Rule[damageType.acid].</p>"
+            }
+        },
+        "Wetskin": {
+            "name": "Bukłak",
+            "description": {
+                "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+            }
+        },
+        "Whistle": {
+            "name": "Gwizdek",
+            "description": {
+                "public": "<p>Instrument wykonany z rzeźbionego drewna lub kości, który po dmuchnięciu wydaje pojedynczy, przenikliwy dźwięk słyszalny z dużej odległości. Często używany przez myśliwych i rybaków do sygnalizowania sobie nawzajem obecności na pustkowiu lub morzu.</p>"
             }
         },
         "Writhing Crozier": {
