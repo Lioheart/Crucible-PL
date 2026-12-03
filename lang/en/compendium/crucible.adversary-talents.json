@@ -7,6 +7,7 @@
         "Bites": "Bites",
         "Biological": "Biological",
         "Construct": "Construct",
+        "Miscellaneous": "Miscellaneous",
         "Communication": "Communication",
         "Undead": "Undead",
         "Beast": "Beast",
@@ -74,7 +75,7 @@
             "actions": {
                 "Aqueous Transmission": {
                     "name": "Aqueous Transmission",
-                    "description": "<p>When the @ref[actor.name]{creature} is within water, it can instantaneously transport itself to any unoccupied space within the same body of water up to 120 feet away. It does not need to be able to see the destination to make this <strong>Move</strong>.</p>"
+                    "description": "<p>When the @ref[actor.name]{creature} is within water, it can instantaneously transport itself to any unoccupied space within the same body of water up to 120 feet away. It does not need to be able to see the destination to make this @Rule[action.movement].</p>"
                 }
             }
         },
@@ -111,7 +112,7 @@
         },
         "Bloodless": {
             "name": "Bloodless",
-            "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+            "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for @Rule[action.strike]{Strikes} against it is increased by 2.</p>"
         },
         "Bonded Mind": {
             "name": "Bonded Mind",
@@ -155,7 +156,7 @@
                 "Burnout": {
                     "name": "Burnout",
                     "condition": "The @ref[actor.name]{construct} is Wounded",
-                    "description": "<p>The @ref[actor.name]{construct} ruptures, spilling forth a blast of flame and smoke, attacking the @Rule[defense.reflex] of each target within the radius and dealing <strong>Fire</strong> damage. Those who take damage from this attack are @Condition[blinded] for 3 turns.</p>",
+                    "description": "<p>The @ref[actor.name]{construct} ruptures, spilling forth a blast of flame and smoke, attacking the @Rule[defense.reflex] of each target within the radius and dealing <strong>Fire</strong> damage. Those who take damage from this attack are @Condition[blinded] for 3 rounds.</p>",
                     "effects": [
                         {
                             "name": "Burnout"
@@ -171,7 +172,7 @@
                 "Explosive Emergence": {
                     "name": "Explosive Emergence",
                     "condition": "While burrowing.",
-                    "description": "<p>The @ref[actor.name]{creature} emerges from a subterranean position with surprising and sudden force. This action may only be activated immediately the creature leaves the @Condition[burrowing] state.</p><p>The @ref[actor.name]{creature} erupts to <strong>Strike</strong> against all enemies within its weapon range with an @Rule[action.empowered] attack.</p>"
+                    "description": "<p>The @ref[actor.name]{creature} emerges from a subterranean position with surprising and sudden force. This action may only be activated immediately the creature leaves the @Condition[burrowing] state.</p><p>The @ref[actor.name]{creature} erupts to @Rule[action.strike] against all enemies within its weapon range with a @Rule[action.massive] attack.</p>"
                 },
                 "Submerging Withdrawal": {
                     "name": "Submerging Withdrawal",
@@ -185,7 +186,7 @@
             "actions": {
                 "Dropping Strike": {
                     "name": "Dropping Strike",
-                    "description": "<p>The @ref[actor.name]{creature} can drop from overhead to <strong>Strike</strong> a creature below it. The target creature suffers an @Rule[action.empowered] attack which, if successful, knocks them @Condition[prone] in addition to dealing damage.</p><p>The @ref[actor.name]{creature} can suffer falling damage from this attack only if it misses its target.</p>",
+                    "description": "<p>The @ref[actor.name]{creature} can drop from overhead to @Rule[action.strike] a creature below it. The target creature suffers an @Rule[action.empowered] attack which, if successful, knocks them @Condition[prone] in addition to dealing damage.</p><p>The @ref[actor.name]{creature} can suffer falling damage from this attack only if it misses its target.</p>",
                     "effects": [
                         {
                             "name": "Dropping Strike"
@@ -200,7 +201,7 @@
         },
         "Colossal Form": {
             "name": "Colossal Form",
-            "description": "<p>The @ref[actor.name]{creature} is gargantuan — its weak points are far apart and well protected, and it is considerably sturdier than most. The @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2, and it cannot be moved against its will by any but the most powerful forces.</p>"
+            "description": "<p>The @ref[actor.name]{creature} is gargantuan — its weak points are far apart and well protected, and it is considerably sturdier than most. The @Rule[dice.criticalSuccessThreshold] for @Rule[action.strike]{Strikes} against it is increased by 2, and it cannot be moved against its will by any but the most powerful forces.</p>"
         },
         "Concussive Death Burst": {
             "name": "Concussive Death Burst",
@@ -225,7 +226,7 @@
                 "Corrode Weapon": {
                     "name": "Corrode Weapon",
                     "condition": "Struck in melee by a weapon made of metal.",
-                    "description": "<p>When struck by a melee weapon made of metal, the ooze attempts to consume the weapon itself, potentially breaking it.</p><p>This attack is @Rule[action.harmless], but if successful the <strong>Quality</strong> of the weapon used in the attack is downgraded by one tier. On a @Rule[dice.criticalSuccess] or if the weapon is already <strong>Shoddy</strong>, the weapon becomes entirely <strong>Broken</strong>. <strong>Enchanted</strong> weapons are protected against this effect.</p>"
+                    "description": "<p>When struck by a melee weapon made of metal, the ooze attempts to consume the weapon itself, potentially breaking it.</p><p>This attack is @Rule[action.harmless], but if successful the weapon used in the attack becomes <strong>Broken</strong>. <strong>Enchanted</strong> weapons are protected against this effect.</p>"
                 }
             }
         },
@@ -294,7 +295,7 @@
             "actions": {
                 "Debilitating Tendrils": {
                     "name": "Debilitating Tendrils",
-                    "description": "<p>This strike targets @Rule[defense.fortitude] and exposes the creature to a potentially debilitating neurotoxin. This @Rule[action.weakened] attack deals @Rule[damageType.poison] damage to @Rule[resource.morale] and inflicts the @Condition[poisoned] condition on the target for 3 turns.</p><p>On a Critical Success it also inflicts the @Condition[paralyzed] condition for 2 turns.</p>",
+                    "description": "<p>This strike targets @Rule[defense.fortitude] and exposes the creature to a potentially debilitating neurotoxin. This @Rule[action.slight] attack deals @Rule[damageType.poison] damage to @Rule[resource.morale] and inflicts the @Condition[poisoned] condition on the target for 3 turns.</p><p>On a @Rule[dice.criticalSuccess] it also inflicts the @Condition[paralyzed] condition for 2 turns.</p>",
                     "effects": [
                         {
                             "name": "Debilitating Tendrils"
@@ -324,7 +325,7 @@
                 },
                 "Regurgitate": {
                     "name": "Regurgitate",
-                    "description": "<p>You expel every creature held within your digestive sacs, returning them to the space around you and ending the @Condition[restrained] and @Condition[corroding] conditions imposed by your sacs.</p>"
+                    "description": "<p>You expel up to three creatures held within your digestive sacs, returning them to the space around you and ending the @Condition[restrained] and @Condition[corroding] conditions imposed by your sacs.</p>"
                 }
             }
         },
@@ -361,7 +362,7 @@
             "actions": {
                 "Earthmeld": {
                     "name": "Earthmeld",
-                    "description": "<p>When the @ref[actor.name]{creature} is touching solid stone, it can instantaneously transport itself to any unoccupied space in contact with the same rock formation up to <strong>30 feet</strong> away. It does not need to be able to see the destination to make this <strong>Move</strong>.</p>"
+                    "description": "<p>When the @ref[actor.name]{creature} is touching solid stone, it can instantaneously transport itself to any unoccupied space in contact with the same rock formation up to <strong>30 feet</strong> away. It does not need to be able to see the destination to make this @Rule[action.movement].</p>"
                 }
             }
         },
@@ -408,6 +409,21 @@
                 }
             }
         },
+        "Enticing Lure": {
+            "name": "Enticing Lure",
+            "description": "<p>The @ref[actor.name]{creature} can magically appeal to other beings, attempting to instill in them the desire to approach. This may take the form of a siren's song, a telepathic intrusion, or mysterious movements.</p>",
+            "actions": {
+                "Enticing Lure": {
+                    "name": "Enticing Lure",
+                    "description": "<p>The @ref[actor.name]{creature} attempts to magically attract a target it can sense, performing a @Rule[skill.performance] check against its @Rule[defense.willpower] defense. On a @Rule[dice.success], the target is compelled to move towards the @ref[actor.name]{creature} immediately at the start of its next turn, spending 2 @Rule[resource.action] to do so. On a @Rule[dice.criticalSuccess], they must spend 4 @Rule[resource.action] instead.</p>",
+                    "effects": [
+                        {
+                            "name": "Compelled Movement"
+                        }
+                    ]
+                }
+            }
+        },
         "Entropic Death Burst": {
             "name": "Entropic Death Burst",
             "description": "<p>When the @ref[actor.name]{creature} dies, it explodes in a volatile burst of void energy.</p>",
@@ -431,6 +447,16 @@
         "False Appearance": {
             "name": "False Appearance",
             "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+        },
+        "False Form": {
+            "name": "False Form",
+            "description": "<p>The @ref[actor.name]{creature} can change its form, shapeshifting to appear to be some other type of being. The range of possibilities depend on the creature in question, but the form assumed must be of the same size as the creature.</p>",
+            "actions": {
+                "Reveal Form": {
+                    "name": "Reveal Form",
+                    "description": "<p>The @ref[actor.name]{creature} casts off its duplicitous guise, shapeshifting back into its true form.</p>"
+                }
+            }
         },
         "Field Repairs": {
             "name": "Field Repairs",
@@ -610,6 +636,10 @@
             "name": "Living Boulder",
             "description": "<p>The @ref[actor.name]{creature} channels earth through its own physical mass rather than its mind. Its usage of the <strong>Rune of Earth</strong> scales with @Rule[ability.toughness] instead of @Rule[ability.wisdom].</p>"
         },
+        "Living Weapon": {
+            "name": "Living Weapon",
+            "description": "<p>The @ref[actor.name]{creature}'s body is a weapon. It cannot use the @Action[default throwWeapon] action, and while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+        },
         "Loyal Protector": {
             "name": "Loyal Protector",
             "description": "<p>@ref[actor.name]{The companion} is fiercely loyal to its master, and will move to their side and provide defensive assistance immediately upon request.</p>",
@@ -660,7 +690,7 @@
             "actions": {
                 "Natural Invisibility": {
                     "name": "Natural Invisibility",
-                    "description": "<p>You become @Condition[invisible] and cannot be detected using sight-based perception. You cannot be directly targeted by any action. This effect remains active for 10 minutes or until any non-<strong>Movement</strong> action is taken.</p>",
+                    "description": "<p>You become @Condition[invisible] and cannot be detected using sight-based perception. You cannot be directly targeted by any action. This effect remains active for 10 minutes or until any non-@Rule[action.movement] action is taken.</p>",
                     "effects": [
                         {
                             "name": "Natural Invisibility"
@@ -675,7 +705,7 @@
             "actions": {
                 "Necrotic Bite": {
                     "name": "Necrotic Bite",
-                    "description": "<p>The @ref[actor.name]{creature} attacks with a pestilent bite that is @Rule[action.empowered] and deals <strong>Corruption</strong> damage.</p><p>On a @Rule[dice.criticalSuccess] the attack causes the @Condition[decaying] condition for <strong>3 Turns</strong>.</p>",
+                    "description": "<p>The @ref[actor.name]{creature} attacks with a pestilent bite that is @Rule[action.massive] and deals @Rule[damageType.corruption] damage.</p><p>On a @Rule[dice.criticalSuccess] the attack causes the @Condition[decaying] condition for <strong>3 Turns</strong>.</p>",
                     "effects": [
                         {
                             "name": "Necrotic Bite"
@@ -737,6 +767,30 @@
             "name": "Pack Hunter",
             "description": "<p>This creature is a pack hunter, relying on its allies to flank and harrass a target to render it exposed to further harm.</p><p>This creature doubles number of @Rule[dice.boon]{Boons} awarded from attacking a @Condition[flanked] enemy.</p>"
         },
+        "Petrifying Cloud": {
+            "name": "Petrifying Cloud",
+            "description": "<p>The @ref[actor.name]{creature} is able to emit a cloud of petrifying gas from its maw.</p>",
+            "actions": {
+                "Petrifying Cloud": {
+                    "name": "Petrifying Cloud",
+                    "description": "<p>The @ref[actor.name]{creature} opens its jaws and emits a dense cloud of petrifying gas in the shape of a 6 foot <strong>Blast</strong>, which remains in the area for <strong>6 Rounds</strong>.</p><p>When a creature first enters or begins its turn within the cloud, its @Rule[defense.fortitude] is attacked. On a @Rule[dice.failure], nothing happens. On a @Rule[dice.success], their stage of petrification increases:</p><p><strong>Stage 1</strong>: The creature is @Condition[slowed] for <strong>6 Rounds</strong>.</p><p><strong>Stage 2</strong>: The creature is @Condition[slowed] and @Condition[staggered] for <strong>6 Rounds</strong>.</p><p><strong>Stage 3</strong>: The creature is @Condition[slowed] and @Condition[stunned] for <strong>6 Rounds</strong>.</p><p><strong>Stage 4</strong>: The creature is Petrified; they are @Condition[paralyzed] <strong>Indefinitely</strong>.</p><p>Any of the above stages expiring prior to progressing to the next returns the affected creature to their fully un-petrified state.</p>",
+                    "effects": [
+                        {
+                            "name": "Petrifying Cloud"
+                        }
+                    ],
+                    "regionBehavior": {
+                        "name": "Petrifying Cloud",
+                        "system": {
+                            "action": {
+                                "name": "Petrifying Cloud",
+                                "description": "<p>When a creature first enters or begins its turn within the cloud, its @Rule[defense.fortitude] is attacked. On a @Rule[dice.failure], nothing happens. On a @Rule[dice.success], their stage of petrification increases:</p><p><strong>Stage 1</strong>: The creature is @Condition[slowed] for <strong>6 Rounds</strong>.</p><p><strong>Stage 2</strong>: The creature is @Condition[slowed] and @Condition[staggered] for <strong>6 Rounds</strong>.</p><p><strong>Stage 3</strong>: The creature is @Condition[slowed] and @Condition[stunned] for <strong>6 Rounds</strong>.</p><p><strong>Stage 4</strong>: The creature is Petrified; they are @Condition[paralyzed] <strong>Indefinitely</strong>.</p><p>Any of the above stages expiring prior to progressing to the next returns the affected creature to their fully un-petrified state.</p>"
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "Polybrachial": {
             "name": "Polybrachial",
             "description": "<p>The @ref[actor.name]{creature} has a multitude of arms that it can use to perform actions. It always counts as having two free hands for spellcraft or interaction no matter what items it has equipped.</p>"
@@ -747,7 +801,7 @@
             "actions": {
                 "Pouncing Strike": {
                     "name": "Pouncing Strike",
-                    "description": "<p>This attack may be used after a <strong>Move</strong> that brings the @ref[actor.name]{creature} at least 10 feet closer to its target. If the creature was above the target, this attack gains @Rule[dice.boon]{+1 Boon} per 10 feet of elevation decrease in that movement.</p><p>If this attack is a @Rule[dice.criticalSuccess]{Critical Hit}, the target of the attack is immediately knocked @Condition[prone].</p>",
+                    "description": "<p>This attack may be used after a @Action[default move] that brings the @ref[actor.name]{creature} at least 10 feet closer to its target. If the creature was above the target, this attack gains @Rule[dice.boon]{+1 Boon} per 10 feet of elevation decrease in that movement.</p><p>If this attack is a @Rule[dice.criticalSuccess]{Critical Hit}, the target of the attack is immediately knocked @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Pouncing Strike"
@@ -801,7 +855,7 @@
             "actions": {
                 "Repugnant Pustules": {
                     "name": "Repugnant Pustules",
-                    "description": "<p>When the @ref[actor.name]{creature} is hit by a <strong>Strike</strong>, it may partially burst to release a spray of sickening fluid that deals <strong>Corruption</strong> damage. This action scales with @Rule[ability.toughness] and targets the @Rule[defense.reflex] defense of any creature within 3 feet.</p><p>On a @Rule[dice.criticalSuccess], the affected target becomes temporarily @Condition[diseased] for <strong>3 Rounds</strong>.</p>",
+                    "description": "<p>When the @ref[actor.name]{creature} is hit by a @Rule[action.strike], it may partially burst to release a spray of sickening fluid that deals @Rule[action.slight] @Rule[damageType.corruption] damage. This action scales with @Rule[ability.toughness] and targets the @Rule[defense.reflex] defense of any creature within 3 feet.</p><p>On a @Rule[dice.criticalSuccess], the affected target becomes temporarily @Condition[diseased] for <strong>3 Rounds</strong>.</p>",
                     "effects": [
                         {
                             "name": "Repugnant Pustules"
@@ -812,7 +866,13 @@
         },
         "Restless Dead": {
             "name": "Restless Dead",
-            "description": "<p>The @ref[actor.name]{creature}'s life is sustained by necromantic magic or otherworldly forces. When it would be considered @Condition[dead]  it is instead @Condition[incapacitated].</p><p>After the conclusion of combat, the @ref[actor.name]{creature} may begin to perform the Recover action, regaining consciousness after the recovery is complete. Recovery in this fashion may be prevented in one of the following ways:</p><ul><li><p>The creature was incapacitated by a type of damage for which it is <strong>Vulnerable</strong>.</p></li><li><p>The magical forces which caused it to rise as undead are disrupted, countered, or otherwise dispelled.</p></li><li><p>The creature's body is destroyed to a degree that it can no longer maintain its physical form.</p></li></ul>"
+            "description": "<p>The @ref[actor.name]{creature}'s existence is sustained by necromantic magic or otherworldly forces. Unless it is fully destroyed, a @Condition[dead] @ref[actor.name]{creature} may Rise Again at the Gamemaster's discretion, even during the combat in which it was defeated. It returns with half its maximum @Rule[resource.health] and @Rule[resource.morale], but no @Rule[resource.action], @Rule[resource.focus], or @Rule[resource.heroism], so it cannot act until its next turn.</p><p>The @ref[actor.name]{creature} cannot Rise Again if any of the following are true:</p><ul><li><p>It was defeated by a type of damage for which it is <strong>Vulnerable</strong>.</p></li><li><p>The magical forces which caused it to rise as undead are disrupted, countered, or otherwise dispelled.</p></li><li><p>Its body is destroyed to a degree that it can no longer maintain its physical form.</p></li></ul>",
+            "actions": {
+                "Rise Again": {
+                    "name": "Rise Again",
+                    "description": "<p>The forces sustaining you draw your body back together, and you rise from death with half your maximum @Rule[resource.health] and @Rule[resource.morale]. You return with no @Rule[resource.action], @Rule[resource.focus], or @Rule[resource.heroism].</p>"
+                }
+            }
         },
         "Restraining Chomp": {
             "name": "Restraining Chomp",
@@ -836,7 +896,7 @@
                 "Sacrifice Self": {
                     "name": "Sacrifice Self",
                     "condition": "A nearby ally is targeted by a hostile action.",
-                    "description": "<p>The @ref[actor.name]{creature} reacts, performing a <strong>Movement</strong> up to their @Rule[movement.stride] to interpose itself between a nearby ally and some source of harm which it can perceive.</p><p>The @ref[actor.name]{creature} becomes @Condition[dead], destroyed in their sacrifice, but the triggering action causes no effects to its original target.</p>",
+                    "description": "<p>The @ref[actor.name]{creature} reacts, performing a @Rule[action.movement] up to their @Rule[movement.stride] to interpose itself between a nearby ally and some source of harm which it can perceive.</p><p>The @ref[actor.name]{creature} becomes @Condition[dead], destroyed in their sacrifice, but the triggering action causes no effects to its original target.</p>",
                     "effects": [
                         {
                             "name": "Sacrifice Self"
@@ -851,7 +911,7 @@
             "actions": {
                 "Self-Repair": {
                     "name": "Self-Repair",
-                    "description": "<p>The construct recovers its @Rule[ability.toughness] value in @Rule[resource.health] and immediately ends a single status condition of its choice that is currently affecting it.</p>"
+                    "description": "<p>The construct performs an @Rule[skill.athletics]{Athletics Check} against its own @Rule[defense.wounds]. If successful, its @Rule[resource.health] is increased by its @Rule[ability.toughness] score plus the overflow of the check. The construct also ends the damage-over-time effect currently affecting it which deals the most damage.</p>"
                 }
             }
         },
@@ -871,7 +931,7 @@
             "actions": {
                 "Shadow Gait": {
                     "name": "Shadow Gait",
-                    "description": "<p>While in dim light or darkness, the @ref[actor.name] can meld into shadow to disappear from view. It may <strong>Move</strong> and reappear within a different area which is also dim light or darkness. This is a <strong>Displace</strong> movement which provokes no disengagement.</p>"
+                    "description": "<p>While in dim light or darkness, the @ref[actor.name] can meld into shadow to disappear from view. It may @Rule[action.movement]{Move} and reappear within a different area which is also dim light or darkness. This is a <strong>Displace</strong> movement which provokes no disengagement.</p>"
                 }
             }
         },
@@ -932,7 +992,7 @@
         },
         "Sunlight Weakness": {
             "name": "Sunlight Weakness",
-            "description": "<p>While in sunlight, the @ref[actor.name]{creature} suffers @Rule[dice.bane]{+2 Banes} to all actions. </p><p>This mechanic is handled through an <strong>Active Effect</strong> that is easily toggled when applicable.</p>",
+            "description": "<p>The creature suffers banes to all actions when exposed to sunlight.</p>",
             "effects": [
                 {
                     "name": "Sunlight Weakness",
@@ -961,7 +1021,7 @@
                 },
                 "Regurgitate": {
                     "name": "Regurgitate",
-                    "description": "<p>You expel every creature you have swallowed, returning them to the space around you and ending the @Condition[blinded] and @Condition[restrained] conditions imposed by your gullet.</p>"
+                    "description": "<p>You expel a creature you have swallowed, returning it to the space around you and ending the @Condition[blinded] and @Condition[restrained] conditions imposed by your gullet.</p>"
                 }
             }
         },
@@ -975,7 +1035,7 @@
             "actions": {
                 "Swooping Strike": {
                     "name": "Swooping Strike",
-                    "description": "<p>This attack may be used after a <strong>Move</strong> which descended at least 10 feet towards the target. The attack gains @Rule[dice.boon]{+1 Boon} per 10 feet of elevation decrease in that movement.</p><p>If this attack is a @Rule[dice.criticalSuccess]{Critical Hit}, the target of the attack is immediately knocked @Condition[prone].</p>",
+                    "description": "<p>This attack may be used after a @Action[default move] which descended at least 10 feet towards the target. The attack gains @Rule[dice.boon]{+1 Boon} per 10 feet of elevation decrease in that movement.</p><p>If this attack is a @Rule[dice.criticalSuccess]{Critical Hit}, the target of the attack is immediately knocked @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Swooping Strike"
@@ -1005,13 +1065,22 @@
             "actions": {
                 "Terrifying Presence": {
                     "name": "Terrifying Presence",
-                    "condition": "An enemy moves within 20 feet.",
-                    "description": "<p>When an enemy moves within 20 feet of the @ref[actor.name]{creature}, it becomes exposed to the dreadful presence, attacking its @Rule[defense.willpower] and inflicting the @Condition[frightened] condition upon success.</p>",
+                    "condition": "The creature's presence is not already active.",
+                    "description": "<p>The @ref[actor.name]{creature} makes a formidable display of menace which fills those nearby with dread. For the next <strong>6 Rounds</strong>, any enemy within <strong>20 feet</strong> of the @ref[actor.name]{creature}, or which later enters that area, suffers an attack to its @Rule[defense.willpower]. On a @Rule[dice.success], the attack deals @Rule[damageType.psychic] damage to its @Rule[resource.morale] and causes it to become @Condition[frightened] until the start of its next turn.</p>",
                     "effects": [
                         {
                             "name": "Terrifying Presence"
                         }
-                    ]
+                    ],
+                    "regionBehavior": {
+                        "name": "Terrifying Presence",
+                        "system": {
+                            "action": {
+                                "name": "Terrifying Presence",
+                                "description": "<p>Whenever an enemy enters the area within <strong>20 feet</strong> of the @ref[actor.name]{creature}, it suffers an attack to its @Rule[defense.willpower]. On a @Rule[dice.success], the attack deals @Rule[damageType.psychic] damage to its @Rule[resource.morale] and causes it to become @Condition[frightened] until the start of its next turn.</p>"
+                            }
+                        }
+                    }
                 }
             }
         },
@@ -1067,7 +1136,7 @@
             "actions": {
                 "Tusk Charge": {
                     "name": "Tusk Charge",
-                    "description": "<p>Charge in a direct line up to your @Rule[movement.stride] and make a <strong>Strike</strong> against the first creature you encounter. If successful, the target is knocked @Condition[prone].</p>",
+                    "description": "<p>Charge in a direct line up to your @Rule[movement.stride] and make a @Rule[action.strike] against the first creature you encounter. If successful, the target is knocked @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Tusk Charge"
@@ -1129,7 +1198,7 @@
         },
         "effects": {
             "path": "effects",
-            "converter": "embeddedEffectsConverter"
+            "converter": "itemEffectsConverter"
         }
     }
 }

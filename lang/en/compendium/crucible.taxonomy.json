@@ -7,6 +7,7 @@
         "Monstrosity": "Monstrosity",
         "Undead": "Undead",
         "Giant": "Giant",
+        "Fey": "Fey",
         "Humanoid": "Humanoid",
         "Construct": "Construct",
         "Beast": "Beast",
@@ -17,6 +18,9 @@
         "Amphibian": {
             "name": "Amphibian",
             "description": "<p>Beasts which dwell within or nearby water. Amphibians are typically dexterous, but some varieties are powerful or large in size.</p><ul><li><p>@Rule[movement.size]: variable</p></li><li><p>@Rule[movement.stride]: variable</p></li></ul>"
+        },
+        "Animated Armor": {
+            "name": "Animated Armor"
         },
         "Apparatus": {
             "name": "Apparatus",
@@ -46,6 +50,10 @@
             "name": "Boar",
             "description": "<p>Mammals with thick hide, dangerous tusks, and a powerful low-seated center of mass.</p>"
         },
+        "Cockatrice": {
+            "name": "Cockatrice",
+            "description": "<p>Monstrosities with the body of a wyvern and the head of a rooster, Cockatrices possess the unique ability to petrify other beings using their breath attack.</p>"
+        },
         "Crystal Spider": {
             "name": "Crystal Spider",
             "description": "<p>Arachnid comprised of or encrusted in refractive crystalline plates and formations.</p>"
@@ -69,6 +77,10 @@
         "Frost Elemental": {
             "name": "Frost Elemental",
             "description": "<p>Elemental creatures corresponding to the element of Frost.</p>"
+        },
+        "Frost Ooze": {
+            "name": "Frost Ooze",
+            "description": "<p>A heaving mass of frozen rot, its translucent body clouded with dead leaves, bones and dark swamp muck. A sickly reek and a creeping frost rise from wherever it oozes. Frost crystals form and crack across its surface, and its stench poisons the air around it.</p>"
         },
         "Ghoul": {
             "name": "Ghoul",
@@ -98,6 +110,14 @@
             "name": "Jellyfish",
             "description": "<p>Invertebrate sea creatures known for their amorphous translucent bodies.</p>"
         },
+        "Kelpie": {
+            "name": "Kelpie",
+            "description": "<p>Shapeshifting Fey beings which reside in and around bodies of water, their natural form is that of an imposing horse, but for the water weeds appearing to make up their manes and tails. They are capable of shifting into equine and humanoid forms, and often do so in order to lure unsuspecting victims to a watery grave.</p>"
+        },
+        "Kinetic Animation": {
+            "name": "Kinetic Animation",
+            "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+        },
         "Mammoth": {
             "name": "Mammoth",
             "description": "<p>A hulking, thick-furred elephantid well adapted to the cold. Its tusks twist in spirals and grow to impressive lengths.</p>"
@@ -109,6 +129,10 @@
         "Mud Elemental": {
             "name": "Mud Elemental",
             "description": "<p>Shapeless elementals of caustic mud and sludge: soft, mindless, and corrosive. They engulf and dissolve what they cannot crush.</p>"
+        },
+        "Naiad": {
+            "name": "Naiad",
+            "description": "<p>Water nymphs — Fey protectors of freshwater bodies of water. Naiads typically resemble female humanoids, and each is bound to a particular body of water, from which they will not usually stray far willingly; though it is possible for a Naiad to bind themselves to a new body of water, should the need or desire arise.</p>"
         },
         "Ogre": {
             "name": "Ogre",

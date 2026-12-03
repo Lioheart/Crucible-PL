@@ -14,6 +14,7 @@
         "Skills": "Skills",
         "Runes": "Runes",
         "Creature Bane": "Creature Bane",
+        "Effects": "Effects",
         "Gestures": "Gestures",
         "Resources": "Resources",
         "Inflections": "Inflections",
@@ -97,10 +98,25 @@
             "description": "<p>Increase <strong>Bludgeoning</strong> resistance by 3 for each <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Bludgeon-Warding"
         },
+        "Calming": {
+            "name": "Calming",
+            "description": "<p>Whenever the bearer becomes @Condition[enraged], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Calming"
+        },
         "Celestial Bane": {
             "name": "Celestial Bane",
             "description": "<p>This weapon is especially effective against <strong>Celestial</strong> creatures. When making a <strong>Strike</strong> against a target of that creature type, the attacker gains bonus @Rule[dice.boon]{Boons} equal to the <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Celestial-Bane"
+        },
+        "Clarifying": {
+            "name": "Clarifying",
+            "description": "<p>Whenever the bearer becomes @Condition[confused], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Clarifying"
+        },
+        "Cohering": {
+            "name": "Cohering",
+            "description": "<p>Whenever the bearer becomes @Condition[entropy], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Cohering"
         },
         "Cold Conversion": {
             "name": "Cold Conversion",
@@ -360,6 +376,11 @@
             "description": "<p>Increase maximum @Rule[resource.health] by 6 for each <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Hale"
         },
+        "Hexbreaking": {
+            "name": "Hexbreaking",
+            "description": "<p>Whenever the bearer becomes @Condition[hexed], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Hexbreaking"
+        },
         "Illumination Potency": {
             "name": "Illumination Potency",
             "description": "<p>Increase the <strong>Enchantment Bonus</strong> for spells using the <strong>Illumination</strong> rune by 1 for each <strong>Tier</strong> of this suffix.</p>",
@@ -390,6 +411,11 @@
             "description": "<p>@Action[default search] checks gain @Rule[dice.boon]{+2 Boons}.</p>",
             "adjective": "Inspection"
         },
+        "Insulating": {
+            "name": "Insulating",
+            "description": "<p>Whenever the bearer becomes @Condition[shocked], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Insulating"
+        },
         "Intimidation": {
             "name": "Intimidation",
             "description": "<p>Increase the <strong>Enchantment Bonus</strong> for @Rule[skill.intimidation] skill checks by 1 for each <strong>Tier</strong> of this prefix.</p>",
@@ -409,6 +435,11 @@
             "name": "Kinesis Spellcraft",
             "description": "<p>This item is imbued with the essence of <strong>Kinesis</strong> spellcraft. While equipped, the bearer instinctively gains knowledge of the <strong>Kinesis</strong> rune, allowing them to compose spells using it even without having learned the rune through a talent. It also grants <strong>2</strong> points of @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Proficiency} in <strong>Kinematic Spellcraft</strong>.</p>",
             "adjective": "Kinesis-Runic"
+        },
+        "Liberating": {
+            "name": "Liberating",
+            "description": "<p>Whenever the bearer becomes @Condition[dominated], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Liberating"
         },
         "Life Potency": {
             "name": "Life Potency",
@@ -461,6 +492,11 @@
             "description": "<p>This item is imbued with the essence of <strong>Negate</strong> spellcraft. While equipped, the bearer instinctively gains knowledge of the <strong>Negate</strong> inflection, allowing them to compose spells using it even without having learned the inflection through a talent.</p>",
             "adjective": "Negate"
         },
+        "Neutralizing": {
+            "name": "Neutralizing",
+            "description": "<p>Whenever the bearer becomes @Condition[corroding], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Neutralizing"
+        },
         "Nimbleness": {
             "name": "Nimbleness",
             "description": "<p>Increase @Rule[defense.reflex] defense by 1 for each <strong>Tier</strong> of this suffix.</p>",
@@ -485,6 +521,11 @@
             "name": "Ooze Bane",
             "description": "<p>This weapon is especially effective against <strong>Ooze</strong> creatures. When making a <strong>Strike</strong> against a target of that creature type, the attacker gains bonus @Rule[dice.boon]{Boons} equal to the <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Ooze-Bane"
+        },
+        "Orienting": {
+            "name": "Orienting",
+            "description": "<p>Whenever the bearer becomes @Condition[disoriented], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Orienting"
         },
         "Outsider Bane": {
             "name": "Outsider Bane",
@@ -531,6 +572,11 @@
             "description": "<p>Adds an <strong>Enchantment Bonus</strong> to all <strong>Strikes</strong> which use this weapon based on the <strong>Tier</strong> of the affix.</p>",
             "adjective": "Power"
         },
+        "Preserving": {
+            "name": "Preserving",
+            "description": "<p>Whenever the bearer becomes @Condition[decaying], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Preserving"
+        },
         "Psychic Conversion": {
             "name": "Psychic Conversion",
             "description": "<p>A portion of the damage dealt by strikes with this weapon is converted to <strong>Psychic</strong> damage. The proportion converted depends on the <strong>Tier</strong> of this prefix.</p><ul><li><p><strong>Tier 1:</strong> 33% of damage converted</p></li><li><p><strong>Tier 2:</strong> 66% of damage converted</p></li><li><p><strong>Tier 3:</strong> 100% of damage converted</p></li></ul><h3 class=\"divider\">Playtest Notes</h3><p>The infrastructure for splitting a single attack into multiple typed damage components does not yet exist. Until it does, all tiers of this affix convert 100% of the weapon's damage to <strong>Psychic</strong>. Once multi-type damage is supported, lower tiers will convert only a fraction of the total damage, leaving the remainder as the weapon's original type.</p>",
@@ -556,10 +602,20 @@
             "description": "<p>This item is imbued with the essence of <strong>Pulse</strong> spellcraft. While equipped, the bearer instinctively gains knowledge of the <strong>Pulse</strong> gesture, allowing them to compose spells using it even without having learned the gesture through a talent.</p>",
             "adjective": "Pulse"
         },
+        "Purging": {
+            "name": "Purging",
+            "description": "<p>Whenever the bearer becomes @Condition[poisoned], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Purging"
+        },
         "Push Spellcraft": {
             "name": "Push Spellcraft",
             "description": "<p>This item is imbued with the essence of <strong>Push</strong> spellcraft. While equipped, the bearer instinctively gains knowledge of the <strong>Push</strong> inflection, allowing them to compose spells using it even without having learned the inflection through a talent.</p>",
             "adjective": "Push"
+        },
+        "Quenching": {
+            "name": "Quenching",
+            "description": "<p>Whenever the bearer becomes @Condition[burning], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Quenching"
         },
         "Quicken Spellcraft": {
             "name": "Quicken Spellcraft",
@@ -631,6 +687,11 @@
             "description": "<p>This item is imbued with the essence of <strong>Sense</strong> spellcraft. While equipped, the bearer instinctively gains knowledge of the <strong>Sense</strong> gesture, allowing them to compose spells using it even without having learned the gesture through a talent.</p>",
             "adjective": "Sense"
         },
+        "Shading": {
+            "name": "Shading",
+            "description": "<p>Whenever the bearer becomes @Condition[irradiated], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Shading"
+        },
         "Slashing Damage": {
             "name": "Slashing Damage",
             "description": "<p>Add <strong>Slashing</strong> damage to strikes made with this weapon. The bonus damage is equal to 2 for each <strong>Tier</strong> of this suffix.</p><h3 class=\"divider\">Playtest Notes</h3><p>This bonus currently applies as flat additional damage of the weapon's existing damage type. In a future update, this will deal damage as <strong>Slashing</strong>, checked against the target's <strong>Slashing</strong> resistance separately.</p>",
@@ -661,10 +722,25 @@
             "description": "<p>Increase maximum @Rule[resource.morale] by 6 for each <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Spirited"
         },
+        "Staunching": {
+            "name": "Staunching",
+            "description": "<p>Whenever the bearer becomes @Condition[bleeding], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Staunching"
+        },
+        "Steadying": {
+            "name": "Steadying",
+            "description": "<p>Whenever the bearer becomes @Condition[staggered], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Steadying"
+        },
         "Stealth": {
             "name": "Stealth",
             "description": "<p>Increase the <strong>Enchantment Bonus</strong> for @Rule[skill.stealth] skill checks by 1 for each <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Stealthy"
+        },
+        "Steeling": {
+            "name": "Steeling",
+            "description": "<p>Whenever the bearer becomes @Condition[frightened], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Steeling"
         },
         "Step Spellcraft": {
             "name": "Step Spellcraft",
@@ -701,10 +777,20 @@
             "description": "<p>Increase @Rule[defense.fortitude] defense by 1 per each <strong>Tier</strong> of this suffix.</p>",
             "adjective": "Tenacity"
         },
+        "Thawing": {
+            "name": "Thawing",
+            "description": "<p>Whenever the bearer becomes @Condition[freezing], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Thawing"
+        },
         "Undead Bane": {
             "name": "Undead Bane",
             "description": "<p>This weapon is especially effective against <strong>Undead</strong> creatures. When making a <strong>Strike</strong> against a target of that creature type, the attacker gains bonus @Rule[dice.boon]{Boons} equal to the <strong>Tier</strong> of this prefix.</p>",
             "adjective": "Undead-Bane"
+        },
+        "Unfettering": {
+            "name": "Unfettering",
+            "description": "<p>Whenever the bearer becomes @Condition[slowed], reduce that condition's duration by 1 round for each <strong>Tier</strong> of this suffix, to a minimum of 1 round.</p>",
+            "adjective": "Unfettering"
         },
         "Unshakeable": {
             "name": "Unshakeable",

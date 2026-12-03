@@ -2,16 +2,30 @@
     "label": "Archetype",
     "folders": {
         "Humanoids": "Humanoids",
+        "Fey": "Fey",
         "Dragons": "Dragons",
         "Constructs": "Constructs",
         "Elementals": "Elementals",
         "Companions": "Companions",
-        "Beasts": "Beasts"
+        "Beasts": "Beasts",
+        "Ooze": "Ooze"
     },
     "entries": {
         "Adult Drake": {
             "name": "Adult Drake",
             "description": "<p>Fully grown drakes which are dangerous stalkers and pack hunters. </p>"
+        },
+        "Animated Blade": {
+            "name": "Animated Blade",
+            "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.slashing] damage to those it besets.</p>"
+        },
+        "Animated Bludgeon": {
+            "name": "Animated Bludgeon",
+            "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.bludgeoning] damage to those it besets.</p>"
+        },
+        "Animated Needle": {
+            "name": "Animated Needle",
+            "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.piercing] damage to those it besets.</p>"
         },
         "Archer": {
             "name": "Archer",
@@ -32,6 +46,9 @@
         "Bestial Companion": {
             "name": "Bestial Companion",
             "description": "<p>Beasts which, through magical means or training, have developed into loyal companions.</p>"
+        },
+        "Blight Sludge": {
+            "name": "Blight Sludge"
         },
         "Brigand": {
             "name": "Brigand",
@@ -155,7 +172,7 @@
         },
         "Operator": {
             "name": "Operator",
-            "description": "<p>Operators are experts at maneuvering in tense situations, able to balance shrewd political sense with cunning and decisive action.</p>"
+            "description": "<p>Operators keep their nerve when others lose theirs. They hold firm through wounds that would fell lesser fighters, break the will of those who face them with cold menace, and answer every crisis with decisive action.</p>"
         },
         "Pack Member": {
             "name": "Pack Member",
@@ -189,6 +206,10 @@
             "name": "Shapeshifter",
             "description": "<p>Shapeshifters practice the arts of bestial transformation, a type of primal magic that is ancient and different than commonly practiced runic spellcraft.</p>"
         },
+        "Siren": {
+            "name": "Siren",
+            "description": "<p>Fey who lure their unknowing prey into a sense of comfort, only to turn on them and enact their demise.</p>"
+        },
         "Skirmisher": {
             "name": "Skirmisher",
             "description": "A relentless and determined melee combatant that uses a mix of agility and power to subdue foes."
@@ -216,6 +237,10 @@
         "Thief": {
             "name": "Thief",
             "description": "<p>Rogueish characters who are adept in infiltrating areas they are not supposed to enter and taking things they are not supposed to have.</p>"
+        },
+        "Tormentor": {
+            "name": "Tormentor",
+            "description": "Creatures that feed on fear and despair, breaking the resolve of their prey with cruel words, phantasms, and torments of the soul."
         },
         "Trader": {
             "name": "Trader",

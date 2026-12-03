@@ -37,6 +37,237 @@
         "Ancestral Manifestation": {
             "name": "Ancestral Manifestation"
         },
+        "Animated Blade": {
+            "name": "Animated Blade",
+            "biography": {
+                "appearance": "<p>A notched and weathered blade hangs in the air, its edge slowly turning as if guided by an unseen hand. It sways and dips with the poise of a duelist taking measure, and its keen edge promises a swift and bloody cut.</p>"
+            },
+            "items": {
+                "Blindsight": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "Bloodless": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "False Appearance": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "Opportunist": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "Subtle Extrication": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "Living Weapon": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "Leg Sweep": {
+                    "name": "Leg Sweep",
+                    "description": "<p>You use a weapon which scales using @Rule[ability.strength] to sweep your enemy off balance, swinging low to knock them from their feet.</p>",
+                    "actions": {
+                        "Leg Sweep": {
+                            "name": "Leg Sweep",
+                            "description": "<p>You make a @Rule[action.strike] with your mainhand weapon. This technique is @Rule[action.difficult] to execute and deals @Rule[action.slight] damage, but if successful renders your target @Condition[prone].</p>",
+                            "effects": [
+                                {
+                                    "name": "Leg Sweep"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Heavy Strike": {
+                    "name": "Heavy Strike",
+                    "description": "<p>You know how to use a heavy weapon to deliver punishing blows, putting your entire strength behind every swing.</p>",
+                    "actions": {
+                        "Heavy Strike": {
+                            "name": "Heavy Strike",
+                            "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
+                        }
+                    }
+                },
+                "Weak Points": {
+                    "name": "Weak Points",
+                    "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any <strong>Strike</strong>.</p>"
+                },
+                "Bastard Sword": {
+                    "name": "Bastard Sword",
+                    "description": {
+                        "public": "<p>A bastard sword, also known as a hand-and-a-half sword, is a versatile weapon with a straight, double-edged blade around 40 inches long. This weapon is forged for both single-handed agility and two-handed power.</p>"
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Animated Blade",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.slashing] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            }
+        },
+        "Animated Bludgeon": {
+            "name": "Animated Bludgeon",
+            "biography": {
+                "appearance": "<p>A battered cudgel bound in dented iron floats upright, its heavy head bobbing with slow and ponderous menace. Its scarred and battered surface hints at the bone-cracking force behind each swing.</p>"
+            },
+            "items": {
+                "Blindsight": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "Bloodless": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "False Appearance": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "Heavy Strike": {
+                    "name": "Heavy Strike",
+                    "description": "<p>You know how to use a heavy weapon to deliver punishing blows, putting your entire strength behind every swing.</p>",
+                    "actions": {
+                        "Heavy Strike": {
+                            "name": "Heavy Strike",
+                            "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
+                        }
+                    }
+                },
+                "Living Weapon": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "Disarming Strike": {
+                    "name": "Disarming Strike",
+                    "description": "<p>A martial technique designed to disarm your opponent, forcing them to drop an object held in their main hand.</p>",
+                    "actions": {
+                        "Disarming Strike": {
+                            "name": "Disarming Strike",
+                            "description": "<p>You make a @Rule[action.strike] against the @Rule[defense.reflex] defense of a single target. The technique is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage. If successful, this @Rule[action.disarm] attack causes the target to drop its mainhand weapon.</p>"
+                        }
+                    }
+                },
+                "Opportunist": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "Subtle Extrication": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "Bull Rush": {
+                    "name": "Bull Rush",
+                    "description": "<p>You can use your physical prowess to push past opponents who block your path.</p>",
+                    "actions": {
+                        "Bull Rush": {
+                            "name": "Bull Rush",
+                            "description": "<p>You move up to your @Rule[movement.stride] with forceful momentum, passing through the space of one other creature along your path. An ally lets you pass freely.</p><p>An enemy contests your passage: make an @Rule[skill.athletics] @Rule[action.skill] attack against its @Rule[defense.fortitude] defense. On a @Rule[dice.success] you drive through its space, knocking it @Condition[prone], and it may not make any @Action[default reactiveStrike] against you. On a @Rule[dice.failure] your movement is blocked and you remain in your current position.</p>",
+                            "effects": [
+                                {
+                                    "name": "Bull Rush"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "War Hammer": {
+                    "name": "War Hammer",
+                    "description": {
+                        "public": "<p>Built to crush plate and shatter shields, the war hammer features a heavy, blunt head mounted atop a reinforced haft, delivering ruin in the hands of those who favor power over finesse.</p>"
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Animated Bludgeon",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.bludgeoning] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            }
+        },
+        "Animated Needle": {
+            "name": "Animated Needle",
+            "biography": {
+                "appearance": "<p>A slender point of tarnished steel hovers perfectly still, its tip drifting as though seeking a target. Its unnerving stillness promises a strike as quick as an adder's, aimed at any gap in armor or flesh.</p>"
+            },
+            "items": {
+                "Blindsight": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "Bloodless": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "False Appearance": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "Opportunist": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "Subtle Extrication": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "Lunge": {
+                    "name": "Lunge",
+                    "description": "<p>You know how to wield light weapons fluidly with a high degree of maneuverability and grace in combat.</p>",
+                    "actions": {
+                        "Lunge": {
+                            "name": "Lunge",
+                            "description": "<p>You dart forward nimbly, attacking with sudden and unexpected swiftness to perform a <strong>Strike</strong> with a weapon which scales using @Rule[ability.dexterity] against a single target, with an increased range of <strong>+2 feet</strong>.</p><p>The attack is @Rule[action.difficult], but you do not move from your current position nor does this attack provoke a @Action[default reactiveStrike].</p>"
+                        }
+                    }
+                },
+                "Living Weapon": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "Weak Points": {
+                    "name": "Weak Points",
+                    "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any <strong>Strike</strong>.</p>"
+                },
+                "Hamstring": {
+                    "name": "Hamstring",
+                    "description": "<p>You use a slashing weapon to target the legs of an enemy and cripple their movement.</p>",
+                    "actions": {
+                        "Hamstring": {
+                            "name": "Hamstring",
+                            "description": "<p>You make <strong>Strike</strong> attack which is @Rule[action.difficult], but if successful, inflicts the @Condition[slowed] condition for <strong>3 Rounds</strong>.</p>",
+                            "effects": [
+                                {
+                                    "name": "Hamstring"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Spear": {
+                    "name": "Spear",
+                    "description": {
+                        "public": "<p>A weapon of reach and rhythm, the spear features a long shaft tipped with steel, perfect for holding the line or launching with deadly force from behind a shield wall.</p>"
+                    }
+                }
+            },
+            "archetype": {
+                "name": "Animated Needle",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.piercing] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            }
+        },
         "Aqueous Transmission": {
             "name": "Aqueous Transmission",
             "actions": {
@@ -45,6 +276,9 @@
                     "description": "<p>When the @ref[actor.name]{creature} is within water, it can instantaneously transport itself to any unoccupied space within the same body of water up to 120 feet away. It does not need to be able to see the destination to make this <strong>Move</strong>.</p>"
                 }
             }
+        },
+        "Bastard Sword": {
+            "name": "Bastard Sword"
         },
         "Battle-Worn": {
             "name": "Battle-Worn"
@@ -58,8 +292,25 @@
         "Blindsight": {
             "name": "Blindsight"
         },
+        "Bloodless": {
+            "name": "Bloodless"
+        },
         "Bony Claws": {
             "name": "Bony Claws"
+        },
+        "Bull Rush": {
+            "name": "Bull Rush",
+            "actions": {
+                "Bull Rush": {
+                    "name": "Bull Rush",
+                    "description": "<p>You move up to your @Rule[movement.stride] with forceful momentum, passing through the space of one other creature along your path. An ally lets you pass freely.</p><p>An enemy contests your passage: make an @Rule[skill.athletics] @Rule[action.skill] attack against its @Rule[defense.fortitude] defense. On a @Rule[dice.success] you drive through its space, knocking it @Condition[prone], and it may not make any @Action[default reactiveStrike] against you. On a @Rule[dice.failure] your movement is blocked and you remain in your current position.</p>",
+                    "effects": [
+                        {
+                            "name": "Bull Rush"
+                        }
+                    ]
+                }
+            }
         },
         "Caustic Limb": {
             "name": "Caustic Limb"
@@ -334,12 +585,20 @@
         "Deathly Armor": {
             "name": "Deathly Armor"
         },
+        "Disarming Strike": {
+            "name": "Disarming Strike",
+            "actions": {
+                "Disarming Strike": {
+                    "name": "Disarming Strike",
+                    "description": "<p>You make a @Rule[action.strike] against the @Rule[defense.reflex] defense of a single target. The technique is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage. If successful, this @Rule[action.disarm] attack causes the target to drop its mainhand weapon.</p>"
+                }
+            }
+        },
         "Earth Sprite": {
             "name": "Earth Sprite",
             "items": {
                 "Earthen Claw": {
-                    "name": "Earthen Claw",
-                    "description": {}
+                    "name": "Earthen Claw"
                 },
                 "Gesture: Ray": {
                     "name": "Gesture: Ray",
@@ -405,8 +664,7 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Earthen Claw": {
-                    "name": "Earthen Claw",
-                    "description": {}
+                    "name": "Earthen Claw"
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -491,12 +749,10 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Flame Claw": {
-                    "name": "Flame Claw",
-                    "description": {}
+                    "name": "Flame Claw"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Fire Absorption": {
                     "name": "Fire Absorption",
@@ -542,12 +798,10 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Flame Claw": {
-                    "name": "Flame Claw",
-                    "description": {}
+                    "name": "Flame Claw"
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -598,12 +852,10 @@
             "name": "Frost Sprite",
             "items": {
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Icy Claw": {
-                    "name": "Icy Claw",
-                    "description": {}
+                    "name": "Icy Claw"
                 },
                 "Gesture: Influence": {
                     "name": "Gesture: Influence",
@@ -657,8 +909,7 @@
             "taxonomy": {
                 "name": "Frost Elemental",
                 "description": "<p>Elemental creatures corresponding to the element of Frost.</p>"
-            },
-            "tokenName": "Creation of Frost"
+            }
         },
         "Frost Visitor": {
             "name": "Frost Visitor",
@@ -686,12 +937,10 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Frost Claw": {
-                    "name": "Frost Claw",
-                    "description": {}
+                    "name": "Frost Claw"
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -745,8 +994,48 @@
                 }
             }
         },
+        "Hamstring": {
+            "name": "Hamstring",
+            "actions": {
+                "Hamstring": {
+                    "name": "Hamstring",
+                    "description": "<p>You make <strong>Strike</strong> attack which is @Rule[action.difficult], but if successful, inflicts the @Condition[slowed] condition for <strong>3 Rounds</strong>.</p>",
+                    "effects": [
+                        {
+                            "name": "Hamstring"
+                        }
+                    ]
+                }
+            }
+        },
+        "Heavy Strike": {
+            "name": "Heavy Strike",
+            "actions": {
+                "Heavy Strike": {
+                    "name": "Heavy Strike",
+                    "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
+                }
+            }
+        },
         "Icy Claw": {
             "name": "Icy Claw"
+        },
+        "Leg Sweep": {
+            "name": "Leg Sweep",
+            "actions": {
+                "Leg Sweep": {
+                    "name": "Leg Sweep",
+                    "description": "<p>You make a @Rule[action.strike] with your mainhand weapon. This technique is @Rule[action.difficult] to execute and deals @Rule[action.slight] damage, but if successful renders your target @Condition[prone].</p>",
+                    "effects": [
+                        {
+                            "name": "Leg Sweep"
+                        }
+                    ]
+                }
+            }
+        },
+        "Living Weapon": {
+            "name": "Living Weapon"
         },
         "Loyal Protector": {
             "name": "Loyal Protector",
@@ -762,16 +1051,23 @@
                 }
             }
         },
+        "Lunge": {
+            "name": "Lunge",
+            "actions": {
+                "Lunge": {
+                    "name": "Lunge",
+                    "description": "<p>You dart forward nimbly, attacking with sudden and unexpected swiftness to perform a <strong>Strike</strong> with a weapon which scales using @Rule[ability.dexterity] against a single target, with an increased range of <strong>+2 feet</strong>.</p><p>The attack is @Rule[action.difficult], but you do not move from your current position nor does this attack provoke a @Action[default reactiveStrike].</p>"
+                }
+            }
+        },
         "Moldy Skeleton": {
             "name": "Moldy Skeleton",
             "items": {
                 "Deathly Armor": {
-                    "name": "Deathly Armor",
-                    "description": {}
+                    "name": "Deathly Armor"
                 },
                 "Bony Claws": {
-                    "name": "Bony Claws",
-                    "description": {}
+                    "name": "Bony Claws"
                 },
                 "Gesture: Fan": {
                     "name": "Gesture: Fan",
@@ -804,6 +1100,9 @@
                 "name": "Skeleton",
                 "description": "<p>Undeathly denizens fashioned of bone and sinew.</p>"
             }
+        },
+        "Opportunist": {
+            "name": "Opportunist"
         },
         "Pack Hunter": {
             "name": "Pack Hunter"
@@ -890,6 +1189,9 @@
                 }
             }
         },
+        "Spear": {
+            "name": "Spear"
+        },
         "Stone Skin": {
             "name": "Stone Skin"
         },
@@ -897,12 +1199,10 @@
             "name": "Storm Sprite",
             "items": {
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Voltaic Claw": {
-                    "name": "Voltaic Claw",
-                    "description": {}
+                    "name": "Voltaic Claw"
                 },
                 "Gesture: Arrow": {
                     "name": "Gesture: Arrow",
@@ -942,8 +1242,7 @@
             "taxonomy": {
                 "name": "Storm Elemental",
                 "description": "<p>Elemental creatures corresponding to the element of Storm.</p>"
-            },
-            "tokenName": "Creation of Storm"
+            }
         },
         "Storm Visitor": {
             "name": "Storm Visitor",
@@ -967,12 +1266,10 @@
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
                 },
                 "Voltaic Claw": {
-                    "name": "Voltaic Claw",
-                    "description": {}
+                    "name": "Voltaic Claw"
                 },
                 "Elemental Armor": {
-                    "name": "Elemental Armor",
-                    "description": {}
+                    "name": "Elemental Armor"
                 },
                 "Gesture: Aspect": {
                     "name": "Gesture: Aspect",
@@ -992,6 +1289,9 @@
                 "description": "<p>Elemental creatures corresponding to the element of Storm.</p>"
             }
         },
+        "Subtle Extrication": {
+            "name": "Subtle Extrication"
+        },
         "Summoned": {
             "name": "Summoned"
         },
@@ -1006,6 +1306,12 @@
         },
         "Voltaic Claw": {
             "name": "Voltaic Claw"
+        },
+        "War Hammer": {
+            "name": "War Hammer"
+        },
+        "Weak Points": {
+            "name": "Weak Points"
         }
     },
     "mapping": {

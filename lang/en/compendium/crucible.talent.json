@@ -131,7 +131,7 @@
         },
         "Arcane Archer": {
             "name": "Arcane Archer",
-            "description": "<p>Your skill with archery can shape your spellcraft, partially substituting for the somatic gestures of traditional spellcasting.</p><p>While using a <strong>Projectile</strong> weapon as your mainhand weapon, your @Rule[action.strike]{Strikes} scale using @Rule[ability.wisdom] instead of @Rule[ability.strength] in addition to @Rule[ability.dexterity].</p><p>Spells you cast using @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gesture: Arrow} ignore the free-hand requirement, use your weapon range, and the gesture scales using @Rule[ability.wisdom] instead of @Rule[ability.intellect].</p><p>Immediately after performing a <strong>Strike</strong> with a projectile weapon, you may cast a spell with its @Rule[resource.action] cost reduced by 1.</p>"
+            "description": "<p>Your skill with archery can shape your spellcraft, partially substituting for the somatic gestures of traditional spellcasting.</p><p>While using a <strong>Projectile</strong> weapon as your mainhand weapon, your @Rule[action.strike]{Strikes} scale using @Rule[ability.wisdom] instead of @Rule[ability.strength] in addition to @Rule[ability.dexterity].</p><p>Spells you cast using @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gesture: Arrow} ignore the free-hand requirement, use your weapon range, and the gesture scales using @Rule[ability.wisdom] instead of @Rule[ability.intellect].</p><p>Immediately after performing a @Rule[action.strike] with a projectile weapon, you may cast a spell with its @Rule[resource.action] cost reduced by 1.</p>"
         },
         "Arcing Bolt": {
             "name": "Arcing Bolt",
@@ -149,7 +149,7 @@
             "actions": {
                 "Armor Crusher": {
                     "name": "Armor Crusher",
-                    "description": "<p>You make an unarmed <strong>Strike</strong> against a nearby enemy. If the attack results in a <strong>Glancing Blow</strong>, you spend @Rule[resource.focus]{1 Focus} if possible to deal bonus damage equal to your @Rule[ability.toughness] score.</p>"
+                    "description": "<p>You make an unarmed @Rule[action.strike] against a nearby enemy. If the attack results in a <strong>Glancing Blow</strong>, you spend @Rule[resource.focus]{1 Focus} if possible to deal bonus damage equal to your @Rule[ability.toughness] score.</p>"
                 }
             }
         },
@@ -192,12 +192,17 @@
         },
         "Assassin": {
             "name": "Assassin",
-            "description": "<p>You specialize in bringing death the the unwary. Any <strong>Strike</strong> or <strong>Spell</strong> attack against an @Condition[unaware] target becomes @Rule[action.deadly].</p><p>An @Condition[unaware] creature hit by your attack may not alert its allies until its own turn in <strong>Combat</strong>.</p>",
+            "description": "<p>You specialize in bringing death to the unwary. Any @Rule[action.strike] or <strong>Spell</strong> attack against an @Condition[unaware] target multiplies its damage <strong>Overflow</strong> by x3, whether or not the attack is already @Rule[action.deadly]. If that target is the creature you have marked for death, its <strong>Armor</strong> is also halved against the attack.</p><p>An @Condition[unaware] creature hit by your attack may not alert its allies until its own turn in <strong>Combat</strong>.</p>",
             "actions": {
                 "Mark For Death": {
                     "name": "Mark For Death",
                     "condition": "You are unobserved.",
-                    "description": "<p>You spend <strong>1 minute</strong> studying a creature. Perform a <strong>Knowledge Test</strong> about your target. If successful, you learn all damage types against which the target is <strong>Vulnerable</strong>. Your minimum <strong>Initiative</strong> during the first round of <strong>Combat</strong> becomes one greater than the <strong>Initiative</strong> of your marked target.</p><h3 class=\"divider\">Playtest Notes</h3><p>This action is not yet automated.</p>"
+                    "description": "<p>You spend <strong>1 minute</strong> studying a creature. Perform a <strong>Knowledge Test</strong> about your target. If successful, you learn all damage types against which the target is <strong>Vulnerable</strong>. Your minimum <strong>Initiative</strong> during the first round of <strong>Combat</strong> becomes one greater than the <strong>Initiative</strong> of your marked target. The mark lasts for <strong>24 hours</strong>.</p><h3 class=\"divider\">Playtest Notes</h3><p>The Knowledge Test and the Initiative adjustment are not yet automated.</p>",
+                    "effects": [
+                        {
+                            "name": "Marked for Death"
+                        }
+                    ]
                 }
             }
         },
@@ -218,7 +223,7 @@
                 "Backstab": {
                     "name": "Backstab",
                     "condition": "You are attacking a target with the Flanked condition.",
-                    "description": "<p>You <strong>Strike</strong> with your weapon against a @Condition[flanked] target, dealing @Rule[action.deadly] damage.</p>"
+                    "description": "<p>You @Rule[action.strike] with your weapon against a @Condition[flanked] target, dealing @Rule[action.deadly] damage.</p>"
                 }
             }
         },
@@ -275,7 +280,7 @@
                 },
                 "Exploit Opening": {
                     "name": "Exploit Opening",
-                    "description": "<p>You focus and make an @Rule[action.accurate] <strong>Strike</strong> with your weapon against a target that is @Condition[flanked] and engaged by your Companion.</p>"
+                    "description": "<p>You focus and make an @Rule[action.accurate] @Rule[action.strike] with your weapon against a target that is @Condition[flanked] and engaged by your Companion.</p>"
                 }
             }
         },
@@ -285,7 +290,7 @@
             "actions": {
                 "Berserk Strike": {
                     "name": "Berserk Strike",
-                    "description": "<p>You imbue your strike with momentum and intensity, increasing the <strong>Damage Bonus</strong> of your strike according to your missing @Rule[resource.health].</p><ul><li><p>If your <strong>Health</strong> is below 75%, your <strong>Strike</strong> deals <strong>+1 Damage</strong></p></li><li><p>If your <strong>Health</strong> is below 50%, your <strong>Strike</strong> deals <strong>+2 Damage</strong></p></li><li><p>If your <strong>Health</strong> is below 25%, your <strong>Strike</strong> deals <strong>+3 Damage</strong></p></li></ul><p>This damage bonus is doubled if you are using a <strong>Two-Handed</strong> weapon.</p>"
+                    "description": "<p>You imbue your strike with momentum and intensity, increasing the <strong>Damage Bonus</strong> of your strike according to your missing @Rule[resource.health].</p><ul><li><p>If your <strong>Health</strong> is below 75%, your @Rule[action.strike] deals <strong>+1 Damage</strong></p></li><li><p>If your <strong>Health</strong> is below 50%, your @Rule[action.strike] deals <strong>+2 Damage</strong></p></li><li><p>If your <strong>Health</strong> is below 25%, your @Rule[action.strike] deals <strong>+3 Damage</strong></p></li></ul><p>This damage bonus is doubled if you are using a <strong>Two-Handed</strong> weapon.</p>"
                 }
             }
         },
@@ -307,7 +312,7 @@
         },
         "Blightcaller": {
             "name": "Blightcaller",
-            "description": "<p>Life is growth without restraint, and growth unchecked festers. Spells you compose with the <strong>Rune of Life</strong> become spells of blight. They deal @Rule[damageType.poison] damage to @Rule[resource.health] instead of restoring it, and are resisted by @Rule[defense.fortitude].</p>"
+            "description": "<p>Life is growth without restraint, and growth unchecked festers. Your command of the <strong>Rune of Life</strong> has turned toward blight. Spells you compose with it deal @Rule[damageType.poison] damage to @Rule[resource.health] and are resisted by @Rule[defense.fortitude]. You may still compose them to restore @Rule[resource.health], but you suffer one @Rule[dice.bane] when you do.</p>"
         },
         "Blood Frenzy": {
             "name": "Blood Frenzy",
@@ -361,7 +366,7 @@
         },
         "Cadence": {
             "name": "Cadence",
-            "description": "<p>You are drilled in performing sequences of melee attacks with rhythmic precision. When you <strong>Strike</strong> multiple times in sequence using a one-handed melee weapon you gain a stacking @Rule[dice.boon]{+1 Boon} for each successive attack.</p>"
+            "description": "<p>You are drilled in performing sequences of melee attacks with rhythmic precision. When you @Rule[action.strike] multiple times in sequence using a one-handed melee weapon you gain a stacking @Rule[dice.boon]{+1 Boon} for each successive attack.</p>"
         },
         "Camaraderie": {
             "name": "Camaraderie",
@@ -369,7 +374,7 @@
             "actions": {
                 "Camaraderie": {
                     "name": "Camaraderie",
-                    "description": "<p>Following a @Action[default rest], you find the common ground you share with each of your companions. You make a @Rule[skill.society] check against the @Rule[defense.madness] of each of them. Upon a success they shed <strong>Madness</strong> equal to half your @Rule[ability.wisdom], or your full @Rule[ability.wisdom] upon a @Rule[dice.criticalSuccess].</p>"
+                    "description": "<p>Following a @Action[default rest], you find the common ground you share with each of your companions. You make a @Rule[skill.society] check against the @Rule[defense.madness] of each of them. Upon a success they recover <strong>Madness</strong> equal to half your @Rule[ability.wisdom], or your full @Rule[ability.wisdom] upon a @Rule[dice.criticalSuccess].</p>"
                 }
             }
         },
@@ -387,7 +392,7 @@
             "actions": {
                 "Challenge": {
                     "name": "Challenge",
-                    "description": "<p>You single out a worthy foe, binding them to a duel through the sheer force of your presence. The target becomes your <strong>Challenged</strong> rival until <strong>Combat</strong> ends, until they are defeated, or until you <strong>Challenge</strong> a different foe. You may have only one <strong>Challenged</strong> rival at a time.</p><p>While your <strong>Challenged</strong> rival is the only enemy you are engaged with, your immersion in the duel deepens: at the end of each of your turns you gain stacking <strong>+1 Bonus Damage</strong> to your melee <strong>Strikes</strong> against that rival, to a maximum equal to your @Rule[ability.presence]. This bonus resets to zero if the duel is broken, which happens if another enemy engages you, if your rival escapes your @Rule[movement.engagement], or if you <strong>Strike</strong> any other creature.</p>",
+                    "description": "<p>You single out a worthy foe, binding them to a duel through the sheer force of your presence. The target becomes your <strong>Challenged</strong> rival until <strong>Combat</strong> ends, until they are defeated, or until you <strong>Challenge</strong> a different foe. You may have only one <strong>Challenged</strong> rival at a time.</p><p>While your <strong>Challenged</strong> rival is the only enemy you are engaged with, your immersion in the duel deepens: at the end of each of your turns you gain stacking <strong>+1 Bonus Damage</strong> to your melee @Rule[action.strike]{Strikes} against that rival, to a maximum equal to your @Rule[ability.presence]. This bonus resets to zero if the duel is broken, which happens if another enemy engages you, if your rival escapes your @Rule[movement.engagement], or if you @Rule[action.strike] any other creature.</p>",
                     "effects": [
                         {
                             "name": "Dominance"
@@ -410,7 +415,7 @@
             "actions": {
                 "Charged Bolt": {
                     "name": "Charged Bolt",
-                    "description": "<p>You perform an @Rule[action.empowered] <strong>Talisman</strong> attack against a single target.</p>"
+                    "description": "<p>You perform a @Rule[action.massive] @Rule[action.talisman] attack against a single target.</p>"
                 }
             }
         },
@@ -420,7 +425,7 @@
             "actions": {
                 "Chastening Blow": {
                     "name": "Chastening Blow",
-                    "description": "<p>You perform a deliberately non-lethal weapon <strong>Strike</strong> which deals its damage to the target's @Rule[resource.morale] rather than their @Rule[resource.health].</p>"
+                    "description": "<p>You perform a deliberately non-lethal weapon @Rule[action.strike] which deals its damage to the target's @Rule[resource.morale] rather than their @Rule[resource.health].</p>"
                 }
             }
         },
@@ -439,13 +444,17 @@
                 }
             }
         },
+        "Chokehold": {
+            "name": "Chokehold",
+            "description": "<p>Your grip closes around the throat. A creature you @Action[Compendium.crucible.talent.Item.grapple000000000 grapple] is also @Condition[silenced] for as long as your Grapple holds, leaving it unable to perform any action with the @Rule[action.vocal] tag or to cast a <strong>Spell</strong> which includes a metamagic <strong>Inflection</strong>.</p>"
+        },
         "Clarify Intent": {
             "name": "Clarify Intent",
-            "description": "You use apply your situational awareness and persuasiveness to rapidly communicate a plan of action to an ally.",
+            "description": "<p>You apply your situational awareness and persuasiveness to rapidly communicate a plan of action to an ally.</p>",
             "actions": {
                 "Clarify Intent": {
                     "name": "Clarify Intent",
-                    "description": "<p>You explain your intentions to an ally within <strong>12 feet</strong>. Make an @Rule[skill.diplomacy] <strong>Skill</strong> attack against your ally's @Rule[defense.madness]. If successful they gain @Rule[resource.focus]{+1 Focus} and @Rule[dice.boon]{+1 Boon} to actions made during their next turn.</p>",
+                    "description": "<p>You explain your intentions to an ally within <strong>12 feet</strong>. Make a @Rule[skill.diplomacy] <strong>Skill</strong> attack against your ally's @Rule[defense.madness]. If successful, they gain @Rule[resource.focus]{+1 Focus} and @Rule[dice.boon]{+1 Boon} to actions made during their next turn.</p>",
                     "effects": [
                         {
                             "name": "Clarify Intent"
@@ -499,6 +508,22 @@
             "name": "Compelling Illusion",
             "description": "<p>To you, the key to a successful illusion is not in its meticulous construction, but in the conviction of your self-belief. Your usage of the <strong>Rune of Illusion</strong> scales with @Rule[ability.presence] instead of @Rule[ability.intellect].</p>"
         },
+        "Composed Resistance": {
+            "name": "Composed Resistance",
+            "description": "<p>Your composure is a weapon of its own. When a foe's attempt to break you fails, your unshaken poise in the face of it leaves them off-put and uncertain.</p>",
+            "actions": {
+                "Composed Resistance": {
+                    "name": "Composed Resistance",
+                    "condition": "You resisted an attack against your Reflex, Fortitude, or Willpower.",
+                    "description": "<p>As a @Rule[action.reaction] when you resist an attack that targeted your @Rule[defense.reflex], @Rule[defense.fortitude], or @Rule[defense.willpower] defense, your poise unsettles your attacker. Make a @Rule[skill.diplomacy] skill attack against the @Rule[defense.willpower] defense of the creature which made the attack. On a success, it becomes @Condition[disoriented] until the end of its next turn.</p>",
+                    "effects": [
+                        {
+                            "name": "Disoriented"
+                        }
+                    ]
+                }
+            }
+        },
         "Concussive Blows": {
             "name": "Concussive Blows",
             "description": "<p>Your physical power wielding melee weapons which deal <strong>Bludgeoning</strong> damage can cause the @Condition[staggered] condition on @Rule[dice.criticalSuccess]{Critical Hits} which deal damage to @Rule[resource.health].</p><p>The @Condition[staggered] effect lasts for <strong>1 Round</strong> and reduces your target's maximum @Rule[resource.action] by 2.</p>"
@@ -518,7 +543,7 @@
                 "Counter Evade": {
                     "name": "Counter Evade",
                     "condition": "You Dodge an incoming melee Strike.",
-                    "description": "<p>When you defend against a melee attack with a @Rule[defense.dodge], you may expend @Rule[resource.focus] to retaliate with a reduced-cost <strong>Strike</strong> using your mainhand weapon.</p>"
+                    "description": "<p>When you defend against a melee attack with a @Rule[defense.dodge], you may expend @Rule[resource.focus] to retaliate with a reduced-cost @Rule[action.strike] using your mainhand weapon.</p>"
                 }
             }
         },
@@ -529,7 +554,7 @@
                 "Counter Riposte": {
                     "name": "Counter Riposte",
                     "condition": "You Parry an incoming melee Strike.",
-                    "description": "<p>When you defend against a melee attack with a @Rule[defense.parry], you may react and expend @Rule[resource.focus] to retaliate with a reduced-cost <strong>Strike</strong> which is @Rule[action.accurate].</p>"
+                    "description": "<p>When you defend against a melee attack with a @Rule[defense.parry], you may react and expend @Rule[resource.focus] to retaliate with a reduced-cost @Rule[action.strike] which is @Rule[action.accurate].</p>"
                 }
             }
         },
@@ -540,7 +565,7 @@
                 "Counter Strike": {
                     "name": "Counter Strike",
                     "condition": "You Block an incoming melee Strike.",
-                    "description": "<p>When you defend against a melee attack with a @Rule[defense.block] you may expend @Rule[resource.focus] to retaliate with a reduced-cost <strong>Strike</strong> using a melee weapon.</p>"
+                    "description": "<p>When you defend against a melee attack with a @Rule[defense.block] you may expend @Rule[resource.focus] to retaliate with a reduced-cost @Rule[action.strike] using a melee weapon.</p>"
                 }
             }
         },
@@ -552,6 +577,43 @@
                     "name": "Counterspell",
                     "condition": "Another creature which you can see is casting a spell.",
                     "description": "<p>You form arcane energy into a countervailing spellcraft, targeting a spellcaster you can see within <strong>30 feet</strong>.</p><p>Designate a <strong>Rune</strong> and <strong>Gesture</strong> which you know to attempt to counter the spell. Choosing a <strong>Rune</strong> which is opposed to one used in the spell grants @Rule[dice.boon]{+2 Boons} to your attempt. Selecting the identical <strong>Gesture</strong> as the one being cast also adds @Rule[dice.boon]{+2 Boons} to your attempt.</p><p>Perform a @Rule[action.harmless] <strong>Spell</strong> attack against your target's @Rule[defense.willpower] defense. If your roll exceeds their defense, the spell is countered and its magic is nullified, producing no effects.</p>"
+                }
+            }
+        },
+        "Crosscut": {
+            "name": "Crosscut",
+            "description": "<p>You have mastered sweeping both of your weapons through a single wide arc, carving through everything in your path.</p>",
+            "actions": {
+                "Crosscut": {
+                    "name": "Crosscut",
+                    "description": "<p>You scissor both blades through a wide arc in the time of a single attack, making a @Rule[action.strike] with each weapon against every creature in the area, friend or foe. Every Strike is @Rule[action.weakened].</p>"
+                }
+            }
+        },
+        "Darting Touch": {
+            "name": "Darting Touch",
+            "description": "<p>Your hand darts out faster than the eye can follow, arcane force imparted with each fleeting contact. Your use of the <strong>Touch Gesture</strong> scales using @Rule[ability.dexterity] instead of @Rule[ability.presence], and deals <strong>6 Base Damage</strong> instead of 4.</p>"
+        },
+        "Deadeye Shot": {
+            "name": "Deadeye Shot",
+            "description": "<p>You line up a single shot with total concentration, waiting for the perfect moment to release it.</p>",
+            "actions": {
+                "Deadeye Aim": {
+                    "name": "Deadeye Aim",
+                    "description": "<p>With a ranged weapon equipped, you take aim at an enemy you can see, at any distance. You gain <strong>Deadeye Aim</strong>, which you must maintain at the start of your next turn, and the enemy gains <strong>Deadeye Target</strong>, which warns that you are aiming at it. Both end at the end of your next turn, or when you release a <strong>Deadeye Shot</strong>, which you must do before you move on that turn.</p>",
+                    "effects": [
+                        {
+                            "name": "Deadeye Aim"
+                        },
+                        {
+                            "name": "Deadeye Target"
+                        }
+                    ]
+                },
+                "Deadeye Shot": {
+                    "name": "Deadeye Shot",
+                    "condition": "You took aim during a previous round, have maintained it this turn, and have not yet moved this turn.",
+                    "description": "<p>On your next turn after you take aim, once you have maintained it and before you move, you release the shot you have been lining up. You make a ranged @Rule[action.strike] against the enemy you took aim at. The Strike is @Rule[action.deadly] and @Rule[action.accurate], and its range is that of your weapon.</p>"
                 }
             }
         },
@@ -576,6 +638,10 @@
                 }
             }
         },
+        "Defiant Flame": {
+            "name": "Defiant Flame",
+            "description": "<p>Your fire burns with your refusal to yield; the harder the world presses against you, the hotter it answers. Your usage of the <strong>Rune of Flame</strong> scales with @Rule[ability.presence] instead of @Rule[ability.intellect].</p>"
+        },
         "Defiant Will": {
             "name": "Defiant Will",
             "description": "<p>As your body weakens, your mind hardens. You gain bonus @Rule[defense.willpower] defense equal to your @Rule[ability.toughness] score scaled by the proportion of @Rule[resource.health] you have lost.</p>"
@@ -598,7 +664,7 @@
             "actions": {
                 "Whirlwind": {
                     "name": "Whirlwind",
-                    "description": "<p>You become a cyclone of whirling weaponry, making <strong>Strike</strong> attacks with both weapons against every enemy within range.</p>"
+                    "description": "<p>You become a cyclone of whirling weaponry, making @Rule[action.strike]{Strikes} with both weapons against every enemy within range.</p>"
                 }
             }
         },
@@ -612,7 +678,7 @@
             "actions": {
                 "Dirty Tricks": {
                     "name": "Dirty Tricks",
-                    "description": "<p>You fling debris into the eyes of an enemy. If the <strong>Strike</strong> is successful, they are @Condition[blinded] until the end of their next <strong>Turn</strong>.</p>",
+                    "description": "<p>You fling debris into the eyes of an enemy. If the @Rule[action.strike] is successful, they are @Condition[blinded] until the end of their next <strong>Turn</strong>.</p>",
                     "effects": [
                         {
                             "name": "Dirty Tricks"
@@ -631,7 +697,7 @@
             "actions": {
                 "Disarming Strike": {
                     "name": "Disarming Strike",
-                    "description": "<p>You make a <strong>Strike</strong> against a the @Rule[defense.reflex] defense of a single target. The technique is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage. If successful, the target's mainhand weapon is <strong>Dropped</strong>.</p>"
+                    "description": "<p>You make a @Rule[action.strike] against the @Rule[defense.reflex] defense of a single target. The technique is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage. If successful, this @Rule[action.disarm] attack causes the target to drop its mainhand weapon.</p>"
                 }
             }
         },
@@ -670,7 +736,7 @@
             "actions": {
                 "Offhand Strike": {
                     "name": "Offhand Strike",
-                    "description": "<p>Immediately after you perform a basic @Action[default strike] with your mainhand weapon, you make a reduced-cost follow-up <strong>Strike</strong> with your <strong>offhand</strong> weapon.</p>"
+                    "description": "<p>Immediately after you perform a basic @Action[default strike] with your mainhand weapon, you make a reduced-cost follow-up @Rule[action.strike] with your <strong>offhand</strong> weapon.</p>"
                 }
             }
         },
@@ -680,7 +746,23 @@
             "actions": {
                 "Estocade": {
                     "name": "Estocade",
-                    "description": "<p>You deliver a precise, decisive thrust against a foe you have caught at a disadvantage. You make a <strong>Strike</strong> with your main-hand weapon which is @Rule[action.empowered] and @Rule[action.keen].</p><p>You may only perform this attack against a target who is @Condition[exposed], @Condition[prone], @Condition[slowed], @Condition[staggered], @Condition[paralyzed] or who has been disarmed of their main-hand weapon.</p>"
+                    "description": "<p>You deliver a precise, decisive thrust against a foe you have caught at a disadvantage. You make a @Rule[action.strike] with your main-hand weapon which is @Rule[action.massive] and @Rule[action.keen].</p><p>You may only perform this attack against a target who is @Condition[exposed], @Condition[prone], @Condition[slowed], @Condition[staggered], @Condition[paralyzed] or who has been disarmed of their main-hand weapon.</p>"
+                }
+            }
+        },
+        "Duplicitous Resistance": {
+            "name": "Duplicitous Resistance",
+            "description": "<p>You let your foes believe they have found the weakness they seek. When an attempt to break you fails, you feign the very opening it expected, and the deception leaves your attacker second-guessing everything it attempts.</p>",
+            "actions": {
+                "Duplicitous Resistance": {
+                    "name": "Duplicitous Resistance",
+                    "condition": "You resisted an attack against your Reflex, Fortitude, or Willpower.",
+                    "description": "<p>As a @Rule[action.reaction] when you resist an attack that targeted your @Rule[defense.reflex], @Rule[defense.fortitude], or @Rule[defense.willpower] defense, you sow doubt in your attacker with a feigned opening. Make a @Rule[skill.deception] skill attack against the @Rule[defense.willpower] defense of the creature which made the attack. On a success, it becomes @Condition[hexed] until the end of its next turn, suffering +1 @Rule[dice.bane] to all of its checks.</p>",
+                    "effects": [
+                        {
+                            "name": "Hexed"
+                        }
+                    ]
                 }
             }
         },
@@ -712,7 +794,7 @@
             "actions": {
                 "Executioner's Strike": {
                     "name": "Executioner's Strike",
-                    "description": "<p>You deliver a <strong>Strike</strong> with a two-handed weapon. If your attack is successful and your opponent is under half their maximum @Rule[resource.health], the strike is @Rule[action.deadly], and the opponent suffers the @Condition[bleeding] condition for <strong>3 Rounds</strong>, taking additional damage each round equal to your @Rule[ability.strength] score.</p>",
+                    "description": "<p>You deliver a @Rule[action.strike] with a two-handed weapon. If your attack is successful and your opponent is under half their maximum @Rule[resource.health], the strike is @Rule[action.deadly], and the opponent suffers the @Condition[bleeding] condition for <strong>3 Rounds</strong>, taking additional damage each round equal to your @Rule[ability.strength] score.</p>",
                     "effects": [
                         {
                             "name": "Executioner's Strike"
@@ -720,10 +802,6 @@
                     ]
                 }
             }
-        },
-        "Expeditious Illumination": {
-            "name": "Expeditious Illumination",
-            "description": "<p>You manifest illumination with a speed almost rivaling that of the light itself, deploying it precisely where and when it will have the greatest effect. Your usage of the <strong>Rune of Illumination</strong> scales with @Rule[ability.intellect] instead of @Rule[ability.presence].</p>"
         },
         "Exploit Despair": {
             "name": "Exploit Despair",
@@ -742,7 +820,7 @@
         },
         "Eye of the Storm": {
             "name": "Eye of the Storm",
-            "description": "<p>After you @Action[default delay] your turn, gain @Rule[dice.boon]{+2 Boons} on any <strong>Strike</strong> or <strong>Spell</strong> attack against an enemy that you allowed to act before you that round.</p>"
+            "description": "<p>After you @Action[default delay] your turn, gain @Rule[dice.boon]{+2 Boons} on any @Rule[action.strike] or <strong>Spell</strong> attack against an enemy that you allowed to act before you that round.</p>"
         },
         "Fan of Arrows": {
             "name": "Fan of Arrows",
@@ -760,7 +838,7 @@
             "actions": {
                 "Feinting Strike": {
                     "name": "Feinting Strike",
-                    "description": "<p>You feint with your mainhand weapon, making a @Rule[skill.deception] attack against the target's @Rule[defense.reflex] defense. You immediately make a <strong>Strike</strong> with your <strong>offhand</strong> weapon.</p><p>If your deception was successful, you gain @Rule[dice.boon]{+2 Boons} to your <strong>Strike</strong> and it deals an additional <strong>+6 Damage</strong>.</p>"
+                    "description": "<p>You feint with your mainhand weapon, making a @Rule[skill.deception] attack against the target's @Rule[defense.reflex] defense. You immediately make a @Rule[action.strike] with your <strong>offhand</strong> weapon.</p><p>If your deception was successful, you gain @Rule[dice.boon]{+2 Boons} to your @Rule[action.strike] and it deals an additional <strong>+6 Damage</strong>.</p>"
                 }
             }
         },
@@ -774,7 +852,7 @@
             "actions": {
                 "Ferocious Leap": {
                     "name": "Ferocious Leap",
-                    "description": "<p>You <strong>Jump</strong> up to <strong>10 feet</strong>, delivering a <strong>Strike</strong> against an enemy within melee range of where you land. Your movement ignores difficult terrain and is not blocked by enemy creatures.</p>"
+                    "description": "<p>You <strong>Jump</strong> up to <strong>10 feet</strong>, delivering a @Rule[action.strike] against an enemy within melee range of where you land. Your movement ignores difficult terrain and is not blocked by enemy creatures.</p>"
                 }
             }
         },
@@ -795,11 +873,11 @@
         },
         "Flaming Arrow": {
             "name": "Flaming Arrow",
-            "description": "<p>You take time to light and loose an arrow covered in flammable pitch. This shot takes longer but is very damaging to creatures and structures.</p>",
+            "description": "<p>You take time to light and loose an arrow covered in flammable pitch. This shot takes longer, but its flames harm creatures and structures which shrug off an ordinary arrowhead.</p>",
             "actions": {
                 "Flaming Arrow": {
                     "name": "Flaming Arrow",
-                    "description": "<p>You loose an @Rule[action.empowered] ranged strike using a <strong>Projectile</strong> weapon which deals <strong>Fire</strong> damage upon impact.</p>"
+                    "description": "<p>You loose an @Rule[action.empowered] ranged strike using a @Rule[action.projectile] weapon which deals @Rule[damageType.fire] damage upon impact.</p>"
                 }
             }
         },
@@ -843,7 +921,7 @@
             "actions": {
                 "Flurry": {
                     "name": "Flurry",
-                    "description": "<p>You <strong>Strike</strong> twice with each weapon, but each strike is @Rule[action.difficult].</p>"
+                    "description": "<p>You @Rule[action.strike] twice with each weapon, but each strike is @Rule[action.difficult].</p>"
                 }
             }
         },
@@ -853,7 +931,7 @@
             "actions": {
                 "Flying Kick": {
                     "name": "Flying Kick",
-                    "description": "<p><strong>Move</strong> forward at least <strong>3 feet</strong> and up to your @Rule[movement.stride] in a straight line to kick an enemy with an @Rule[action.empowered] <strong>Strike</strong>.</p>"
+                    "description": "<p>As part of this @Rule[action.movement] action, move forward at least <strong>3 feet</strong> and up to your @Rule[movement.stride] in a straight line to kick an enemy with an @Rule[action.empowered] @Rule[action.strike].</p>"
                 }
             }
         },
@@ -863,7 +941,7 @@
         },
         "Focused Anticipation": {
             "name": "Focused Anticipation",
-            "description": "<p>Anticipation leads to decisive action. When you have the highest <strong>Initiative</strong> score for a round of combat, you gain @Rule[resource.focus]{+1 Focus}.</p><p></p>"
+            "description": "<p>Anticipation leads to decisive action. When you have the highest <strong>Initiative</strong> score for a round of combat, you gain @Rule[resource.focus]{+1 Focus}.</p>"
         },
         "Forensic Reconstruction": {
             "name": "Forensic Reconstruction",
@@ -899,7 +977,7 @@
         },
         "Gambit": {
             "name": "Gambit",
-            "description": "<p>You fight by the odds and every exchange is a wager. You read your opponent's intent, make risky bets to goad them into overcommitting, then stake everything on a game-changing payout. You trust your gut, wits, and some arcane chicanery to tilt the odds in your favor, gaining the following benefits:</p><ul><li><p><em>The Tell.</em> You see a blow before it is thrown. Your @Rule[defense.dodge] defense is calculated using your @Rule[ability.intellect] instead of @Rule[ability.dexterity], if your @Rule[ability.intellect] is higher.</p></li><li><p><em>Loaded Dice.</em> Fortune bends to those who help it along. Once per round, the first time you roll a 1 on any die, that die is rerolled and you keep the new result.</p></li><li><p><em>Ante Up.</em> When you make a @Action[default strike], you can choose to wager additional @Rule[dice.bane]{Banes} against yourself. If the <strong>Strike</strong> hits an enemy, you gain <strong>Gambit</strong> charges equal to the number of @Rule[dice.bane]{Banes} you wagered. These charges accumulate until the end of <strong>Combat</strong> or until spent.</p></li></ul>",
+            "description": "<p>You fight by the odds and every exchange is a wager. You read your opponent's intent, make risky bets to goad them into overcommitting, then stake everything on a game-changing payout. You trust your gut, wits, and some arcane chicanery to tilt the odds in your favor, gaining the following benefits:</p><ul><li><p><em>The Tell.</em> You see a blow before it is thrown. Your @Rule[defense.dodge] defense is calculated using your @Rule[ability.intellect] instead of @Rule[ability.dexterity], if your @Rule[ability.intellect] is higher.</p></li><li><p><em>Loaded Dice.</em> Fortune bends to those who help it along. Once per round, the first time you roll a 1 on any die, that die is rerolled and you keep the new result.</p></li><li><p><em>Ante Up.</em> When you make a @Action[default strike], you can choose to wager additional @Rule[dice.bane]{Banes} against yourself. If the @Rule[action.strike] hits an enemy, you gain <strong>Gambit</strong> charges equal to the number of @Rule[dice.bane]{Banes} you wagered. These charges accumulate until the end of <strong>Combat</strong> or until spent.</p></li></ul>",
             "actions": {
                 "All-In": {
                     "name": "All-In",
@@ -965,7 +1043,7 @@
         },
         "Gesture: Strike": {
             "name": "Gesture: Strike",
-            "description": "<p>You empower a direct close-range attack with the arcane essence of a <strong>Rune</strong>, performing a <strong>Strike</strong> with your equipped weapon.</p><p>The <strong>Strike</strong> gesture scales using @Rule[ability.strength] and deal damage based on your used weapon but with the damage type of the incorporated <strong>Rune</strong>. This gesture does not require any free hand and has a base cost of <strong>1 Focus</strong> in addition to the @Rule[resource.action] cost of your weapon <strong>Strike</strong>.</p>"
+            "description": "<p>You empower a direct close-range attack with the arcane essence of a <strong>Rune</strong>, performing a @Rule[action.strike] with your equipped weapon.</p><p>The <strong>Strike</strong> gesture scales using @Rule[ability.strength] and deal damage based on your used weapon but with the damage type of the incorporated <strong>Rune</strong>. This gesture does not require any free hand and has a base cost of <strong>1 Focus</strong> in addition to the @Rule[resource.action] cost of your weapon @Rule[action.strike].</p>"
         },
         "Gesture: Surge": {
             "name": "Gesture: Surge",
@@ -977,7 +1055,7 @@
         },
         "Gladiator": {
             "name": "Gladiator",
-            "description": "<p>Once per <strong>Round</strong>, you can make a @Rule[action.reaction] which incorporates a <strong>Strike</strong> attack without spending any @Rule[resource.focus].</p>"
+            "description": "<p>Once per <strong>Round</strong>, you can make a @Rule[action.reaction] which incorporates a @Rule[action.strike] without spending any @Rule[resource.focus].</p>"
         },
         "Grainwork": {
             "name": "Grainwork",
@@ -1014,7 +1092,7 @@
             "actions": {
                 "Hamstring": {
                     "name": "Hamstring",
-                    "description": "<p>You make <strong>Strike</strong> attack which is @Rule[action.difficult], but if successful, inflicts the @Condition[slowed] condition for <strong>3 Rounds</strong>.</p>",
+                    "description": "<p>You make a @Rule[action.strike] which is @Rule[action.difficult], but if successful, inflicts the @Condition[slowed] condition for <strong>3 Rounds</strong>.</p>",
                     "effects": [
                         {
                             "name": "Hamstring"
@@ -1033,7 +1111,7 @@
             "actions": {
                 "Headbutt": {
                     "name": "Headbutt",
-                    "description": "<p>Make an unarmed <strong>Strike</strong> against the @Rule[defense.fortitude] defense of an adjacent enemy. If your <strong>Initiative</strong> is superior to that of your target, you gain @Rule[dice.boon]{+1 Boon} to this attack.</p><p>The attack is @Rule[action.difficult] and only deals @Rule[action.weakened] damage, but if successful it inflicts the @Condition[staggered] for <strong>1 Round</strong>.</p><p>This action always uses an <strong>Unarmed</strong> weapon, even if your weapon slots are otherwise occupied.</p>",
+                    "description": "<p>Make an unarmed @Rule[action.strike] against the @Rule[defense.fortitude] defense of an adjacent enemy. If your <strong>Initiative</strong> is superior to that of your target, you gain @Rule[dice.boon]{+1 Boon} to this attack.</p><p>The attack is @Rule[action.difficult] and only deals @Rule[action.slight] damage, but if successful it inflicts the @Condition[staggered] for <strong>1 Round</strong>.</p><p>This action always uses an <strong>Unarmed</strong> weapon, even if your weapon slots are otherwise occupied.</p>",
                     "effects": [
                         {
                             "name": "Headbutt"
@@ -1066,6 +1144,16 @@
                 }
             }
         },
+        "Healer's Vigil": {
+            "name": "Healer's Vigil",
+            "description": "<p>You know the rhythms of a healer's watch: when to change a dressing, when to clean a wound, when to rest your own eyes. Companions in your care mend faster through the night.</p>",
+            "actions": {
+                "Healer's Vigil": {
+                    "name": "Healer's Vigil",
+                    "description": "<p>During a @Action[default rest], you tend to the injuries of your companions between your own hours of sleep. You make a @Rule[skill.medicine] check against the @Rule[defense.wounds] of each of them. Upon a success they recover <strong>Wounds</strong> equal to half your @Rule[ability.wisdom], or your full @Rule[ability.wisdom] upon a @Rule[dice.criticalSuccess].</p>"
+                }
+            }
+        },
         "Hearthwork": {
             "name": "Hearthwork",
             "description": "<p>You are the one who makes sure everyone has eaten. A hot bowl pressed into the hands of a companion at the end of a bad day is the whole of your craft, and you have never let one go to sleep hungry.</p>",
@@ -1083,7 +1171,7 @@
             "actions": {
                 "Heavy Strike": {
                     "name": "Heavy Strike",
-                    "description": "<p>You unleash a powerful <strong>Strike</strong> with your mainhand weapon. The attack is slower to execute, but is @Rule[action.empowered] to deliver additional damage.</p>"
+                    "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
                 }
             }
         },
@@ -1113,15 +1201,15 @@
         },
         "Impenetrable Guard": {
             "name": "Impenetrable Guard",
-            "description": "<p>Your defenses frustrate attackers who struggle to find a gap in your guard. When an enemy's <strong>Strike</strong> against you results in a @Rule[defense.block] or <strong>Glancing Blow</strong>, that enemy suffers @Rule[dice.bane]{+1 Bane} on their next <strong>Strike</strong> against you.</p>"
+            "description": "<p>Your defenses frustrate attackers who struggle to find a gap in your guard. When an enemy's @Rule[action.strike] against you results in a @Rule[defense.block] or <strong>Glancing Blow</strong>, that enemy suffers @Rule[dice.bane]{+1 Bane} on their next @Rule[action.strike] against you.</p>"
         },
         "Impetus": {
             "name": "Impetus",
             "description": "<p>You are gifted at exploiting the slowness with which others think. If you are first in <strong>Initiative</strong> order during a round of <strong>Combat</strong>, you gain +1 current and maximum @Rule[resource.action].</p>"
         },
-        "Inexorable Flame": {
-            "name": "Inexorable Flame",
-            "description": "<p>You recognize that fire can spread with inevitable and unstoppable purpose. Your usage of the <strong>Rune of Flame</strong> scales with @Rule[ability.wisdom] instead of @Rule[ability.intellect].</p>"
+        "Inevitable Opening": {
+            "name": "Inevitable Opening",
+            "description": "<p>You play the long game, letting your foes commit themselves while you wait for the weakness that must eventually show. After you @Action[default delay] your turn, the first Strike or Spell attack you make that round which hits or glances an enemy that acted before you leaves that enemy @Condition[exposed] until the end of its next turn.</p>"
         },
         "Infiltrator": {
             "name": "Infiltrator",
@@ -1137,7 +1225,7 @@
         },
         "Inflection: Elude": {
             "name": "Inflection: Elude",
-            "description": "<p>Enhance a spell to make it more difficult for an enemy to retaliate against its casting. This spell does not provide any opportunity to make reactions that involve <strong>Strike</strong> attacks, regardless of the results of the spell.</p>"
+            "description": "<p>Enhance a spell to make it more difficult for an enemy to retaliate against its casting. This spell does not provide any opportunity to make reactions that involve @Rule[action.strike]{Strikes}, regardless of the results of the spell.</p>"
         },
         "Inflection: Extend": {
             "name": "Inflection: Extend",
@@ -1145,7 +1233,7 @@
         },
         "Inflection: Negate": {
             "name": "Inflection: Negate",
-            "description": "<p>Invert the effect of a spell. A @Spell[life.touch] spell which normally heals a target becomes a @Spell[life.touch.negate] spell, dealing <strong>Poison</strong> damage instead. A @Spell[death.ward] spell which normally increases resistance to <strong>Corruption</strong> damage becomes a @Spell[death.ward.negate] spell, inflicting vulnerability to <strong>Corruption</strong> damage upon an enemy instead.</p><section class=\"construction\"><p>The effects of the Negate inflection are not yet automated for Playtest 1. This inflection is included as an example of the intended direction for the Spellcraft system.</p></section>"
+            "description": "<p>Invert the effect of a spell. A spell whose Gesture deals damage to its targets instead quenches its element. Rather than dealing damage, it makes a check against the lowest <strong>Removal DC</strong> among the damage-over-time effects of its damage type affecting each target, ending every such effect whose Removal DC the check exceeds. A @Spell[flame.touch.negate] spell extinguishes <strong>Burning</strong>, and a @Spell[life.touch.negate] spell purges <strong>Poisoned</strong>.</p><p>A @Spell[death.aspect.negate] spell becomes a curse, inflicting vulnerability to <strong>Corruption</strong> damage upon its target.</p><h3 class=\"divider\">Playtest Notes</h3><p>The Negate inflection does not yet alter the Ward, Create, Conjure, Sense, Aura, or Strike Gestures.</p>"
         },
         "Inflection: Pull": {
             "name": "Inflection: Pull",
@@ -1159,6 +1247,10 @@
             "name": "Inflection: Quicken",
             "description": "<p>Enhance a spell by hastening the speed with which it can be cast, at the expense of increased @Rule[resource.focus]. The <strong>Quicken</strong> inflection reduces the @Rule[resource.action] cost of a spell by 1 while increasing its @Rule[resource.focus] cost by 1 in exchange.</p>"
         },
+        "Inflection: Reach": {
+            "name": "Inflection: Reach",
+            "description": "<p>Enhance a <strong>Spell</strong> by projecting its power farther at the cost of <strong>1 Action</strong> and <strong>1 Focus</strong>.</p><p>Spells which affect a distant target or region, or which carry you to a distant location, have their range doubled, including any range provided by your weapon. Spells which produce a region anchored to yourself have the distance of that region increased by half.</p>"
+        },
         "Inflection: React": {
             "name": "Inflection: React",
             "description": "<p>Instinctually compose a spell as a @Rule[action.reaction] in response to some other action that you observe. The <strong>React</strong> inflection increases the @Rule[resource.focus] cost of a spell by 2.</p>"
@@ -1169,7 +1261,7 @@
         },
         "Inquisitor": {
             "name": "Inquisitor",
-            "description": "<p>You are an expert in combat against magic users, trained to conserve your energy and strike at the precise moment to thwart an incantation.</p><p>The cost of your @Action[default reactiveStrike] is reduced by an additional @Rule[resource.action]{1 Action} but always costs @Rule[resource.focus]{1 Focus}. When you <strong>Strike</strong> an enemy in reaction to them casting a spell, a successful hit drains @Rule[resource.focus]{1 Focus} from that enemy and refunds your own; on a @Rule[dice.criticalSuccess]{Critical Hit} their spell is interrupted and the magic is lost.</p>",
+            "description": "<p>You are an expert in combat against magic users, trained to conserve your energy and strike at the precise moment to thwart an incantation.</p><p>The cost of your @Action[default reactiveStrike] is reduced by an additional @Rule[resource.action]{1 Action} but always costs @Rule[resource.focus]{1 Focus}. When you @Rule[action.strike] an enemy in reaction to them casting a spell, a successful hit drains @Rule[resource.focus]{1 Focus} from that enemy and refunds your own; on a @Rule[dice.criticalSuccess]{Critical Hit} their spell is interrupted and the magic is lost.</p>",
             "actions": {
                 "Abjure": {
                     "name": "Abjure",
@@ -1198,7 +1290,7 @@
         },
         "Intellectual Superiority": {
             "name": "Intellectual Superiority",
-            "description": "<p>It is sometimes a marvel how slowly others around you think. You gain @Rule[dice.boon]{+1 Boon} on any <strong>Strike</strong> or <strong>Spell</strong> attack against an enemy lower than you in <strong>Initiative</strong> order.</p>"
+            "description": "<p>It is sometimes a marvel how slowly others around you think. You gain @Rule[dice.boon]{+1 Boon} on any @Rule[action.strike] or <strong>Spell</strong> attack against an enemy lower than you in <strong>Initiative</strong> order.</p>"
         },
         "Intercept": {
             "name": "Intercept",
@@ -1258,7 +1350,7 @@
         },
         "Iron Resolve": {
             "name": "Iron Resolve",
-            "description": "<p>Your physical resilience makes you too tough to be deeply affected by a powerful blow. The @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against you is increased by +1, making you harder to critically hit.</p>"
+            "description": "<p>Your physical resilience makes you too tough to be deeply affected by a powerful blow. The @Rule[dice.criticalSuccessThreshold] for @Rule[action.strike]{Strikes} against you is increased by +1, making you harder to critically hit.</p>"
         },
         "Irrepressible Spirit": {
             "name": "Irrepressible Spirit",
@@ -1301,6 +1393,22 @@
             "name": "Kineturge",
             "description": "<p>You are highly skilled in weaving the <strong>Rune of Kinesis</strong>. When you cast a <strong>Spell</strong> or use an action that involves this <strong>Rune</strong>, your @Rule[dice.criticalSuccess]{Critical Hits} which deal damage cause the @Condition[bleeding] condition.</p><p>The <strong>Bleeding</strong> effect lasts for <strong>1 Round</strong> and deals the ability score your <strong>Rune of Kinesis</strong> scales with as additional <strong>Piercing</strong> damage to @Rule[resource.health].</p>"
         },
+        "Knockout Blow": {
+            "name": "Knockout Blow",
+            "description": "<p>You know how to fell an unsuspecting foe with a single, carefully placed blow, leaving them senseless rather than slain.</p>",
+            "actions": {
+                "Knockout Blow": {
+                    "name": "Knockout Blow",
+                    "condition": "Your target is unaware of you.",
+                    "description": "<p>You make a single @Rule[action.harmless] @Rule[action.strike] with the maximum of @Rule[dice.boon]{+6 Boons} against a creature which is @Condition[unaware] of you. If the Strike deals enough damage to reduce the creature to half of its maximum @Rule[resource.health] or less, it instead becomes @Condition[asleep] for <strong>10 minutes</strong>. Otherwise it takes no damage.</p>",
+                    "effects": [
+                        {
+                            "name": "Knocked Out"
+                        }
+                    ]
+                }
+            }
+        },
         "Last Stand": {
             "name": "Last Stand",
             "description": "<p>You can muster the toughness and courage to fight on and stand your ground against improbable odds.</p>",
@@ -1322,7 +1430,7 @@
             "actions": {
                 "Leg Sweep": {
                     "name": "Leg Sweep",
-                    "description": "<p>You make a <strong>Strike</strong> attack with your mainhand weapon. This technique is @Rule[action.difficult] to execute and deals reduced damage, but if successful renders your target @Condition[prone].</p>",
+                    "description": "<p>You make a @Rule[action.strike] with your mainhand weapon. This technique is @Rule[action.difficult] to execute and deals @Rule[action.slight] damage, but if successful renders your target @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Leg Sweep"
@@ -1343,13 +1451,24 @@
             "name": "Lightbringer",
             "description": "<p>You are highly skilled in weaving the <strong>Rune of Illumination</strong>. When you cast a <strong>Spell</strong> or use an action that involves this <strong>Rune</strong>, your @Rule[dice.criticalSuccess]{Critical Hits} which deal damage cause the @Condition[irradiated] condition.</p><p>The <strong>Irradiated</strong> effect lasts for <strong>1 Round</strong> and deals the ability score your <strong>Rune of Illumination</strong> scales with as <strong>Radiant</strong> damage to both @Rule[resource.health] and @Rule[resource.morale].</p>"
         },
+        "Living Shield": {
+            "name": "Living Shield",
+            "description": "<p>The creature caught in your grip is as much a shield as it is a captive. When an attack comes for you, you wrench the foe held in your @Action[Compendium.crucible.talent.Item.grapple000000000 grapple] into its path.</p>",
+            "actions": {
+                "Living Shield": {
+                    "name": "Living Shield",
+                    "condition": "You have a creature Grappled.",
+                    "description": "<p>As a @Rule[action.reaction] when you are hit or glanced by a single-target attack or spell that targeted your <strong>Physical Defense</strong>, you may haul the creature you are grappling into its path, causing that creature to become the target of the attack instead.</p><p>The attack is negated and re-evaluated against the grappled creature's @Rule[defense.physical]{Physical Defense} using the same dice rolls from the original attack. The consequences of the attack are resolved according to this new result with the grappled creature as its target. You cannot use Living Shield against an attack made by the creature you are grappling.</p>"
+                }
+            }
+        },
         "Lunge": {
             "name": "Lunge",
             "description": "<p>You know how to wield light weapons fluidly with a high degree of maneuverability and grace in combat.</p>",
             "actions": {
                 "Lunge": {
                     "name": "Lunge",
-                    "description": "<p>You dart forward nimbly, attacking with sudden and unexpected swiftness to perform a <strong>Strike</strong> with a weapon which scales using @Rule[ability.dexterity] against a single target, with an increased range of <strong>+2 feet</strong>.</p><p>The attack is @Rule[action.difficult], but you do not move from your current position nor does this attack provoke a @Action[default reactiveStrike].</p>"
+                    "description": "<p>You dart forward nimbly, attacking with sudden and unexpected swiftness to perform a @Rule[action.strike] with a weapon which scales using @Rule[ability.dexterity] against a single target, with an increased range of <strong>+2 feet</strong>.</p><p>The attack is @Rule[action.difficult], but you do not move from your current position nor does this attack provoke a @Action[default reactiveStrike].</p>"
                 }
             }
         },
@@ -1359,7 +1478,7 @@
             "actions": {
                 "Mark Prey": {
                     "name": "Mark Prey",
-                    "description": "<p>You <strong>Strike</strong> using a special shot. If your attack is successful the target is @Condition[exposed] for the next <strong>3 Rounds</strong>.</p>",
+                    "description": "<p>You @Rule[action.strike] using a special shot. If your attack is successful the target is @Condition[exposed] for the next <strong>3 Rounds</strong>.</p>",
                     "effects": [
                         {
                             "name": "Marked"
@@ -1380,6 +1499,10 @@
             "name": "Mental Fortress",
             "description": "<p>Your strong will makes you exceedingly difficult to influence. You gain +1 to your @Rule[defense.willpower] defense and <strong>+5 Resistance</strong> to <strong>Psychic</strong> damage.</p>"
         },
+        "Merciless Insight": {
+            "name": "Merciless Insight",
+            "description": "<p>A mind thrown off its balance reveals every flaw in its guard. Your attacks against a creature which is @Condition[disoriented] have their @Rule[dice.criticalSuccess] threshold reduced by 1.</p>"
+        },
         "Mesmer": {
             "name": "Mesmer",
             "description": "<p>You are highly skilled in weaving the <strong>Rune of Illusion</strong>. When you cast a <strong>Spell</strong> or use an action that involves this <strong>Rune</strong>, your @Rule[dice.criticalSuccess]{Critical Hits} which deal damage cause the @Condition[confused] condition.</p><p>The <strong>Confused</strong> effect lasts for <strong>1 Round</strong>, deals half the ability score your <strong>Rune of Illusion</strong> scales with as <strong>Psychic</strong> damage to @Rule[resource.morale], and applies the @Condition[disoriented] condition.</p>"
@@ -1396,11 +1519,11 @@
         },
         "Monk": {
             "name": "Monk",
-            "description": "<p>You balance monastic discipline with expertise in martial arts, balancing attack and defense in harmony.</p><p>While <strong>Unarmored</strong>, you gain a +2 bonus to your @Rule[defense.reflex] and @Rule[defense.willpower] defenses.</p><p>While <strong>Unarmed</strong> you can use the <strong>Double Punch</strong> action.</p>",
+            "description": "<p>You balance monastic discipline with expertise in martial arts, turning insight and speed into the force of your blows.</p><p>Your <strong>Unarmed</strong> strikes scale using @Rule[ability.dexterity] and @Rule[ability.wisdom].</p><p>While <strong>Unarmed</strong> you can use the <strong>Double Punch</strong> action.</p>",
             "actions": {
                 "Double Punch": {
                     "name": "Double Punch",
-                    "description": "<p>You <strong>Strike</strong> twice in the blink of an eye, punching with both arms.</p>"
+                    "description": "<p>You @Rule[action.strike] twice in the blink of an eye, punching with both arms.</p>"
                 }
             }
         },
@@ -1467,9 +1590,13 @@
                 "Covering Fire": {
                     "name": "Covering Fire",
                     "condition": "An enemy you can see casts a spell, or takes an action that targets a creature other than itself.",
-                    "description": "<p>As a @Rule[action.reaction] you may make a ranged <strong>Strike</strong> against that enemy. If the triggering action is a spell, a @Rule[dice.criticalSuccess]{Critical Hit} interrupts it and the magic is lost. A self-targeted action that is not a spell, such as @Action[default move] or @Action[default defend], does not trigger this <strong>Reaction</strong>, which may be used only once per <strong>Round</strong>.</p>"
+                    "description": "<p>As a @Rule[action.reaction] you may make a ranged @Rule[action.strike] against that enemy. If the triggering action is a spell, a @Rule[dice.criticalSuccess]{Critical Hit} interrupts it and the magic is lost. A self-targeted action that is not a spell, such as @Action[default move] or @Action[default defend], does not trigger this <strong>Reaction</strong>, which may be used only once per <strong>Round</strong>.</p>"
                 }
             }
+        },
+        "Panicked Opening": {
+            "name": "Panicked Opening",
+            "description": "<p>A panicking foe defends poorly, leaving vital weak spots exposed. Your melee @Rule[action.strike]{Strikes} against a @Condition[broken] creature are @Rule[action.accurate] when attacking with a weapon which scales with @Rule[ability.dexterity].</p>"
         },
         "Patient Deflection": {
             "name": "Patient Deflection",
@@ -1491,11 +1618,11 @@
         },
         "Penetrating Shot": {
             "name": "Penetrating Shot",
-            "description": "You load special ammunition which deals less damage but penetrates directly through a line of targets.",
+            "description": "You load special ammunition which deals @Rule[action.weakened] damage but penetrates directly through a line of targets.",
             "actions": {
                 "Penetrating Shot": {
                     "name": "Penetrating Shot",
-                    "description": "<p>You fire a shot which penetrates through multiple targets in a direct line.</p>"
+                    "description": "<p>You fire a @Rule[action.weakened] shot which penetrates through multiple targets in a direct line.</p>"
                 }
             }
         },
@@ -1513,6 +1640,16 @@
             "name": "Perspicacity",
             "description": "<p>You take in your surroundings without needing to stop and look. You may sacrifice your @Rule[movement.freeMovement] for the <strong>Round</strong> to instead @Action[default search] without spending any @Rule[resource.action] points.</p>"
         },
+        "Pickpocket": {
+            "name": "Pickpocket",
+            "description": "<p>Light fingers and a casual manner let you relieve others of their belongings without them ever feeling a thing.</p>",
+            "actions": {
+                "Pickpocket": {
+                    "name": "Pickpocket",
+                    "description": "<p>Outside of combat, name an unsecured item you believe an unsuspecting adjacent creature carries and which weighs no more than <strong>2 pounds</strong>. Unsecured items include anything stowed or on the creature's toolbelt, or its coin pouch, but not its equipped weapons, armor, or accessories.</p><p>You make a @Rule[skill.stealth] check against the creature's passive @Rule[skill.awareness] to approach unnoticed, and a second @Rule[skill.stealth] check against its @Rule[defense.reflex] to snatch the item. If your approach goes unnoticed but the snatch fails, you also make a @Rule[skill.deception] check against the creature's passive @Rule[skill.deception] to pass off the contact as an accident. The attempt has one of the following outcomes:</p><dl><dt><p>Perfect</p></dt><dd><p>Both @Rule[skill.stealth] checks succeed. You take the item unnoticed, if the creature carries it.</p></dd><dt><p>Noticed</p></dt><dd><p>Only the snatch succeeds. You take the item, if the creature carries it, but the creature knows you took it.</p></dd><dt><p>Feigned</p></dt><dd><p>The snatch fails, but the @Rule[skill.deception] check succeeds. You do not take the item, and the creature believes the contact was an accident.</p></dd><dt><p>Suspected</p></dt><dd><p>The snatch and the @Rule[skill.deception] check both fail. You do not take the item, and the creature knows you tried.</p></dd><dt><p>Caught</p></dt><dd><p>Both @Rule[skill.stealth] checks fail. You do not take the item, and the creature knows you tried.</p></dd></dl>"
+                }
+            }
+        },
         "Piercing Bolts": {
             "name": "Piercing Bolts",
             "description": "<p>You have learned to shape your bolts to a needle point which slips between wards and scales alike. Your <strong>Talisman</strong> attacks ignore <strong>2 points</strong> of the target's <strong>Resistance</strong>.</p>"
@@ -1523,7 +1660,7 @@
             "actions": {
                 "Pinning Shot": {
                     "name": "Pinning Shot",
-                    "description": "<p>You <strong>Strike</strong> from distance. The attack is @Rule[action.difficult], however if your target is hit they become @Condition[restrained] until the end of their next <strong>Turn</strong>.</p>",
+                    "description": "<p>You @Rule[action.strike] from distance. The attack is @Rule[action.difficult], however if your target is hit they become @Condition[restrained] until the end of their next <strong>Turn</strong>.</p>",
                     "effects": [
                         {
                             "name": "Pinning Shot"
@@ -1548,7 +1685,7 @@
         },
         "Poisoner": {
             "name": "Poisoner",
-            "description": "<p>You can apply <strong>Poison</strong> to weapons which deal <strong>Slashing</strong> or <strong>Piercing</strong> damage. You deal an additional +2 damage whenever you deal <strong>Poison</strong> damage and your <strong>Strikes</strong> cause the @Condition[poisoned] condition on @Rule[dice.criticalSuccess]{Critical Hits} which deal damage to @Rule[resource.health].</p>",
+            "description": "<p>You can apply <strong>Poison</strong> to weapons which deal <strong>Slashing</strong> or <strong>Piercing</strong> damage. You deal an additional +2 damage whenever you deal <strong>Poison</strong> damage and your @Rule[action.strike]{Strikes} cause the @Condition[poisoned] condition on @Rule[dice.criticalSuccess]{Critical Hits} which deal damage to @Rule[resource.health].</p>",
             "actions": {
                 "Poison Blades": {
                     "name": "Poison Blades",
@@ -1589,7 +1726,7 @@
         },
         "Primalist": {
             "name": "Primalist",
-            "description": "<p>The potency of <strong>Elemental Runes</strong> flows through you. By adopting an elemental <strong>Stance</strong> you channel a <strong>Rune</strong> through your weapon <strong>Strikes</strong>. You may enter a <strong>Stance</strong> for one of the <strong>Elemental Runes</strong> that you know:</p><ul><li><p>@UUID[Compendium.crucible.talent.Item.runeEarth0000000]{Rune: Earth}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Rune: Flame}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFrost0000000]{Rune: Frost}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeStorm0000000]{Rune: Storm}</p></li></ul><p>You may enter or change your <strong>Stance</strong> once per <strong>Turn</strong>, and your entered stance lasts until you change it or until <strong>Combat</strong> ends. While in a <strong>Stance</strong>, talents or features which apply @Rule[dice.criticalSuccess]{Critical Hit} effects for actions that use that <strong>Stance's Rune</strong> apply to your weapon <strong>Strikes</strong> as well.</p>",
+            "description": "<p>The potency of <strong>Elemental Runes</strong> flows through you. By adopting an elemental <strong>Stance</strong> you channel a <strong>Rune</strong> through your weapon @Rule[action.strike]{Strikes}. You may enter a <strong>Stance</strong> for one of the <strong>Elemental Runes</strong> that you know:</p><ul><li><p>@UUID[Compendium.crucible.talent.Item.runeEarth0000000]{Rune: Earth}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Rune: Flame}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFrost0000000]{Rune: Frost}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeStorm0000000]{Rune: Storm}</p></li></ul><p>You may enter or change your <strong>Stance</strong> once per <strong>Turn</strong>, and your entered stance lasts until you change it or until <strong>Combat</strong> ends. While in a <strong>Stance</strong>, talents or features which apply @Rule[dice.criticalSuccess]{Critical Hit} effects for actions that use that <strong>Stance's Rune</strong> apply to your weapon @Rule[action.strike]{Strikes} as well.</p>",
             "actions": {
                 "Storm Stance": {
                     "name": "Storm Stance",
@@ -1604,7 +1741,7 @@
                 "Cinder Stance": {
                     "name": "Cinder Stance",
                     "condition": "You know the Rune of Flame.",
-                    "description": "<p>You adopt the <strong>Cinder Stance</strong>, channeling the <strong>Rune of Flame</strong>. While in this <strong>Stance</strong> your weapon <strong>Strikes</strong> deal 2 additional <strong>Fire </strong>damage.</p>",
+                    "description": "<p>You adopt the <strong>Cinder Stance</strong>, channeling the <strong>Rune of Flame</strong>. While in this <strong>Stance</strong> your weapon @Rule[action.strike]{Strikes} deal 2 additional <strong>Fire </strong>damage.</p>",
                     "effects": [
                         {
                             "name": "Cinder Stance"
@@ -1640,7 +1777,7 @@
                 "Scathing Mockery": {
                     "name": "Scathing Mockery",
                     "condition": "Your target can hear and understand you.",
-                    "description": "<p>You exaggerate your opponent's shortcomings with a scathing bon mot, improvising a @Rule[skill.performance] skill attack against your target's @Rule[defense.willpower]. On a @Rule[dice.success] they suffer modest <strong>Psychic</strong> damage to @Rule[resource.morale].</p><p>On a @Rule[dice.criticalSuccess], they also become @Condition[enraged] for <strong>1 Round</strong>.</p>",
+                    "description": "<p>You exaggerate your opponent's shortcomings with a scathing bon mot, improvising a @Rule[skill.performance] skill attack against your target's @Rule[defense.willpower]. On a @Rule[dice.success] they suffer @Rule[action.slight] @Rule[damageType.psychic] damage to @Rule[resource.morale].</p><p>On a @Rule[dice.criticalSuccess], they also become @Condition[enraged] for <strong>1 Round</strong>.</p>",
                     "effects": [
                         {
                             "name": "Scathing Mockery"
@@ -1659,9 +1796,13 @@
             "actions": {
                 "Quick Draw": {
                     "name": "Quick Draw",
-                    "description": "<p>You can loose a shot under pressure, although with decreased accuracy. You perform a <strong>Strike</strong> that is @Rule[action.difficult], but has a reduced @Rule[resource.action] cost.</p>"
+                    "description": "<p>You can loose a shot under pressure, although with decreased accuracy. You perform a @Rule[action.strike] that is @Rule[action.difficult], but has a reduced @Rule[resource.action] cost.</p>"
                 }
             }
+        },
+        "Quickened Life": {
+            "name": "Quickened Life",
+            "description": "<p>Life springs up at the flicker of a thought, mending flesh in the instant it takes you to imagine it whole. Your usage of the <strong>Rune of Life</strong> scales with @Rule[ability.intellect] instead of @Rule[ability.wisdom].</p>"
         },
         "Quickening": {
             "name": "Quickening",
@@ -1720,7 +1861,7 @@
             "actions": {
                 "Refocus": {
                     "name": "Refocus",
-                    "description": "<p>You use your equipped <strong>Talisman</strong> to attempt to regain some @Rule[resource.focus]. You perform a @Rule[action.harmless] <strong>Strike</strong> against your own @Rule[defense.madness].</p><p>On a success you recover @Rule[resource.focus]{+1 Focus} if using a one-handed <strong>Talisman</strong> and @Rule[resource.focus]{+2 Focus} if using a two-handed <strong>Talisman</strong>. On a @Rule[dice.criticalSuccess] the amount of @Rule[resource.focus] recovered increases by an additional +1.</p>"
+                    "description": "<p>You use your equipped <strong>Talisman</strong> to attempt to regain some @Rule[resource.focus]. You perform a @Rule[action.harmless] @Rule[action.strike] against your own @Rule[defense.madness].</p><p>On a success you recover @Rule[resource.focus]{+1 Focus} if using a one-handed <strong>Talisman</strong> and @Rule[resource.focus]{+2 Focus} if using a two-handed <strong>Talisman</strong>. On a @Rule[dice.criticalSuccess] the amount of @Rule[resource.focus] recovered increases by an additional +1.</p>"
                 }
             }
         },
@@ -1849,7 +1990,7 @@
         },
         "Rune: Soul": {
             "name": "Rune: Soul",
-            "description": "<p>An orderly force of creation and spiritual essence. The <strong>Soul</strong> rune governs the fundamental procession of souls through life and death and relates to matters of sapience, personality, and mental health.</p><p>The <strong>Soul</strong> rune scales using @Rule[ability.presence] and provides <strong>Restoration</strong> of @Rule[resource.morale]. In special circumstances it may be used to inflict <strong>Psychic</strong> damage opposed by @Rule[defense.willpower]. It is opposed by the chaotic rune of <strong>Oblivion</strong>.</p>",
+            "description": "<p>An orderly force of creation and spiritual essence. The <strong>Soul</strong> rune governs the fundamental procession of souls through life and death and relates to matters of sapience, personality, and mental health.</p><p>The <strong>Soul</strong> rune scales using @Rule[ability.presence] and provides <strong>Restoration</strong> of @Rule[resource.morale]. In special circumstances it may be used to inflict <strong>Void</strong> damage opposed by @Rule[defense.willpower]. It is opposed by the chaotic rune of <strong>Oblivion</strong>.</p>",
             "actions": {
                 "Evoke": {
                     "name": "Evoke",
@@ -1878,7 +2019,7 @@
                 "Ruthless Momentum": {
                     "name": "Ruthless Momentum",
                     "condition": "You incapacitate an enemy with a melee attack.",
-                    "description": "<p>After defeating an enemy, you immediately move up to your @Rule[movement.stride] and <strong>Strike</strong> another foe that you pass next to or end your movement adjacent to.</p>"
+                    "description": "<p>After defeating an enemy, you immediately move up to your @Rule[movement.stride] and @Rule[action.strike] another foe that you pass next to or end your movement adjacent to.</p>"
                 }
             }
         },
@@ -1888,7 +2029,7 @@
         },
         "Safecracker": {
             "name": "Safecracker",
-            "description": "<p>You are skilled in the arts of disarming traps and picking locks. You gain @Rule[dice.boon]{+1 Boon} on @Rule[skill.stealth] checks to disable a device or open a lock.</p>"
+            "description": "<p>You are skilled in the arts of disarming traps and picking locks. You gain @Rule[dice.boon]{+2 Boons} on @Rule[skill.stealth] checks to disable a device or pick a lock.</p>"
         },
         "Sage": {
             "name": "Sage",
@@ -1913,6 +2054,26 @@
                     ]
                 }
             }
+        },
+        "Scornful Resistance": {
+            "name": "Scornful Resistance",
+            "description": "<p>Your presence does not bend. When a foe's attempt to break you fails, you meet it with open scorn that promises retribution, and the attacker's nerve falters.</p>",
+            "actions": {
+                "Scornful Resistance": {
+                    "name": "Scornful Resistance",
+                    "condition": "You resisted an attack against your Reflex, Fortitude, or Willpower.",
+                    "description": "<p>As a @Rule[action.reaction] when you resist an attack that targeted your @Rule[defense.reflex], @Rule[defense.fortitude], or @Rule[defense.willpower] defense, you answer your attacker with scorn. Make an @Rule[skill.intimidation] skill attack against the @Rule[defense.willpower] defense of the creature which made the attack. On a success, it becomes @Condition[frightened] until the end of its next turn.</p>",
+                    "effects": [
+                        {
+                            "name": "Frightened"
+                        }
+                    ]
+                }
+            }
+        },
+        "Searing Illumination": {
+            "name": "Searing Illumination",
+            "description": "<p>You do not shed light so much as drive it, a blaze forced upon your foes by sheer strength of will until it burns. Your usage of the <strong>Rune of Illumination</strong> scales with @Rule[ability.wisdom] instead of @Rule[ability.presence].</p>"
         },
         "Seasoned Veteran": {
             "name": "Seasoned Veteran",
@@ -1976,7 +2137,7 @@
             "actions": {
                 "Shield Bash": {
                     "name": "Shield Bash",
-                    "description": "<p>Following a basic @Action[default strike] with your mainhand weapon, you <strong>Strike</strong> with your shield, causing the @Condition[staggered] condition for <strong>1 Round</strong>.</p>",
+                    "description": "<p>Following a basic @Action[default strike] with your mainhand weapon, you @Rule[action.strike] with your shield, causing the @Condition[staggered] condition for <strong>1 Round</strong>.</p>",
                     "effects": [
                         {
                             "name": "Shield Bash"
@@ -1987,11 +2148,11 @@
         },
         "Shield Charge": {
             "name": "Shield Charge",
-            "description": "<p>A defensive technique in which you drive forward, slamming and pushing foes out of your path. You charge up to <strong>20 feet</strong> in a straight line and perform an offhand shield <strong>Strike</strong> against each successive foe along your path.</p>",
+            "description": "<p>A defensive technique in which you drive forward, slamming and pushing foes out of your path. You charge up to <strong>20 feet</strong> in a straight line and perform an offhand shield @Rule[action.strike] against each successive foe along your path.</p>",
             "actions": {
                 "Shield Charge": {
                     "name": "Shield Charge",
-                    "description": "<p>You charge forward in a straight line, passing through the space of any creatures you encounter and making a <strong>Strike</strong> against each successive foe. Any creature @Rule[dice.criticalSuccess]{Critically Hit} by the attack may be pushed into an adjacent space of your choosing. You may not end your charge in the same space as another creature.</p>"
+                    "description": "<p>You charge forward in a straight line, passing through the space of any creatures you encounter and making a @Rule[action.strike] against each successive foe. Any creature @Rule[dice.criticalSuccess]{Critically Hit} by the attack may be pushed into an adjacent space of your choosing. You may not end your charge in the same space as another creature.</p>"
                 }
             }
         },
@@ -2057,7 +2218,7 @@
         },
         "Spellblade": {
             "name": "Spellblade",
-            "description": "<p>You are an arcane warrior who can weave together <strong>Strike</strong> and <strong>Spell</strong> relying on both martial and arcane techniques in battle. The physical strikes of your weaponry partially substitute for the somatic gestures of traditional spellcraft.</p><p>While wielding a <strong>Melee</strong> weapon as your mainhand weapon, spells you cast using <strong>Gesture: Strike</strong> benefit from your weapon's damage bonus.</p><p>Immediately after performing a <strong>Strike</strong> with a melee weapon, you may cast a spell with its @Rule[resource.action] cost reduced by 1.</p>"
+            "description": "<p>You are an arcane warrior who can weave together @Rule[action.strike] and <strong>Spell</strong> relying on both martial and arcane techniques in battle. The physical strikes of your weaponry partially substitute for the somatic gestures of traditional spellcraft.</p><p>While wielding a <strong>Melee</strong> weapon as your mainhand weapon, spells you cast using <strong>Gesture: Strike</strong> benefit from your weapon's damage bonus.</p><p>Immediately after performing a @Rule[action.strike] with a melee weapon, you may cast a spell with its @Rule[resource.action] cost reduced by 1.</p>"
         },
         "Spellcatch": {
             "name": "Spellcatch",
@@ -2102,7 +2263,7 @@
         },
         "Strike First": {
             "name": "Strike First",
-            "description": "<p>Shoot first, ask questions later. You gain @Rule[dice.boon]{+1 Boon} on any <strong>Strike</strong> or <strong>Spell</strong> attack against an enemy whose initiative score is lower than your own.</p>"
+            "description": "<p>Shoot first, ask questions later. You gain @Rule[dice.boon]{+1 Boon} on any @Rule[action.strike] or <strong>Spell</strong> attack against an enemy whose initiative score is lower than your own.</p>"
         },
         "Strong Grip": {
             "name": "Strong Grip",
@@ -2114,7 +2275,7 @@
             "actions": {
                 "Stunning Strike": {
                     "name": "Stunning Strike",
-                    "description": "<p>You <strong>Strike</strong> a vital pressure point, inflicting the @Rule[condition.stunned] condition on your enemy for <strong>1 Round</strong> if successful.</p>",
+                    "description": "<p>You @Rule[action.strike] a vital pressure point, inflicting the @Rule[condition.stunned] condition on your enemy for <strong>1 Round</strong> if successful.</p>",
                     "effects": [
                         {
                             "name": "Stunning Strike"
@@ -2133,7 +2294,7 @@
             "actions": {
                 "Sundering Strike": {
                     "name": "Sundering Strike",
-                    "description": "<p>You make a <strong>Strike</strong> with a @Rule[ability.strength]-scaling weapon which, if successful, applies the @Condition[exposed] condition to your target for <strong>3 Rounds</strong>. This attack is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage.</p>",
+                    "description": "<p>You make a @Rule[action.strike] with a @Rule[ability.strength]-scaling weapon which, if successful, applies the @Condition[exposed] condition to your target for <strong>3 Rounds</strong>. This attack is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage.</p>",
                     "effects": [
                         {
                             "name": "Sundered Armor"
@@ -2148,7 +2309,7 @@
         },
         "Swashbuckler": {
             "name": "Swashbuckler",
-            "description": "<p>Your bravado inspires your allies and cows your enemies. When you @Rule[defense.dodge] or @Rule[defense.parry] a <strong>Strike</strong>, the attacker loses @Rule[resource.morale] equal to your @Rule[ability.presence] attribute. When you achieve a @Rule[dice.criticalSuccess]{Critical Hit}, all allies within <strong>30 feet</strong> who can see you gain @Rule[resource.morale] equal to your @Rule[ability.presence] attribute.</p>"
+            "description": "<p>Your bravado inspires your allies and cows your enemies. When you @Rule[defense.dodge] or @Rule[defense.parry] a @Rule[action.strike], the attacker loses @Rule[resource.morale] equal to your @Rule[ability.presence] attribute. When you achieve a @Rule[dice.criticalSuccess]{Critical Hit}, all allies within <strong>30 feet</strong> who can see you gain @Rule[resource.morale] equal to your @Rule[ability.presence] attribute.</p>"
         },
         "Swipe": {
             "name": "Swipe",
@@ -2156,7 +2317,7 @@
             "actions": {
                 "Swipe": {
                     "name": "Swipe",
-                    "description": "<p>You perform a <strong>Strike</strong> against two adjacent enemies, attacking both of them using a single swing of your great weapon.</p>"
+                    "description": "<p>You perform a @Rule[action.strike] against two adjacent enemies, attacking both of them using a single swing of your great weapon.</p>"
                 }
             }
         },
@@ -2217,7 +2378,7 @@
         },
         "Tormentor": {
             "name": "Tormentor",
-            "description": "<p>A spirit which can be lifted can just as surely be broken. Spells you compose with the <strong>Rune of Soul</strong> become spells of torment. They deal @Rule[damageType.psychic] damage to @Rule[resource.morale] instead of restoring it, and are resisted by @Rule[defense.willpower].</p>"
+            "description": "<p>A spirit which can be lifted can just as surely be broken. Your command of the <strong>Rune of Soul</strong> has turned toward torment. Spells you compose with it deal @Rule[damageType.void] damage to @Rule[resource.morale] and are resisted by @Rule[defense.willpower]. You may still compose them to restore @Rule[resource.morale], but you suffer one @Rule[dice.bane] when you do.</p>"
         },
         "Tracery": {
             "name": "Tracery",
@@ -2250,13 +2411,17 @@
             "actions": {
                 "Twinned Shot": {
                     "name": "Twinned Shot",
-                    "description": "<p>You concentrate to nock two projectiles at once making two simultaneous <strong>Strikes</strong> against the same single target.</p>"
+                    "description": "<p>You concentrate to nock two projectiles at once making two simultaneous @Rule[action.strike]{Strikes} against the same single target.</p>"
                 }
             }
         },
         "Unarmed Blocking": {
             "name": "Unarmed Blocking",
             "description": "<p>Through long practice and toughened resolve you are able to block enemy blows using your bare limbs. While <strong>Unarmed</strong> or wielding only <strong>Natural</strong> weapons, half your @Rule[ability.toughness] score contributes to your @Rule[defense.block] defense.</p>"
+        },
+        "Unarmored Discipline": {
+            "name": "Unarmored Discipline",
+            "description": "<p>Unburdened by armor, you trust your body and mind to carry you clear of harm. While <strong>Unarmored</strong>, you gain a +2 bonus to your @Rule[defense.reflex] and @Rule[defense.willpower] defenses.</p>"
         },
         "Undaunted": {
             "name": "Undaunted",
@@ -2286,11 +2451,11 @@
         },
         "Uppercut": {
             "name": "Uppercut",
-            "description": "<p>A two-handed weapon technique where you swing your weapon upwards, making a second <strong>Strike</strong> with the backswing of your weapon.</p>",
+            "description": "<p>A heavy weapon technique where you swing your weapon upwards, making a second @Rule[action.strike] with the backswing of a heavy weapon.</p>",
             "actions": {
                 "Uppercut": {
                     "name": "Uppercut",
-                    "description": "<p>Following a basic @Action[default strike] which did not @Rule[dice.criticalFailure]{Critically Miss}, you <strong>Strike</strong> the same target again with the backswing of your weapon at reduced @Rule[resource.action] cost.</p>"
+                    "description": "<p>Following a basic @Action[default strike] which did not @Rule[dice.criticalFailure]{Critically Miss}, you @Rule[action.strike] the same target again with the backswing of your weapon at reduced @Rule[resource.action] cost.</p>"
                 }
             }
         },
@@ -2413,7 +2578,7 @@
         },
         "Weak Points": {
             "name": "Weak Points",
-            "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any <strong>Strike</strong>.</p>"
+            "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any @Rule[action.strike].</p>"
         },
         "Whipstitch": {
             "name": "Whipstitch",
@@ -2432,7 +2597,7 @@
             "actions": {
                 "Wild Strike": {
                     "name": "Wild Strike",
-                    "description": "<p>Immediately after you perform a basic @Action[default strike], you perform a reduced-cost follow-up <strong>Strike</strong> against the same target using a different <strong>Natural</strong> weapon that you have access to.</p>"
+                    "description": "<p>Immediately after you perform a basic @Action[default strike], you perform a reduced-cost follow-up @Rule[action.strike] against the same target using a different <strong>Natural</strong> weapon that you have access to.</p>"
                 }
             }
         },
@@ -2445,10 +2610,6 @@
                     "description": "<p>If you succeed on a [[/skillCheck wilderness 14]] check, you may pose simple questions to a <strong>Beast</strong> which can perceive you. As long as the creature is not hostile it will respond accurately within the limits of its own knowledge.</p><ul><li><p>Beasts with an @Rule[ability.intellect] score of zero are incapable of understanding you.</p></li><li><p>Beasts with an @Rule[ability.intellect] score of 1 can only respond with \"yes\" or \"no\" responses.</p></li><li><p>Beasts with an @Rule[ability.intellect] score greater than 1 can provide simple multi-word responses.</p></li></ul>"
                 }
             }
-        },
-        "Willful Life": {
-            "name": "Willful Life",
-            "description": "<p>You know you can heal any ally's physical ailments; your self confidence drives the flow of mending magic when you attend their needs. Your use of the <strong>Rune of Life</strong> scales with @Rule[ability.presence] instead of @Rule[ability.wisdom].</p>"
         },
         "Withering Bolt": {
             "name": "Withering Bolt",
@@ -2491,7 +2652,7 @@
                 "Zealous Smite": {
                     "name": "Zealous Smite",
                     "condition": "You are attacking an enemy with a Strength-based weapon.",
-                    "description": "<p>You <strong>Strike</strong> using a @Rule[ability.strength]-based weapon. The attack becomes @Rule[action.deadly] and any damage dealt is <strong>Radiant</strong>.</p>"
+                    "description": "<p>You @Rule[action.strike] using a @Rule[ability.strength]-based weapon. The attack becomes @Rule[action.deadly] and any damage dealt is <strong>Radiant</strong>.</p>"
                 }
             }
         }
