@@ -12,7 +12,7 @@
             "name": "Korowy pancerz"
         },
         "Bite": {
-            "name": "Ugryzienie"
+            "name": "Kąsanie"
         },
         "Bones": {
             "name": "Kości"
@@ -36,7 +36,7 @@
             "name": "Ziemski pazur"
         },
         "Elemental Armor": {
-            "name": "Pancerz żywiołów"
+            "name": "Osłona żywiołów"
         },
         "Fire Damage": {
             "name": "Obrażenia od ognia",
@@ -80,7 +80,7 @@
             "name": "Skóra"
         },
         "Pincer": {
-            "name": "Szczypce"
+            "name": "Kleszcze"
         },
         "Pitchfork": {
             "name": "Widelec"
@@ -102,7 +102,7 @@
             "name": "Trąbka"
         },
         "Pseudopod": {
-            "name": "Nibynóżka"
+            "name": "Ramię śluzu"
         },
         "Rock": {
             "name": "Skała"
@@ -120,7 +120,7 @@
             "name": "Duchowy pancerz"
         },
         "Stinger": {
-            "name": "Żądło",
+            "name": "Jadowite żądło",
             "effects": [
                 {
                     "name": "Obrażeń od trucizny",
@@ -135,7 +135,7 @@
             ]
         },
         "Tail": {
-            "name": "Ogon"
+            "name": "Cios ogonem"
         },
         "Tail Needles": {
             "name": "Igły ogonowe",
@@ -148,7 +148,7 @@
             ]
         },
         "Talons": {
-            "name": "Szpony"
+            "name": "Zakrzywione szpony"
         },
         "Tentacle": {
             "name": "Macka"
@@ -178,7 +178,7 @@
         },
         "effects": {
             "path": "effects",
-            "converter": "embeddedEffectsConverter"
+            "converter": "itemEffectsConverter"
         },
         "adjective": "system.adjective"
     }

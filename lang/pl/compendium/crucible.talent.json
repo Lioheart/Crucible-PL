@@ -131,7 +131,7 @@
         },
         "Arcane Archer": {
             "name": "Tajemny łucznik",
-            "description": "<p>Umiejętności łucznicze pozwalają ci kształtować magię i częściowo zastąpić gesty somatyczne tradycyjnego czarowania.</p><p>Gdy twoją bronią główną jest <strong>Broń miotająca</strong>, twoje @Rule[action.strike]{Uderzenia} skalują się z @Rule[ability.wisdom]{Mądrością} zamiast @Rule[ability.strength]{Siły}, obok @Rule[ability.dexterity]{Zręczności}.</p><p>Zaklęcia rzucane za pomocą @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gestu: Grot} nie wymagają wolnej ręki i mają zasięg twojej broni. Gest skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.intellect]{Intelektem}.</p><p>Natychmiast po wykonaniu <strong>Uderzenia</strong> bronią miotającą możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} zmniejszonym o 1.</p>"
+            "description": "<p>Umiejętności łucznicze kształtują twoje czaroznawstwo i częściowo zastępują gesty tradycyjnego rzucania zaklęć.</p><p>Gdy w głównej ręce trzymasz <strong>broń miotającą</strong>, twoje @Rule[action.strike]{uderzenia} skalują się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.strength]{Siłą}, a także ze @Rule[ability.dexterity]{Zręcznością}.</p><p>Zaklęcia rzucane przy użyciu @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gestu: Grot} nie wymagają wolnej ręki i korzystają z zasięgu broni. Gest skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.intellect]{Intelektem}.</p><p>Bezpośrednio po @Rule[action.strike]{uderzeniu} bronią miotającą możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} obniżonym o 1.</p>"
         },
         "Arcing Bolt": {
             "name": "Przeskakujący pocisk",
@@ -149,7 +149,7 @@
             "actions": {
                 "Armor Crusher": {
                     "name": "Niszczyciel zbroi",
-                    "description": "<p>Wykonujesz nieuzbrojone <strong>uderzenie</strong> na pobliskiego wroga. Jeśli uderzenie spowoduje <strong>Draśnięcie</strong>, zużywasz <strong>1 punkt @Rule[resource.focus]{Skupienia}</strong>, o ile to możliwe, aby zadać dodatkowe obrażenia równe twojej <strong>@Rule[ability.toughness]{Wytrzymałości}</strong>.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bez broni przeciw pobliskiemu wrogowi. Jeśli atak skończy się <strong>muśnięciem</strong>, wydajesz @Rule[resource.focus]{1 punkt Skupienia}, o ile to możliwe, aby zadać dodatkowe obrażenia równe twojej @Rule[ability.toughness]{Wytrzymałości}.</p>"
                 }
             }
         },
@@ -192,12 +192,17 @@
         },
         "Assassin": {
             "name": "Zabójca",
-            "description": "<p>Specjalizujesz się w zabijaniu nieostrożnych osób. Każde <strong>uderzenie</strong> lub <strong>zaklęcie</strong> skierowane przeciwko celowi ze stanem @Condition[unaware] zyskuje cechę @Rule[action.deadly].</p><p><strong>@Condition[unaware]{Nieświadoma}</strong> istota trafiona twoim atakiem nie może zaalarmować swoich sojuszników, dopóki nie nadejdzie jej tura w <strong>walce</strong>.</p>",
+            "description": "<p>Specjalizujesz się w zabijaniu tych, którzy nie spodziewają się ataku. Każde @Rule[action.strike]{uderzenie} lub atak <strong>zaklęciem</strong> przeciw celowi w stanie @Condition[unaware] mnoży <strong>nadwyżkę</strong> obrażeń przez 3, niezależnie od tego, czy atak jest już @Rule[action.deadly]{morderczy}. Jeśli cel jest istotą naznaczoną przez ciebie na śmierć, jego <strong>pancerz</strong> przeciw temu atakowi jest o połowę mniej skuteczny.</p><p>Stworzenie w stanie @Condition[unaware] trafione przez twój atak nie może ostrzec sojuszników do swojej tury w <strong>walce</strong>.</p>",
             "actions": {
                 "Mark For Death": {
                     "name": "Znak śmierci",
                     "condition": "Nie jesteś obserwowany.",
-                    "description": "<p>Poświęcasz 1 minutę na zbadanie stworzenia. Wykonaj test Wiedzy na temat swojego celu. Jeśli test zakończy się sukcesem, dowiesz się, na jakie rodzaje obrażeń cel jest podatny. Twoja minimalna Inicjatywa podczas pierwszej rundy walki staje się o jeden wyższa od Inicjatywy wybranego celu.</p><h3 class=\"divider\">Uwagi z testów gry</h3><p>Ta akcja nie jest jeszcze zautomatyzowana.</p>"
+                    "description": "<p>Przez <strong>1 minutę</strong> badasz stworzenie i wykonujesz <strong>test wiedzy</strong> na jego temat. Przy sukcesie poznajesz wszystkie typy obrażeń, na które cel jest <strong>podatny</strong>. W pierwszej rundzie <strong>walki</strong> twoja minimalna <strong>inicjatywa</strong> jest o 1 wyższa od <strong>inicjatywy</strong> naznaczonego celu. Znamię utrzymuje się przez <strong>24 godziny</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Test wiedzy i zmiana inicjatywy wymagają jeszcze ręcznego rozliczenia.</p>",
+                    "effects": [
+                        {
+                            "name": "Naznaczony na śmierć"
+                        }
+                    ]
                 }
             }
         },
@@ -218,7 +223,7 @@
                 "Backstab": {
                     "name": "Cios w plecy",
                     "condition": "Atakujesz cel ze stanem Oskrzydlenie.",
-                    "description": "<p><strong>Uderzasz</strong> bronią w cel ze stanem @Condition[flanked], zadając @Rule[action.deadly]{mordercze} obrażenia.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bronią przeciw celowi w stanie @Condition[flanked], zadając @Rule[action.deadly]{mordercze} obrażenia.</p>"
                 }
             }
         },
@@ -275,7 +280,7 @@
                 },
                 "Exploit Opening": {
                     "name": "Wykorzystaj lukę",
-                    "description": "<p>Skupiasz się i wykonujesz bronią <strong>Uderzenie</strong> z cechą @Rule[action.accurate] przeciwko celowi, który ma stan @Condition[flanked] i jest związany walką z twoim Towarzyszem.</p>"
+                    "description": "<p>Koncentrujesz się i wykonujesz @Rule[action.accurate]{dokładne} @Rule[action.strike]{uderzenie} bronią przeciw celowi, który ma stan @Condition[flanked] i jest zaangażowany w walkę z twoim towarzyszem.</p>"
                 }
             }
         },
@@ -285,7 +290,7 @@
             "actions": {
                 "Berserk Strike": {
                     "name": "Szaleńcze uderzenie",
-                    "description": "<p>Nakładasz na swoje uderzenie impet i intensywność, zwiększając <strong>Premię do obrażeń</strong> zależnie od tego, ile @Rule[resource.health]{Zdrowia} ci brakuje.</p><ul><li><p>Jeśli twoje Zdrowie wynosi poniżej 75%, twoje uderzenie zadaje <strong>+1 punkt obrażeń</strong></p></li><li><p>Jeśli twoje Zdrowie wynosi poniżej 50%, twoje uderzenie zadaje <strong>+2 Obrażeń</strong></p></li><li><p>Jeśli twoje Zdrowie wynosi poniżej 25%, twoje uderzenie zadaje <strong>+3 Obrażeń</strong></p></li></ul><p>Ta premia do obrażeń jest podwajana, jeśli używasz broni <strong>Dwuręcznej</strong>.</p>"
+                    "description": "<p>Wkładasz w cios całą siłę i impet. Jego <strong>premia do obrażeń</strong> zależy od tego, ile @Rule[resource.health]{Zdrowia} ci brakuje.</p><ul><li><p>Jeśli masz mniej niż 75% <strong>Zdrowia</strong>, @Rule[action.strike]{uderzenie} zadaje <strong>+1 obrażenie</strong>.</p></li><li><p>Jeśli masz mniej niż 50% <strong>Zdrowia</strong>, @Rule[action.strike]{uderzenie} zadaje <strong>+2 obrażenia</strong>.</p></li><li><p>Jeśli masz mniej niż 25% <strong>Zdrowia</strong>, @Rule[action.strike]{uderzenie} zadaje <strong>+3 obrażenia</strong>.</p></li></ul><p>Premia do obrażeń jest dwukrotnie większa, jeśli używasz broni <strong>dwuręcznej</strong>.</p>"
                 }
             }
         },
@@ -307,7 +312,7 @@
         },
         "Blightcaller": {
             "name": "Siewca zarazy",
-            "description": "<p>Życie to nieograniczony wzrost, a niekontrolowany wzrost gnije. Zaklęcia tworzone za pomocą <strong>Runy życia</strong> stają się zaklęciami zarazy. Zadają obrażenia typu @Rule[damageType.poison] zasobowi @Rule[resource.health] zamiast go przywracać, a odpiera się je obroną @Rule[defense.fortitude].</p>"
+            "description": "<p>Życie to niepohamowany wzrost, a wzrost bez umiaru prowadzi do rozkładu. Posługujesz się <strong>Runą Życia</strong>, by szerzyć zarazę. Zaklęcia komponowane za jej pomocą zadają obrażenia od @Rule[damageType.poison]{trucizny} w @Rule[resource.health]{Zdrowiu}, a cel broni się przed nimi @Rule[defense.fortitude]{Wytrwałością}. Nadal możesz komponować zaklęcia przywracające @Rule[resource.health]{Zdrowie}, lecz otrzymujesz wtedy jedną @Rule[dice.bane]{Zgubę}.</p>"
         },
         "Blood Frenzy": {
             "name": "Krwawa furia",
@@ -361,7 +366,7 @@
         },
         "Cadence": {
             "name": "Kadencja",
-            "description": "<p>Jesteś wyszkolony w wykonywaniu sekwencji ataków wręcz z rytmiczną precyzją. Kiedy wykonujesz kilka <strong>uderzeń</strong> z rzędu przy użyciu jednoręcznej broni do walki wręcz, zyskujesz kumulującą się <strong>@Rule[dice.boon]{+1 Korzyść}</strong> przy każdym kolejnym ataku.</p>"
+            "description": "<p>Ćwiczysz sekwencje ataków wręcz, aż wykonujesz je z rytmiczną precyzją. Gdy wykonujesz serię @Rule[action.strike]{uderzeń} jednoręczną bronią do walki wręcz, zyskujesz kumulującą się @Rule[dice.boon]{+1 Korzyść} do każdego kolejnego ataku.</p>"
         },
         "Camaraderie": {
             "name": "Braterstwo",
@@ -369,7 +374,7 @@
             "actions": {
                 "Camaraderie": {
                     "name": "Braterstwo",
-                    "description": "<p>Po @Action[default rest] odnajdujesz wspólny język z każdym towarzyszem. Wykonujesz test @Rule[skill.society] przeciwko obronie @Rule[defense.madness] każdego z nich. Przy sukcesie tracą <strong>Obłęd</strong> równy połowie twojej wartości @Rule[ability.wisdom], a przy @Rule[dice.criticalSuccess] — pełnej wartości @Rule[ability.wisdom].</p>"
+                    "description": "<p>Po akcji @Action[default rest] znajdujesz wspólny język z każdym z towarzyszy. Wykonujesz test @Rule[skill.society]{Społeczeństwa} przeciw @Rule[defense.madness]{progowi mobilizacji} każdego z nich. Przy sukcesie Obłęd towarzysza maleje o połowę twojej @Rule[ability.wisdom]{Mądrości}, a przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} o pełną wartość twojej @Rule[ability.wisdom]{Mądrości}.</p>"
                 }
             }
         },
@@ -387,7 +392,7 @@
             "actions": {
                 "Challenge": {
                     "name": "Wyzwanie",
-                    "description": "<p>Wybierasz godnego przeciwnika i zmuszasz go do pojedynku samą siłą swojej obecności. Cel staje się twoim <strong>wyzwanym</strong> rywalem do czasu zakończenia walki, pokonania go lub wyzwania innego przeciwnika. W danym momencie możesz mieć tylko jednego wyzwanego rywala.</p><p>Gdy twój rywal, z którym toczysz pojedynek, jest jedynym wrogiem, z którym walczysz, twoje zaangażowanie w pojedynek pogłębia się: na koniec każdej swojej tury zyskujesz kumulującą się premię +1 <strong>do obrażeń</strong> do twoich <strong>uderzeń</strong> przeciwko temu rywalowi, do maksymalnej wartości równej twojej <strong>@Rule[ability.presence]{Prezencji}</strong>. Ta premia resetuje się do zera, jeśli pojedynek zostanie przerwany, co ma miejsce, gdy inny wróg zaatakuje cię, jeśli twój rywal ucieknie z twojego <strong>@Rule[movement.engagement]{zaangażowania}</strong> lub jeśli uderzysz jakąkolwiek inną istotę.</p>",
+                    "description": "<p>Wybierasz godnego przeciwnika i siłą swojej prezencji wiążesz go z tobą w pojedynku. Wróg pozostaje twoim <strong>wyzwanym</strong> rywalem do końca <strong>walki</strong>, do chwili, gdy zostanie pokonany, albo do chwili, gdy <strong>wyzwiesz</strong> kogoś innego. Możesz mieć tylko jednego <strong>wyzwanego</strong> rywala naraz.</p><p>Dopóki <strong>wyzwany</strong> rywal jest jedynym wrogiem, z którym jesteś w zwarciu, coraz mocniej angażujesz się w pojedynek. Na końcu każdej swojej tury zyskujesz kumulującą się premię <strong>+1 do obrażeń</strong> od @Rule[action.strike]{uderzeń} wręcz przeciw niemu, do maksymalnej wartości równej twojej @Rule[ability.presence]{Prezencji}. Premia spada do zera, gdy pojedynek zostaje przerwany. Dzieje się tak, gdy inny wróg podejmie z tobą walkę w zwarciu, rywal ucieknie z twojego @Rule[movement.engagement]{zaangażowania} lub wykonasz @Rule[action.strike]{uderzenie} przeciw innej istocie.</p>",
                     "effects": [
                         {
                             "name": "Dominacja"
@@ -410,7 +415,7 @@
             "actions": {
                 "Charged Bolt": {
                     "name": "Naładowany pocisk",
-                    "description": "<p>Wykonujesz atak <strong>Talizmanem</strong> z cechą @Rule[action.empowered] przeciwko jednemu celowi.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.massive]{potężny} @Rule[action.talisman]{atak talizmanem} przeciw jednemu celowi.</p>"
                 }
             }
         },
@@ -420,7 +425,7 @@
             "actions": {
                 "Chastening Blow": {
                     "name": "Karzący cios",
-                    "description": "<p>Wykonujesz celowo nieśmiercionośne <strong>Uderzenie</strong> bronią, które zadaje obrażenia zasobowi @Rule[resource.morale] celu zamiast @Rule[resource.health].</p>"
+                    "description": "<p>Wykonujesz celowo nieśmiercionośne @Rule[action.strike]{uderzenie} bronią. Zadaje obrażenia w @Rule[resource.morale] celu zamiast w jego @Rule[resource.health]{Zdrowiu}.</p>"
                 }
             }
         },
@@ -439,13 +444,17 @@
                 }
             }
         },
+        "Chokehold": {
+            "name": "Chwyt duszący",
+            "description": "<p>Zaciskasz chwyt na gardle. Stworzenie, które przytrzymujesz akcją @Action[Compendium.crucible.talent.Item.grapple000000000 grapple], ma stan @Condition[silenced] przez cały czas trwania chwytu. Nie może wykonywać akcji z tagiem @Rule[action.vocal] ani rzucać <strong>zaklęć</strong> zawierających metamagiczną <strong>fleksję</strong>.</p>"
+        },
         "Clarify Intent": {
             "name": "Wyjaśnienie intencji",
-            "description": "Wykorzystujesz swoją świadomość sytuacyjną i zdolności perswazyjne, aby szybko przekazać sojusznikowi plan działania.",
+            "description": "<p>Korzystasz z rozeznania w sytuacji i siły perswazji, aby szybko przekazać sojusznikowi plan działania.</p>",
             "actions": {
                 "Clarify Intent": {
                     "name": "Wyjaśnienie intencji",
-                    "description": "<p>Wyjaśniasz swoje zamiary sojusznikowi znajdującemu się w odległości do 12 stóp. Wykonaj atak przy użyciu umiejętności <strong>@Rule[skill.diplomacy]{Dyplomacji}</strong> przeciwko @Rule[defense.madness]{Progowi mobilizacji} sojusznika. Jeśli atak się powiedzie, sojusznik zyskuje @Rule[resource.focus]{+1 punkt Skupienia} i @Rule[dice.boon]{+1 Korzyść} do akcji wykonanych w swojej następnej turze.</p>",
+                    "description": "<p>Wyjaśniasz swoje zamiary sojusznikowi w odległości do <strong>12 stóp</strong>. Wykonujesz atak <strong>umiejętnością</strong> @Rule[skill.diplomacy]{Dyplomacja} przeciw jego @Rule[defense.madness]{progowi mobilizacji}. Przy sukcesie sojusznik zyskuje @Rule[resource.focus]{+1 Skupienie} i @Rule[dice.boon]{+1 Korzyść} do akcji w swojej następnej turze.</p>",
                     "effects": [
                         {
                             "name": "Wyjaśnienie intencji"
@@ -499,6 +508,22 @@
             "name": "Przekonująca iluzja",
             "description": "<p>Dla ciebie kluczem do udanej iluzji nie jest jej drobiazgowa konstrukcja, lecz siła wiary w siebie. Twoja <strong>Runa iluzji</strong> skaluje się z @Rule[ability.presence] zamiast z @Rule[ability.intellect].</p>"
         },
+        "Composed Resistance": {
+            "name": "Opanowany opór",
+            "description": "<p>Twoje opanowanie samo w sobie jest bronią. Gdy wrogowi nie udaje się cię złamać, twój niewzruszony spokój zbija go z tropu.</p>",
+            "actions": {
+                "Composed Resistance": {
+                    "name": "Opanowany opór",
+                    "condition": "Odpierasz atak wymierzony w twój Refleks, Wytrwałość lub Wolę.",
+                    "description": "<p>Gdy odeprzesz atak wymierzony w twój @Rule[defense.reflex], @Rule[defense.fortitude]{Wytrwałość} lub @Rule[defense.willpower]{Wolę}, możesz w ramach @Rule[action.reaction]{reakcji} wytrącić napastnika z równowagi swoim opanowaniem. Wykonujesz atak @Rule[skill.diplomacy]{Dyplomacją} przeciw @Rule[defense.willpower]{Woli} napastnika. Przy sukcesie zyskuje on stan @Condition[disoriented] do końca swojej następnej tury.</p>",
+                    "effects": [
+                        {
+                            "name": "Zdezorientowany"
+                        }
+                    ]
+                }
+            }
+        },
         "Concussive Blows": {
             "name": "Ogłuszające ciosy",
             "description": "<p>Twoja siła fizyczna pozwalająca na posługiwanie się bronią białą zadającą obrażenia obuchowe może spowodować stan @Condition[staggered] przy @Rule[dice.criticalSuccess]{trafieniach krytycznych}, które zadają obrażenia @Rule[resource.health]{Zdrowia}.</p>\n<p>Efekt @Condition[staggered] trwa 1 rundę i zmniejsza maksymalną liczbę @Rule[resource.action]{Akcji} celu o 2.</p>"
@@ -518,7 +543,7 @@
                 "Counter Evade": {
                     "name": "Kontr-unik",
                     "condition": "Unikasz nadchodzącego ataku wręcz.",
-                    "description": "<p>Kiedy bronisz się przed uderzeniem wręcz za pomocą @Rule[defense.dodge]{Uniku}, możesz zużyć <strong>Punkty @Rule[resource.focus]{Skupienia}</strong>, aby odpowiedzieć <strong>uderzeniem</strong> o zmniejszonym koszcie, używając broni głównej.</p>"
+                    "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.dodge]{uniku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem bronią w głównej ręce.</p>"
                 }
             }
         },
@@ -529,7 +554,7 @@
                 "Counter Riposte": {
                     "name": "Kontr-riposta",
                     "condition": "Parujesz nadchodzący atak wręcz.",
-                    "description": "<p>Gdy bronisz się przed atakiem wręcz za pomocą <strong>@Rule[defense.parry]{Parowania}</strong>, możesz zareagować i zużyć <strong>@Rule[resource.focus]{Skupienie}</strong>, aby wykonać kontratak w postaci <strong>uderzenia</strong> o obniżonym koszcie, z cechą @Rule[action.accurate].</p>"
+                    "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.parry]{parowania}, możesz w reakcji wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.accurate]{dokładnym} @Rule[action.strike]{uderzeniem} obniżonym kosztem.</p>"
                 }
             }
         },
@@ -540,7 +565,7 @@
                 "Counter Strike": {
                     "name": "Kontratak",
                     "condition": "Blokujesz nadchodzący atak wręcz.",
-                    "description": "<p>Kiedy bronisz się przed atakiem wręcz za pomocą <strong>@Rule[defense.block]{Bloku}</strong>, możesz zużyć <strong>Punkty @Rule[resource.focus]{Skupienia}</strong>, aby odpowiedzieć <strong>uderzeniem</strong> o zmniejszonym koszcie, używając broni głównej.</p>"
+                    "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.block]{bloku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem przy użyciu broni do walki wręcz.</p>"
                 }
             }
         },
@@ -552,6 +577,43 @@
                     "name": "Przeciwzaklęcie",
                     "condition": "Inna istota, którą można dostrzec, rzuca zaklęcie.",
                     "description": "<p>Formujesz tajemniczą energię w przeciwdziałające zaklęcie, kierując je na widocznego maga w promieniu 30 stóp.</p><p>Wybierz <strong>Runę</strong> i <strong>Gest</strong>, które znasz, aby spróbować przeciwdziałać zaklęciu. Wybranie Runy przeciwnej do tej użytej w zaklęciu zapewnia <strong>@Rule[dice.boon]{+2 Korzyści}</strong> do twojej próby. Wybranie Gestu identycznego z tym używanym w zaklęciu również zapewnia <strong>@Rule[dice.boon]{+2 Korzyści}</strong> do twojej próby.</p><p>Wykonaj @Rule[action.harmless]{nieszkodliwy} atak magiczny przeciwko obronie <strong>@Rule[defense.willpower]{Woli}</strong> celu. Jeśli wynik rzutu przekroczy obronę celu, zaklęcie zostanie skontrowane, a jego magia unieważniona, nie wywołując żadnych efektów.</p>"
+                }
+            }
+        },
+        "Crosscut": {
+            "name": "Krzyżowe cięcie",
+            "description": "<p>Opanowujesz szeroki zamach obiema broniami, który przecina wszystko na twojej drodze.</p>",
+            "actions": {
+                "Crosscut": {
+                    "name": "Krzyżowe cięcie",
+                    "description": "<p>W czasie jednego ataku prowadzisz oba ostrza szerokim łukiem jak nożyce. Wykonujesz @Rule[action.strike]{uderzenie} każdą bronią w każdą istotę w obszarze, zarówno wroga, jak i sojusznika. Każde uderzenie jest @Rule[action.weakened]{osłabione}.</p>"
+                }
+            }
+        },
+        "Darting Touch": {
+            "name": "Błyskawiczny dotyk",
+            "description": "<p>Twoja dłoń porusza się szybciej, niż może dostrzec oko, przekazując magiczną moc przy każdym przelotnym dotknięciu. Twój <strong>Gest: Dotyk</strong> skaluje się ze @Rule[ability.dexterity]{Zręcznością} zamiast z @Rule[ability.presence]{Prezencją} i zadaje <strong>6 bazowych obrażeń</strong> zamiast 4.</p>"
+        },
+        "Deadeye Shot": {
+            "name": "Strzał wyborowy",
+            "description": "<p>W pełnym skupieniu przygotowujesz jeden strzał i czekasz na idealną chwilę, by go oddać.</p>",
+            "actions": {
+                "Deadeye Aim": {
+                    "name": "Celowanie wyborowe",
+                    "description": "<p>Gdy masz wyposażoną broń dystansową, bierzesz na cel widocznego wroga w dowolnej odległości. Zyskujesz efekt <strong>Celowanie wyborowe</strong>, który musisz podtrzymać na początku swojej następnej tury. Wróg zyskuje efekt <strong>Na muszce</strong>, który ostrzega go, że do niego celujesz. Oba efekty kończą się z końcem twojej następnej tury lub gdy oddasz <strong>Strzał wyborowy</strong>. Musisz strzelić, zanim poruszysz się w tej turze.</p>",
+                    "effects": [
+                        {
+                            "name": "Celowanie wyborowe"
+                        },
+                        {
+                            "name": "Na muszce"
+                        }
+                    ]
+                },
+                "Deadeye Shot": {
+                    "name": "Strzał wyborowy",
+                    "condition": "W poprzedniej rundzie rozpoczęto celowanie. W tej turze je podtrzymujesz i jeszcze się nie poruszasz.",
+                    "description": "<p>W następnej turze po wycelowaniu, po podtrzymaniu celowania i przed wykonaniem ruchu, oddajesz przygotowany strzał. Wykonujesz dystansowe @Rule[action.strike]{uderzenie} przeciw wrogowi, do którego celujesz. Uderzenie jest @Rule[action.deadly]{mordercze} i @Rule[action.accurate]{dokładne}, a jego zasięg jest równy zasięgowi twojej broni.</p>"
                 }
             }
         },
@@ -576,6 +638,10 @@
                 }
             }
         },
+        "Defiant Flame": {
+            "name": "Nieugięty płomień",
+            "description": "<p>Twój ogień podsyca upór. Im silniejszy napór świata, tym gwałtowniej płonie. Twoje użycie <strong>Runy Płomienia</strong> skaluje się z @Rule[ability.presence]{Prezencją} zamiast z @Rule[ability.intellect]{Intelektem}.</p>"
+        },
         "Defiant Will": {
             "name": "Nieugięta wola",
             "description": "<p>W miarę jak twoje ciało słabnie, twój umysł staje się silniejszy. Otrzymujesz premię do <strong>@Rule[defense.willpower]{Woli}</strong> równą twojej wartości <strong>@Rule[ability.toughness]{Wytrzymałości}</strong>, przeliczoną proporcjonalnie do utraconego <strong>@Rule[resource.health]{Zdrowia}</strong>.</p>"
@@ -598,7 +664,7 @@
             "actions": {
                 "Whirlwind": {
                     "name": "Wicher",
-                    "description": "<p>Stajesz się cyklonem wirującej broni, wykonując <strong>uderzenie</strong> obiema broniami przeciwko każdemu wrogowi w zasięgu.</p>"
+                    "description": "<p>Wirujesz z obiema broniami, wykonując nimi @Rule[action.strike]{uderzenia} przeciw każdemu wrogowi w zasięgu.</p>"
                 }
             }
         },
@@ -612,7 +678,7 @@
             "actions": {
                 "Dirty Tricks": {
                     "name": "Nieczyste zagrania",
-                    "description": "<p>Rzucasz odłamkami w oczy przeciwnika. Jeśli <strong>uderzenie</strong> się powiedzie, przeciwnik zostaje @Condition[blinded] do końca swojej następnej <strong>tury</strong>.</p>",
+                    "description": "<p>Ciskasz odłamki w oczy wroga. Jeśli @Rule[action.strike]{uderzenie} się powiedzie, wróg zyskuje stan @Condition[blinded] do końca swojej następnej <strong>tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Nieczyste zagrania"
@@ -631,7 +697,7 @@
             "actions": {
                 "Disarming Strike": {
                     "name": "Atak rozbrajający",
-                    "description": "<p>Wykonujesz <strong>uderzenie</strong> przeciwko obronie <strong>@Rule[defense.reflex]{Refleksu}</strong> pojedynczego celu. Technika ta jest <strong>@Rule[action.difficult]{Trudna}</strong> do wykonania i zadaje @Rule[action.weakened]{osłabione} obrażenia. Jeśli się powiedzie, broń głównej ręki celu zostaje <strong>Upuszczona</strong>.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} przeciw @Rule[defense.reflex]{Refleksowi} pojedynczego celu. Ta technika jest @Rule[action.difficult]{trudna} i zadaje @Rule[action.weakened]{osłabione} obrażenia. Jeśli @Rule[action.disarm]{rozbrojenie} się powiedzie, cel upuszcza broń trzymaną w głównej ręce.</p>"
                 }
             }
         },
@@ -670,7 +736,7 @@
             "actions": {
                 "Offhand Strike": {
                     "name": "Uderzenie z drugiej ręki",
-                    "description": "<p>Natychmiast po wykonaniu podstawowej akcji @Action[default strike] bronią główną wykonujesz dodatkowe <strong>uderzenie</strong> bronią z <strong>drugiej ręki</strong>, którego koszt jest zmniejszony.</p>"
+                    "description": "<p>Natychmiast po wykonaniu podstawowej akcji @Action[default strike] bronią w głównej ręce wykonujesz kolejne @Rule[action.strike]{uderzenie} obniżonym kosztem bronią trzymaną w <strong>drugiej ręce</strong>.</p>"
                 }
             }
         },
@@ -680,7 +746,23 @@
             "actions": {
                 "Estocade": {
                     "name": "Rozstrzygający sztych",
-                    "description": "<p>Zadajesz dokładny, zdecydowany cios przeciwnikowi, którego zaskoczyłeś w niekorzystnej sytuacji. Wykonujesz <strong>uderzenie</strong> bronią w ręce głównej, z cechami @Rule[action.empowered] i @Rule[action.keen].</p><p>Możesz wykonać ten atak wyłącznie przeciwko celowi, który jest w stanie @Condition[exposed], @Condition[prone], @Condition[slowed], @Condition[staggered], @Condition[paralyzed] lub który został pozbawiony broni głównej.</p>"
+                    "description": "<p>Wymierzasz precyzyjne, rozstrzygające pchnięcie w przeciwnika, którego obrona osłabła. Wykonujesz @Rule[action.massive]{potężne} i @Rule[action.keen]{ostre} @Rule[action.strike]{uderzenie} bronią trzymaną w głównej ręce.</p><p>Możesz wykonać ten atak tylko przeciw celowi w stanie @Condition[exposed], @Condition[prone], @Condition[slowed], @Condition[staggered] lub @Condition[paralyzed] albo takiemu, który został rozbrojony z broni w głównej ręce.</p>"
+                }
+            }
+        },
+        "Duplicitous Resistance": {
+            "name": "Zwodniczy opór",
+            "description": "<p>Pozwalasz wrogom uwierzyć, że odnaleźli twój słaby punkt. Gdy próba złamania cię się nie powiedzie, udajesz lukę w obronie, której szukali. Po tym zwodzie napastnik wątpi w każdy swój krok.</p>",
+            "actions": {
+                "Duplicitous Resistance": {
+                    "name": "Zwodniczy opór",
+                    "condition": "Odpierasz atak wymierzony w twój Refleks, Wytrwałość lub Wolę.",
+                    "description": "<p>Gdy odeprzesz atak wymierzony w twój @Rule[defense.reflex], @Rule[defense.fortitude]{Wytrwałość} lub @Rule[defense.willpower]{Wolę}, możesz w ramach @Rule[action.reaction]{reakcji} udać lukę w obronie i zasiać wątpliwość w napastniku. Wykonujesz atak @Rule[skill.deception]{Oszustwem} przeciw jego @Rule[defense.willpower]{Woli}. Przy sukcesie zyskuje on stan @Condition[hexed] do końca swojej następnej tury i otrzymuje +1 @Rule[dice.bane]{Zgubę} do wszystkich testów.</p>",
+                    "effects": [
+                        {
+                            "name": "Obłożony urokiem"
+                        }
+                    ]
                 }
             }
         },
@@ -712,7 +794,7 @@
             "actions": {
                 "Executioner's Strike": {
                     "name": "Atak egzekutora",
-                    "description": "<p>Wykonujesz uderzenie bronią dwuręczną. Jeśli atak się powiedzie, a przeciwnik ma mniej niż połowę maksymalnego <strong>@Rule[resource.health]{Zdrowia}</strong>, atak jest @Rule[action.deadly]{morderczy}, a przeciwnik otrzymuje stan @Condition[bleeding] na 3 rundy, otrzymując co rundę dodatkowe obrażenia równe twojej wartości @Rule[ability.strength]{Siły}.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bronią dwuręczną. Jeśli trafisz, a cel ma mniej niż połowę maksymalnego @Rule[resource.health]{Zdrowia}, uderzenie jest @Rule[action.deadly]{mordercze}. Cel zyskuje wówczas stan @Condition[bleeding] na <strong>3 rundy</strong> i w każdej rundzie otrzymuje dodatkowe obrażenia równe twojej @Rule[ability.strength]{Sile}.</p>",
                     "effects": [
                         {
                             "name": "Atak egzekutora"
@@ -742,7 +824,7 @@
         },
         "Eye of the Storm": {
             "name": "Oko cyklonu",
-            "description": "<p>Gdy użyjesz akcji @Action[default delay], by opóźnić turę zyskujesz @Rule[dice.boon]{+2 Korzyści} do wszystkich <strong>Uderzeń</strong> i ataków <strong>Zaklęciami</strong> przeciwko wrogowi, któremu pozwoliłeś działać przed tobą w tej rundzie.</p>"
+            "description": "<p>Po wykonaniu akcji @Action[default delay] zyskujesz @Rule[dice.boon]{+2 Korzyści} do każdego @Rule[action.strike]{uderzenia} lub ataku <strong>zaklęciem</strong> przeciw wrogowi, któremu pozwalasz działać przed sobą w tej rundzie.</p>"
         },
         "Fan of Arrows": {
             "name": "Wachlarz strzał",
@@ -760,7 +842,7 @@
             "actions": {
                 "Feinting Strike": {
                     "name": "Atak pozorowany",
-                    "description": "<p>Wykonujesz zwód bronią główną, przeprowadzając atak <strong>@Rule[skill.deception]{Oszustwa}</strong> przeciwko obronie <strong>@Rule[defense.reflex]{Refleksu}</strong> celu. Natychmiast wykonujesz <strong>uderzenie</strong> bronią <strong>drugiej ręki</strong>.</p><p>Jeśli twoje Oszustwo zakończyło się sukcesem, otrzymujesz <strong>@Rule[dice.boon]{+2 Korzyści}</strong> do uderzenia i zadajesz dodatkowe <strong>+6 obrażeń</strong>.</p>"
+                    "description": "<p>Markujesz cios bronią w głównej ręce, wykonując atak @Rule[skill.deception]{Oszustwem} przeciw @Rule[defense.reflex]{Refleksowi} celu. Natychmiast wykonujesz @Rule[action.strike]{uderzenie} bronią trzymaną w <strong>drugiej ręce</strong>.</p><p>Jeśli zwód się powiedzie, zyskujesz @Rule[dice.boon]{+2 Korzyści} do tego @Rule[action.strike]{uderzenia}, a ono zadaje dodatkowe <strong>6 obrażeń</strong>.</p>"
                 }
             }
         },
@@ -774,7 +856,7 @@
             "actions": {
                 "Ferocious Leap": {
                     "name": "Dziki skok",
-                    "description": "<p><strong>Wyskakujesz</strong> na wysokość do 10 stóp i wykonujesz <strong>uderzenie</strong> na wroga znajdującego się w zasięgu walki wręcz od miejsca lądowania. Twój ruch ignoruje trudny teren i nie jest blokowany przez wrogie stworzenia.</p>"
+                    "description": "<p>Wykonujesz <strong>skok</strong> na odległość do <strong>10 stóp</strong> i zadajesz @Rule[action.strike]{uderzenie} wrogowi w zasięgu walki wręcz od miejsca lądowania. Ignorujesz trudny teren, a wrogie stworzenia nie blokują twojego ruchu.</p>"
                 }
             }
         },
@@ -795,11 +877,11 @@
         },
         "Flaming Arrow": {
             "name": "Płonąca strzała",
-            "description": "<p>Poświęcasz czas na zapalenie i wystrzelenie strzały pokrytej łatwopalną smołą. Strzał ten trwa dłużej, ale zadaje duże obrażenia zarówno stworzeniom, jak i budowlom.</p>",
+            "description": "<p>Poświęcasz chwilę, by podpalić i wypuścić strzałę powleczoną łatwopalną smołą. Taki strzał trwa dłużej, ale płomienie szkodzą stworzeniom i budowlom, którym zwykły grot nic by nie zrobił.</p>",
             "actions": {
                 "Flaming Arrow": {
                     "name": "Płonąca strzała",
-                    "description": "<p>Wystrzeliwujesz <strong>@Rule[action.empowered]{Wzmocniony}</strong> atak dystansowy przy użyciu broni <strong>Miotanej</strong>, która zadaje obrażenia od <strong>Ognia</strong> przy uderzeniu.</p>"
+                    "description": "<p>Oddajesz @Rule[action.empowered]{wzmocniony} strzał z @Rule[action.projectile]{broni miotającej}. Przy trafieniu zadaje obrażenia od @Rule[damageType.fire]{ognia}.</p>"
                 }
             }
         },
@@ -843,7 +925,7 @@
             "actions": {
                 "Flurry": {
                     "name": "Grad ciosów",
-                    "description": "<p><strong>Uderzasz</strong> dwukrotnie każdą bronią, ale każde uderzenie jest <strong>@Rule[action.difficult]{Trudne}</strong>.</p>"
+                    "description": "<p>Wykonujesz dwa @Rule[action.strike]{uderzenia} każdą bronią, ale każde z nich jest @Rule[action.difficult]{trudne}.</p>"
                 }
             }
         },
@@ -853,7 +935,7 @@
             "actions": {
                 "Flying Kick": {
                     "name": "Kopnięcie w locie",
-                    "description": "<p><strong>Przesuń</strong> się do przodu o co najmniej 3 stopy, a maksymalnie o długość @Rule[movement.stride]{biegu}, poruszając się po linii prostej, aby kopnąć wroga @Rule[action.empowered]{wzmocnionym} <strong>uderzeniem</strong>.</p>"
+                    "description": "<p>W ramach tej akcji @Rule[action.movement]{ruchu} poruszasz się w linii prostej o co najmniej <strong>3 stopy</strong>, nie dalej niż pozwala twój @Rule[movement.stride]{Bieg}, a następnie kopiesz wroga @Rule[action.empowered]{wzmocnionym} @Rule[action.strike]{uderzeniem}.</p>"
                 }
             }
         },
@@ -863,7 +945,7 @@
         },
         "Focused Anticipation": {
             "name": "Skupione oczekiwanie",
-            "description": "Przewidywanie prowadzi do zdecydowanych działań. Jeśli masz najwyższy wynik <strong>Inicjatywy</strong> w rundzie walki, zyskujesz <strong>@Rule[resource.focus]{+1 Skupienia}</strong>."
+            "description": "<p>Przewidywanie pozwala działać zdecydowanie. Gdy w danej rundzie walki masz najwyższą <strong>inicjatywę</strong>, zyskujesz @Rule[resource.focus]{+1 Skupienie}.</p>"
         },
         "Forensic Reconstruction": {
             "name": "Rekonstrukcja śledcza",
@@ -899,7 +981,7 @@
         },
         "Gambit": {
             "name": "Gambit",
-            "description": "<p>Niektórzy walczą zgodnie z zasadami, ty walczysz, licząc na szansę. Każda wymiana ciosów to zakład: odczytujesz zamiary przeciwnika, podejmujesz ryzykowne decyzje, by skłonić go do nadmiernego zaangażowania, a następnie stawiasz wszystko na jedną kartę, licząc na przełomowy wynik. Ufasz swojej intuicji, sprytowi i pewnym tajemniczym sztuczkom, by przechylić szalę na swoją stronę, zyskując następujące korzyści:</p><ul><li><p><em>Zdradzający sygnał.</em> Widzisz cios, zanim zostanie zadany. Twój <strong>@Rule[defense.dodge]{Unik}</strong> jest obliczany na podstawie <strong>@Rule[ability.intellect]{Intelektu}</strong> zamiast <strong>@Rule[ability.dexterity]{Zręczności}</strong>, jeśli twój <strong>@Rule[ability.intellect]{Intelekt}</strong> jest wyższy. </p></li><li><p><em>Podrobione kości.</em> Szczęście sprzyja tym, którzy mu pomagają. Raz na rundę, gdy po raz pierwszy wyrzucisz 1 na dowolnej kości, kość ta jest rzucana ponownie, a nowy wynik zostaje zachowany.</p></li><li><p><em>Podbij stawkę.</em> Wykonując akcję @Action[default strike], możesz zdecydować się na postawienie dodatkowych @Rule[dice.bane]{Zgub} przeciwko sobie. Jeśli atak trafi wroga, otrzymujesz tyle <strong>ładunków Gambitu</strong>, ile @Rule[dice.bane]{Zgub} postawiono. Punkty te kumulują się do końca walki lub do momentu ich wykorzystania.</p></li></ul>",
+            "description": "<p>Walczysz jak hazardzista. Każda wymiana ciosów to zakład. Odczytujesz zamiary przeciwnika, ryzykownymi zagraniami skłaniasz go do odsłonięcia się i stawiasz wszystko na wygraną, która może odwrócić losy walki. Zdajesz się na instynkt, spryt i kilka magicznych sztuczek, by przechylić szalę na swoją stronę.</p><ul><li><p><em>Zdradliwy gest.</em> Dostrzegasz cios, zanim padnie. Twój @Rule[defense.dodge]{unik} jest obliczany na podstawie @Rule[ability.intellect]{Intelektu} zamiast @Rule[ability.dexterity]{Zręczności}, jeśli twój @Rule[ability.intellect]{Intelekt} jest wyższy.</p></li><li><p><em>Podrobione kości.</em> Szczęście sprzyja tym, którzy mu pomagają. Raz na rundę, gdy po raz pierwszy wyrzucisz 1 na dowolnej kości, przerzucasz ją i zachowujesz nowy wynik.</p></li><li><p><em>Podbicie stawki.</em> Gdy wykonujesz akcję @Action[default strike], możesz nałożyć na siebie dodatkowe @Rule[dice.bane]{Zguby}. Jeśli @Rule[action.strike]{uderzenie} trafi wroga, otrzymujesz tyle ładunków <strong>Gambitu</strong>, ile @Rule[dice.bane]{Zgub} postawisz. Ładunki gromadzą się do końca <strong>walki</strong> lub do wydania.</p></li></ul>",
             "actions": {
                 "All-In": {
                     "name": "Wszystko na jedną kartę",
@@ -965,7 +1047,7 @@
         },
         "Gesture: Strike": {
             "name": "Gest: Uderzenie",
-            "description": "<p>Wzmacniasz bezpośredni atak z bliskiej odległości tajemniczą esencją runy, wykonując uderzenie wyposażoną bronią.</p><p>Gest Uderzenia zależy od <strong>@Rule[ability.strength]{Siły}</strong> postaci i zadaje obrażenia w oparciu o używaną broń, ale z typem obrażeń wbudowanej runy. Gest ten nie wymaga wolnej ręki i ma podstawowy koszt <strong>1 Skupienia</strong> oprócz kosztu @Rule[resource.action]{Akcji} za <strong>Uderzenie</strong> bronią.</p>"
+            "description": "<p>Wzmacniasz atak z bliska magiczną esencją <strong>runy</strong>, wykonując @Rule[action.strike]{uderzenie} wyposażoną bronią.</p><p>Gest <strong>Uderzenie</strong> skaluje się z @Rule[ability.strength]{Siłą}. Obrażenia zależą od użytej broni, ale ich typ określa użyta <strong>runa</strong>. Gest nie wymaga wolnej ręki i kosztuje <strong>1 punkt Skupienia</strong> oprócz @Rule[resource.action]{Akcji} wymaganych do @Rule[action.strike]{uderzenia} bronią.</p>"
         },
         "Gesture: Surge": {
             "name": "Gest: Fala",
@@ -977,7 +1059,7 @@
         },
         "Gladiator": {
             "name": "Gladiator",
-            "description": "<p>Raz na rundę możesz wykonać @Rule[action.reaction]{Reakcję}, która obejmuje uderzenie, nie zużywający żadnego punktu @Rule[resource.focus]{Skupienia}.</p>"
+            "description": "<p>Raz na <strong>rundę</strong> możesz wykonać @Rule[action.reaction]{reakcję} obejmującą @Rule[action.strike]{uderzenie} bez wydawania @Rule[resource.focus]{Skupienia}.</p>"
         },
         "Grainwork": {
             "name": "Znajomość słojów",
@@ -1014,7 +1096,7 @@
             "actions": {
                 "Hamstring": {
                     "name": "Podcinanie",
-                    "description": "<p>Wykonujesz <strong>uderzenie</strong>, które jest <strong>@Rule[action.difficult]{Trudne}</strong>, ale jeśli się powiedzie, powoduje stan @Condition[slowed] na <strong>3 Rundy</strong>.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.difficult]{trudne} @Rule[action.strike]{uderzenie}. Jeśli trafisz, cel zyskuje stan @Condition[slowed] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
                             "name": "Podcinanie"
@@ -1033,7 +1115,7 @@
             "actions": {
                 "Headbutt": {
                     "name": "Uderzenie głową",
-                    "description": "<p>Wykonaj <strong>uderzenie</strong> bez broni przeciwko obronie <strong>@Rule[defense.fortitude]{Wytrwałości}</strong> sąsiadującego wroga. Jeśli twoja <strong>Inicjatywa</strong> jest wyższa od inicjatywy celu, otrzymujesz <strong>@Rule[dice.boon]{+1 Korzyść}</strong> do tego ataku.</p><p>Ten atak jest <strong>@Rule[action.difficult]{Trudny}</strong> i zadaje jedynie @Rule[action.weakened] obrażenia, ale w przypadku powodzenia powoduje @Condition[staggered] na jedną rundę.</p><p>Ta akcja zawsze wykorzystuje atak nieuzbrojony, nawet jeśli twoje miejsca na broń są zajęte przez inne przedmioty.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bez broni przeciw @Rule[defense.fortitude]{Wytrwałości} sąsiadującego wroga. Jeśli masz wyższą <strong>inicjatywę</strong> niż cel, zyskujesz @Rule[dice.boon]{+1 Korzyść} do tego ataku.</p><p>Atak jest @Rule[action.difficult]{trudny} i zadaje @Rule[action.slight]{lekkie} obrażenia, ale w razie powodzenia nakłada stan @Condition[staggered] na <strong>1 rundę</strong>.</p><p>Ta akcja zawsze korzysta z broni przypisanej do <strong>walki bez broni</strong>, nawet gdy obie ręce zajmuje inna broń.</p>",
                     "effects": [
                         {
                             "name": "Uderzenie głową"
@@ -1066,6 +1148,16 @@
                 }
             }
         },
+        "Healer's Vigil": {
+            "name": "Czuwanie uzdrowiciela",
+            "description": "<p>Znasz rytm czuwania przy chorych. Wiesz, kiedy zmienić opatrunek, kiedy oczyścić ranę, a kiedy samemu odpocząć. Towarzysze pod twoją opieką szybciej zdrowieją w ciągu nocy.</p>",
+            "actions": {
+                "Healer's Vigil": {
+                    "name": "Czuwanie uzdrowiciela",
+                    "description": "<p>Podczas akcji @Action[default rest] pomiędzy okresami własnego snu opatrujesz rany towarzyszy. Wykonujesz test @Rule[skill.medicine]{Medycyny} przeciw @Rule[defense.wounds]{progowi leczenia} każdego z nich. Przy sukcesie liczba jego Ran maleje o połowę twojej @Rule[ability.wisdom]{Mądrości}, a przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} o pełną wartość twojej @Rule[ability.wisdom]{Mądrości}.</p>"
+                }
+            }
+        },
         "Hearthwork": {
             "name": "Sztuka kucharska",
             "description": "<p>To ty pilnujesz, by wszyscy się najedli. Gorąca miska podana towarzyszowi po ciężkim dniu jest istotą twojego fachu i nigdy nie pozwalasz nikomu zasnąć z głodu.</p>",
@@ -1083,7 +1175,7 @@
             "actions": {
                 "Heavy Strike": {
                     "name": "Mocne uderzenie",
-                    "description": "<p>Wykonujesz potężne <strong>Uderzenie</strong> bronią w głównej ręce. Atak jest wolniejszy, ale zyskuje @Rule[action.empowered], aby zadać dodatkowe obrażenia.</p>"
+                    "description": "<p>Wkładasz cały ciężar ciała w @Rule[action.massive]{potężne} @Rule[action.strike]{uderzenie} bronią trzymaną w głównej ręce. Atak trwa dłużej, ale zadaje znacznie większe obrażenia.</p>"
                 }
             }
         },
@@ -1113,11 +1205,15 @@
         },
         "Impenetrable Guard": {
             "name": "Niezłomny strażnik",
-            "description": "<p>Twoja obrona udaremnia ataki przeciwników, którzy bezskutecznie próbują znaleźć lukę w twojej gardzie. Gdy <strong>uderzenie</strong> wroga skierowane przeciwko tobie kończy się @Rule[defense.block]{Blokiem} lub <strong>Draśnięciem</strong>, wróg ten otrzymuje @Rule[dice.bane]{+1 Zgubę} podczas swojego następnego ataku na ciebie.</p>"
+            "description": "<p>Twoja obrona utrudnia napastnikom znalezienie luki. Jeśli @Rule[action.strike]{uderzenie} wroga skończy się @Rule[defense.block]{blokiem} lub <strong>muśnięciem</strong>, otrzymuje on @Rule[dice.bane]{+1 Zgubę} do kolejnego @Rule[action.strike]{uderzenia} przeciw tobie.</p>"
         },
         "Impetus": {
             "name": "Impet",
             "description": "<p>Masz talent do wykorzystywania powolności myślenia innych. Jeśli jesteś pierwszy w kolejności inicjatywy podczas rundy walki, zyskujesz +1 do aktualnej i maksymalnej liczby @Rule[resource.action]{Akcji}.</p>"
+        },
+        "Inevitable Opening": {
+            "name": "Nieuchronna luka",
+            "description": "<p>Myślisz kilka ruchów naprzód. Pozwalasz wrogom działać, aż ujawnią słaby punkt. Po użyciu akcji @Action[default delay] twoje pierwsze w tej rundzie uderzenie lub zaklęcie, które trafi lub muśnie wroga działającego przed tobą, nakłada na niego stan @Condition[exposed] do końca jego następnej tury.</p>"
         },
         "Inexorable Flame": {
             "name": "Nieustępliwy płomień",
@@ -1137,7 +1233,7 @@
         },
         "Inflection: Elude": {
             "name": "Fleksja: Unikanie",
-            "description": "<p>Wzmocnij zaklęcie, aby utrudnić przeciwnikowi odwet za jego rzucenie. Zaklęcie to nie daje możliwości wykonywania reakcji związanych z uderzeniami, niezależnie od wyników zaklęcia.</p>"
+            "description": "<p>Utrudniasz wrogowi odwet za rzucenie zaklęcia. To zaklęcie nie pozwala wykonać żadnej reakcji obejmującej @Rule[action.strike]{uderzenie}, bez względu na wynik rzucenia.</p>"
         },
         "Inflection: Extend": {
             "name": "Fleksja: Rozszerzanie",
@@ -1145,7 +1241,7 @@
         },
         "Inflection: Negate": {
             "name": "Fleksja: Negacja",
-            "description": "<p>Odwracasz działanie zaklęcia. Zaklęcie @Spell[life.touch], które zwykle leczy cel, staje się zaklęciem @Spell[life.touch.negate] i zadaje obrażenia od <strong>Trucizny</strong>. Zaklęcie @Spell[death.ward], które zwykle zwiększa odporność na obrażenia od <strong>Zepsucia</strong>, staje się zaklęciem @Spell[death.ward.negate] i zamiast tego nakłada na wroga podatność na obrażenia od <strong>Zepsucia</strong>.</p><section class=\"construction\"><p>Działanie fleksji Negacja nie jest jeszcze zautomatyzowane w pierwszych testach gry. Fleksja pokazuje planowany kierunek rozwoju czaroznawstwa.</p></section>"
+            "description": "<p>Odwracasz działanie zaklęcia. Jeśli gest zadaje obrażenia celom, zaklęcie zamiast tego tłumi działanie danego żywiołu. Dla każdego celu wykonujesz test przeciw najniższemu <strong>ST usunięcia</strong> spośród działających na niego efektów zadających w czasie obrażenia tego samego typu. Kończysz każdy taki efekt, którego ST usunięcia test przekroczy. Zaklęcie @Spell[flame.touch.negate] gasi stan <strong>Płonący</strong>, a @Spell[life.touch.negate] usuwa stan <strong>Zatruty</strong>.</p><p>Zaklęcie @Spell[death.aspect.negate] staje się klątwą, która zwiększa podatność celu na obrażenia od <strong>zepsucia</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Fleksja Negacja jeszcze nie zmienia gestów Glif, Wytwór, Przywoływanie, Zmysł, Aura i Uderzenie.</p>"
         },
         "Inflection: Pull": {
             "name": "Fleksja: Przyciąganie",
@@ -1159,6 +1255,10 @@
             "name": "Fleksja: Przyspieszanie",
             "description": "<p>Wzmocnij zaklęcie, przyspieszając tempo jego rzucania kosztem zwiększonego @Rule[resource.focus]{skupienia}. Fleksja Przyspieszania zmniejsza koszt <strong>@Rule[resource.action]{Akcji}</strong> zaklęcia o 1, zwiększając jednocześnie jego koszt <strong>@Rule[resource.focus]{Skupienia}</strong> o 1.</p>"
         },
+        "Inflection: Reach": {
+            "name": "Fleksja: Zasięg",
+            "description": "<p>Zwiększasz zasięg <strong>zaklęcia</strong> kosztem <strong>1 Akcji</strong> i <strong>1 punktu Skupienia</strong>.</p><p>Zaklęcia oddziałujące na odległy cel lub obszar oraz te, które przenoszą cię na odległość, mają podwojony zasięg, także gdy wynika on z twojej broni. Jeśli zaklęcie tworzy obszar związany z tobą, zasięg tego obszaru rośnie o połowę.</p>"
+        },
         "Inflection: React": {
             "name": "Fleksja: Reagowanie",
             "description": "<p>Instynktownie skomponuj zaklęcie jako <strong>@Rule[action.reaction]{reakcję}</strong> na inne działanie, które zaobserwujesz. Fleksja Reagowanie zwiększa koszt <strong>@Rule[resource.focus]{Skupienia}</strong> zaklęcia o 2.</p>"
@@ -1169,7 +1269,7 @@
         },
         "Inquisitor": {
             "name": "Inkwizytor",
-            "description": "<p>Jesteś ekspertem w walce z użytkownikami magii, wyszkolonym w oszczędzaniu energii i uderzaniu w idealnym momencie, by udaremnić zaklęcie.</p><p>Koszt akcji @Action[default reactiveStrike] zmniejsza się o dodatkową 1 <strong>@Rule[resource.action]{Akcję}</strong>, ale zawsze kosztuje @Rule[resource.focus]{1 punkt Skupienia}. Kiedy uderzasz wroga w reakcji na rzucenie przez niego zaklęcia, udane trafienie odbiera wrogowi @Rule[resource.focus]{1 punkt Skupienia}, a tobie zwraca wydany punkt; przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} jego zaklęcie zostaje przerwane, a magia przepada.</p>",
+            "description": "<p>Specjalizujesz się w walce z czarującymi. Oszczędzasz siły, by uderzyć w chwili, gdy możesz zakłócić ich inkantację.</p><p>Koszt twojej akcji @Action[default reactiveStrike] jest obniżony o dodatkową @Rule[resource.action]{1 Akcję}, lecz zawsze wynosi także @Rule[resource.focus]{1 punkt Skupienia}. Gdy wykonujesz @Rule[action.strike]{uderzenie} w reakcji na rzucanie zaklęcia przez wroga, trafienie odbiera wrogowi @Rule[resource.focus]{1 punkt Skupienia} i zwraca ci wydane Skupienie. Przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} zaklęcie wroga zostaje przerwane, a jego magia przepada.</p>",
             "actions": {
                 "Abjure": {
                     "name": "Wyrzekanie",
@@ -1198,7 +1298,7 @@
         },
         "Intellectual Superiority": {
             "name": "Przewaga intelektualna",
-            "description": "Czasami zadziwiające jest, jak powoli myślą ludzie wokół ciebie. Otrzymujesz <strong>+1 @Rule[dice.boon]{Korzyści}</strong> do uderzenia fizycznego lub ataku zaklęciem przeciwko wrogowi, który ma niższą inicjatywę od ciebie."
+            "description": "<p>Czasem aż trudno uwierzyć, jak wolno myślą inni. Zyskujesz @Rule[dice.boon]{+1 Korzyść} do każdego @Rule[action.strike]{uderzenia} lub ataku <strong>zaklęciem</strong> przeciw wrogowi o niższej <strong>inicjatywie</strong> niż twoja.</p>"
         },
         "Intercept": {
             "name": "Przechwycenie",
@@ -1258,7 +1358,7 @@
         },
         "Iron Resolve": {
             "name": "Żelazna determinacja",
-            "description": "<p>Twoja wytrzymałość fizyczna sprawia, że jesteś zbyt odporny, by potężny cios wywarł na tobie znaczący wpływ. @Rule[dice.criticalSuccessThreshold] dla <strong>uderzeń</strong> wymierzonych w ciebie wzrasta o +1, co sprawia, że trudniej cię trafić krytycznie.</p>"
+            "description": "<p>Twoja niezwykła odporność fizyczna pozwala znieść nawet silny cios. @Rule[dice.criticalSuccessThreshold]{Próg trafienia krytycznego} dla @Rule[action.strike]{uderzeń} przeciw tobie rośnie o 1, przez co trudniej cię trafić krytycznie.</p>"
         },
         "Irrepressible Spirit": {
             "name": "Nieposkromiony duch",
@@ -1301,6 +1401,22 @@
             "name": "Kineturg",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Kinetyki. Kiedy rzucasz zaklęcie lub wykonujesz akcję związaną z tą Runą, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują stan @Condition[bleeding].</p><p>Efekt Krwawienia trwa przez <strong>1 rundę</strong> i przyznaje wartość atrybutu, od której skaluje się twoja <strong>Runa Kinetyki</strong>, jako dodatkowe <strong>obrażenia kłute</strong> do <strong>@Rule[resource.health]{Zdrowia}</strong>.</p>"
         },
+        "Knockout Blow": {
+            "name": "Ogłuszający cios",
+            "description": "<p>Wiesz, jak powalić niczego niepodejrzewającego wroga jednym dobrze wymierzonym ciosem i pozbawić go przytomności bez zabijania.</p>",
+            "actions": {
+                "Knockout Blow": {
+                    "name": "Ogłuszający cios",
+                    "condition": "Cel nie jest świadomy twojej obecności.",
+                    "description": "<p>Wykonujesz jedno @Rule[action.harmless]{nieszkodliwe} @Rule[action.strike]{uderzenie} z maksymalnie @Rule[dice.boon]{+6 Korzyści} przeciw stworzeniu, które ma stan @Condition[unaware] względem ciebie. Jeśli uderzenie zadałoby wystarczająco dużo obrażeń, by zmniejszyć @Rule[resource.health]{Zdrowie} celu do połowy maksymalnej wartości lub mniej, cel zamiast tego zyskuje stan @Condition[asleep] na <strong>10 minut</strong>. W przeciwnym razie cel nie otrzymuje obrażeń.</p>",
+                    "effects": [
+                        {
+                            "name": "Pozbawiony przytomności"
+                        }
+                    ]
+                }
+            }
+        },
         "Last Stand": {
             "name": "Ostatnie starcie",
             "description": "<p>Możesz zebrać siły i odwagę, aby walczyć dalej i nie poddawać się w obliczu nieprawdopodobnych przeciwności losu.</p>",
@@ -1322,7 +1438,7 @@
             "actions": {
                 "Leg Sweep": {
                     "name": "Podcięcie nóg",
-                    "description": "<p>Wykonujesz <strong>uderzenie</strong> bronią trzymaną w głównej ręce albo ataku bez broni. Technika ta jest <strong>@Rule[action.difficult]{Trudna}</strong> do wykonania i zadaje zmniejszone obrażenia, ale jeśli się powiedzie, sprawia, że cel zostaje @Condition[prone].</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bronią w głównej ręce. Ta technika jest @Rule[action.difficult]{trudna} i zadaje @Rule[action.slight]{lekkie} obrażenia, ale w razie powodzenia nakłada na cel stan @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Podcięcie nóg"
@@ -1343,13 +1459,24 @@
             "name": "Niosący światło",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Światłości. Kiedy rzucasz zaklęcie lub wykonujesz akcję wykorzystującą tę runę, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują stan @Condition[irradiated].</p><p>Efekt Napromieniowania trwa przez <strong>1 rundę</strong> oraz zadaje obrażenia typu <strong>Świetliste</strong>, których wielkość zależy od wartości atrybutu, z którym skaluje się twoja <strong>Runa Światłości</strong>, zarówno do <strong>@Rule[resource.health]{Zdrowia}</strong>, jak i do <strong>@Rule[resource.morale]{Morale}</strong>.</p>"
         },
+        "Living Shield": {
+            "name": "Żywa tarcza",
+            "description": "<p>Stworzenie w twoim chwycie jest zarazem jeńcem i tarczą. Gdy ktoś cię atakuje, wciągasz w drogę ciosu wroga przytrzymywanego akcją @Action[Compendium.crucible.talent.Item.grapple000000000 grapple].</p>",
+            "actions": {
+                "Living Shield": {
+                    "name": "Żywa tarcza",
+                    "condition": "Przytrzymujesz stworzenie.",
+                    "description": "<p>Gdy atak lub zaklęcie wymierzone w twoją <strong>obronę fizyczną</strong> trafia cię lub muska i ma tylko jeden cel, możesz w ramach @Rule[action.reaction]{reakcji} zasłonić się stworzeniem, które trzymasz w chwycie. To ono staje się celem ataku.</p><p>Pierwotny wynik ataku zostaje anulowany. Te same rzuty kośćmi porównuje się z @Rule[defense.physical]{obroną fizyczną} przytrzymywanego stworzenia. Rozpatrz skutki według tego wyniku i wobec tego stworzenia. Żywej tarczy nie możesz użyć przeciw atakowi przytrzymywanego stworzenia.</p>"
+                }
+            }
+        },
         "Lunge": {
             "name": "Wykrok",
             "description": "<p>Potrafisz płynnie władać lekką bronią, zachowując dużą swobodę manewru i grację w walce.</p>",
             "actions": {
                 "Lunge": {
                     "name": "Wykrok",
-                    "description": "<p>Zwinnie wysuwasz się naprzód i atakujesz z nagłą, niespodziewaną szybkością, wykonując <strong>Uderzenie</strong> bronią skalującą się z @Rule[ability.dexterity] przeciwko jednemu celowi, ze zwiększonym zasięgiem o <strong>+2 stopy</strong>.</p><p>Atak ma cechę @Rule[action.difficult], ale nie zmieniasz pozycji i nie prowokujesz @Action[default reactiveStrike].</p>"
+                    "description": "<p>Wysuwasz się naprzód z zaskakującą szybkością i wykonujesz @Rule[action.strike]{uderzenie} przeciw jednemu celowi bronią skalującą się ze @Rule[ability.dexterity]{Zręcznością}. Zasięg ataku zwiększa się o <strong>2 stopy</strong>.</p><p>Atak jest @Rule[action.difficult]{trudny}, ale nie zmieniasz pozycji i nie prowokujesz akcji @Action[default reactiveStrike].</p>"
                 }
             }
         },
@@ -1359,7 +1486,7 @@
             "actions": {
                 "Mark Prey": {
                     "name": "Naznaczenie celu",
-                    "description": "<p>Uderzasz specjalnym strzałem. Jeśli atak się powiedzie, cel staje się @Condition[exposed] na kolejne 3 tury.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} specjalnym strzałem. Jeśli atak się powiedzie, cel zyskuje stan @Condition[exposed] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
                             "name": "Oznaczony"
@@ -1380,6 +1507,10 @@
             "name": "Twierdza umysłu",
             "description": "<p>Twoja silna wola sprawia, że niezwykle trudno jest na ciebie wpłynąć. Otrzymujesz +1 do obrony <strong>@Rule[defense.willpower]{Woli}</strong> i +5 do odporności na obrażenia <strong>psychiczne</strong>.</p>"
         },
+        "Merciless Insight": {
+            "name": "Bezlitosna przenikliwość",
+            "description": "<p>Wytrącony z równowagi umysł zdradza każdą lukę w obronie. Próg @Rule[dice.criticalSuccess]{krytycznego sukcesu} twoich ataków przeciw stworzeniu w stanie @Condition[disoriented] jest niższy o 1.</p>"
+        },
         "Mesmer": {
             "name": "Hipnotyk",
             "description": "<p>Posiadasz wysokie umiejętności w zakresie tworzenia Runy Iluzji. Kiedy rzucasz zaklęcie lub wykonujesz akcję związaną z tą Runą, twoje @Rule[dice.criticalSuccess]{trafienia krytyczne} zadające obrażenia powodują wystąpienie stanu @Condition[confused]. </p><p>Efekt „Skonfundowany” trwa przez <strong>1 rundę</strong>, zadaje połowę wartości atrybutu, od której skaluje się <strong>Runa Iluzji</strong>, jako obrażenia <strong>psychiczne</strong> do <strong>@Rule[resource.morale]{morale}</strong> oraz nakłada stan @Condition[disoriented].</p>"
@@ -1396,11 +1527,11 @@
         },
         "Monk": {
             "name": "Mnich",
-            "description": "<p>Łączysz dyscyplinę klasztorną z biegłością w sztukach walki, harmonijnie równoważąc atak i obronę.</p><p>Kiedy jesteś Nieopancerzony, dostajesz +2 do obrony @Rule[defense.reflex]{Refleksu} i @Rule[defense.willpower]{Woli}.</p><p>Kiedy jesteś Nieuzbrojony, możesz użyć akcji Podwójny cios.</p>",
+            "description": "<p>Łączysz klasztorną dyscyplinę z biegłością w sztukach walki, przekuwając wnikliwość i szybkość w siłę ciosów.</p><p>Twoje uderzenia <strong>bez broni</strong> skalują się ze @Rule[ability.dexterity]{Zręcznością} i @Rule[ability.wisdom]{Mądrością}.</p><p>Walcząc <strong>bez broni</strong>, możesz wykonać akcję <strong>Podwójny cios</strong>.</p>",
             "actions": {
                 "Double Punch": {
                     "name": "Podwójny cios",
-                    "description": "<p>Uderzasz dwukrotnie w mgnieniu oka, uderzając obiema rękami.</p>"
+                    "description": "<p>W mgnieniu oka wykonujesz dwa @Rule[action.strike]{uderzenia}, po jednym każdą ręką.</p>"
                 }
             }
         },
@@ -1467,9 +1598,13 @@
                 "Covering Fire": {
                     "name": "Ogień osłonowy",
                     "condition": "Widoczny przeciwnik rzuca zaklęcie lub wykonuje akcję, której celem jest istota inna niż on sam.",
-                    "description": "<p>W ramach @Rule[action.reaction]{Reakcji} możesz wykonać dystansowe <strong>Uderzenie</strong> przeciwko temu wrogowi. Jeśli akcją wyzwalającą jest zaklęcie, @Rule[dice.criticalSuccess]{trafienie krytyczne} przerywa je i jego magia przepada. Akcja skierowana na samego wykonawcę, taka jak @Action[default move] albo @Action[default defend], wyzwala tę Reakcję tylko wtedy, gdy jest zaklęciem. Reakcji możesz użyć raz na <strong>rundę</strong>.</p>"
+                    "description": "<p>W ramach @Rule[action.reaction]{reakcji} możesz wykonać dystansowe @Rule[action.strike]{uderzenie} przeciw temu wrogowi. Jeśli akcją wyzwalającą było zaklęcie, @Rule[dice.criticalSuccess]{trafienie krytyczne} przerywa je, a magia przepada. Akcja na siebie, która nie jest zaklęciem, taka jak @Action[default move] lub @Action[default defend], nie wyzwala tej <strong>reakcji</strong>. Możesz jej użyć tylko raz na <strong>rundę</strong>.</p>"
                 }
             }
+        },
+        "Panicked Opening": {
+            "name": "Luka w panice",
+            "description": "<p>Wróg ogarnięty paniką broni się nieuważnie, odsłaniając wrażliwe miejsca. Twoje @Rule[action.strike]{uderzenia} wręcz przeciw stworzeniu w stanie @Condition[broken] są @Rule[action.accurate]{dokładne}, jeśli używasz broni skalującej się ze @Rule[ability.dexterity]{Zręcznością}.</p>"
         },
         "Patient Deflection": {
             "name": "Rozważne odparcie",
@@ -1491,11 +1626,11 @@
         },
         "Penetrating Shot": {
             "name": "Strzał penetrujący",
-            "description": "Ładujesz specjalną amunicję, która zadaje mniejsze obrażenia, ale przebija się bezpośrednio przez linię celów.",
+            "description": "Ładujesz specjalną amunicję, która zadaje @Rule[action.weakened]{osłabione} obrażenia, lecz przebija cele ustawione w jednej linii.",
             "actions": {
                 "Penetrating Shot": {
                     "name": "Strzał penetrujący",
-                    "description": "<p>Wystrzeliwujesz pocisk, który przebija wiele celów w linii prostej.</p>"
+                    "description": "<p>Oddajesz @Rule[action.weakened]{osłabiony} strzał, który przebija wiele celów ustawionych w jednej linii.</p>"
                 }
             }
         },
@@ -1513,6 +1648,16 @@
             "name": "Przenikliwość",
             "description": "<p>Orientujesz się w otoczeniu bez zatrzymywania się i rozglądania. Możesz zrezygnować w tej <strong>rundzie</strong> ze @Rule[movement.freeMovement]{Swobodnego ruchu}, aby wykonać akcję @Action[default search] bez wydawania punktów @Rule[resource.action]{Akcji}.</p>"
         },
+        "Pickpocket": {
+            "name": "Kieszonkowiec",
+            "description": "<p>Zręczne palce i swobodne zachowanie pozwalają ci zabierać cudze rzeczy tak, że ich właściciele niczego nie czują.</p>",
+            "actions": {
+                "Pickpocket": {
+                    "name": "Kieszonkowiec",
+                    "description": "<p>Poza walką wskaż niezabezpieczony przedmiot, który według ciebie nosi sąsiadujące, niczego niepodejrzewające stworzenie i który waży najwyżej <strong>2 funty</strong>. Możesz wskazać przedmiot schowany albo przypięty do pasa narzędziowego, a także sakiewkę stworzenia. Wyposażona broń, pancerz i akcesoria są zabezpieczone.</p><p>Wykonujesz test @Rule[skill.stealth]{Skradania} przeciw pasywnej @Rule[skill.awareness]{Świadomości} stworzenia, by podejść niezauważenie. Następnie wykonujesz test @Rule[skill.stealth]{Skradania} przeciw jego @Rule[defense.reflex]{Refleksowi}, by zabrać przedmiot. Jeśli podejście się powiedzie, a kradzież nie, wykonujesz też test @Rule[skill.deception]{Oszustwa} przeciw pasywnemu @Rule[skill.deception]{Oszustwu} stworzenia, aby stworzenie wzięło kontakt za przypadek. Próba kończy się jednym z poniższych wyników.</p><dl><dt><p>Bez śladu</p></dt><dd><p>Oba testy @Rule[skill.stealth]{Skradania} się powiodły. Zabierasz przedmiot niezauważenie, jeśli stworzenie ma go przy sobie.</p></dd><dt><p>Zauważenie</p></dt><dd><p>Udaje się tylko zabrać przedmiot. Jeśli stworzenie ma go przy sobie, zabierasz go, ale ono o tym wie.</p></dd><dt><p>Pozorowany przypadek</p></dt><dd><p>Kradzież się nie udaje, ale test @Rule[skill.deception]{Oszustwa} się powiódł. Przedmiot pozostaje u stworzenia, które uznaje kontakt za przypadkowy.</p></dd><dt><p>Podejrzenie</p></dt><dd><p>Kradzież i test @Rule[skill.deception]{Oszustwa} się nie udają. Przedmiot pozostaje u stworzenia, które wie o próbie.</p></dd><dt><p>Przyłapanie</p></dt><dd><p>Oba testy @Rule[skill.stealth]{Skradania} się nie udają. Przedmiot pozostaje u stworzenia, które wie o próbie.</p></dd></dl>"
+                }
+            }
+        },
         "Piercing Bolts": {
             "name": "Przeszywające pociski",
             "description": "<p>Uczysz się nadawać pociskom igłowy szpic, który przenika zarówno osłony, jak i łuski. Twoje ataki <strong>Talizmanem</strong> ignorują <strong>2 punkty</strong> <strong>Odporności</strong> celu.</p>"
@@ -1523,7 +1668,7 @@
             "actions": {
                 "Pinning Shot": {
                     "name": "Strzał przyszpilający",
-                    "description": "<p><strong>Uderzasz</strong> z dystansu. Atak ma poziom trudności @Rule[action.difficult], jednak jeśli cel zostanie trafiony, przechodzi w stan @Condition[restrained] do końca swojej następnej <strong>tury</strong>.</p>",
+                    "description": "<p>Wykonujesz dystansowe @Rule[action.strike]{uderzenie}. Atak jest @Rule[action.difficult]{trudny}, ale jeśli trafisz, cel zyskuje stan @Condition[restrained] do końca swojej następnej <strong>tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Strzał przyszpilający"
@@ -1548,7 +1693,7 @@
         },
         "Poisoner": {
             "name": "Truciciel",
-            "description": "<p>Możesz zastosować Truciznę do broni zadającej obrażenia cięte lub kłute. Zadajesz dodatkowe +2 obrażenia za każdym razem, gdy zadajesz obrażenia Trucizną, a twoje uderzenia powodują stan @Condition[poisoned] przy @Rule[dice.criticalSuccess]{trafieniach krytycznych}, które zadają obrażenia @Rule[resource.health]{Zdrowiu}.</p>",
+            "description": "<p>Możesz nakładać <strong>truciznę</strong> na broń zadającą obrażenia <strong>cięte</strong> lub <strong>kłute</strong>. Za każdym razem, gdy zadajesz obrażenia od <strong>trucizny</strong>, zadajesz o 2 obrażenia więcej. Twoje @Rule[action.strike]{uderzenia} przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} nakładają stan @Condition[poisoned], jeśli zadają obrażenia w @Rule[resource.health]{Zdrowiu} celu.</p>",
             "actions": {
                 "Poison Blades": {
                     "name": "Zatrute ostrza",
@@ -1589,7 +1734,7 @@
         },
         "Primalist": {
             "name": "Prymalista",
-            "description": "<p>Moc run żywiołów przepływa przez ciebie. Przyjmując <strong>Postawę</strong> żywiołu, kierujesz moc runy do ciosów zadawanych bronią. Możesz przyjąć postawę dla jednej z run żywiołów, które znasz: </p><ul><li><p>@UUID[Compendium.crucible.talent.Item.runeEarth0000000]{Runa: Ziemia}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Runa: Płomień}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFrost0000000]{Runa: Mróz}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeStorm0000000]{Runa: Burza}</p></li></ul><p>Możesz przyjąć lub zmienić swoją postawę raz na <strong>turę</strong>, a przyjęta postawa trwa do momentu jej zmiany lub zakończenia walki. Podczas pozostawania w postawie talenty lub cechy, które nakładają efekty @Rule[dice.criticalSuccess]{trafień krytycznych} na akcje wykorzystujące tę runę, mają również zastosowanie do twoich uderzeń bronią.</p>",
+            "description": "<p>Przepływa przez ciebie moc <strong>run żywiołów</strong>. Przyjmując żywiołową <strong>postawę</strong>, przenosisz moc <strong>runy</strong> na swoje @Rule[action.strike]{uderzenia} bronią. Możesz przyjąć <strong>postawę</strong> odpowiadającą dowolnej z poniższych <strong>run żywiołów</strong>, które znasz.</p><ul><li><p>@UUID[Compendium.crucible.talent.Item.runeEarth0000000]{Runa: Ziemia}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Runa: Płomień}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeFrost0000000]{Runa: Mróz}</p></li><li><p>@UUID[Compendium.crucible.talent.Item.runeStorm0000000]{Runa: Burza}</p></li></ul><p>Raz na <strong>turę</strong> możesz przyjąć lub zmienić <strong>postawę</strong>. Utrzymujesz ją do następnej zmiany lub końca <strong>walki</strong>. W <strong>postawie</strong> talenty i cechy nakładające efekty @Rule[dice.criticalSuccess]{trafienia krytycznego} na akcje korzystające z <strong>runy danej postawy</strong> działają też na twoje @Rule[action.strike]{uderzenia} bronią.</p>",
             "actions": {
                 "Storm Stance": {
                     "name": "Postawa burzy",
@@ -1604,7 +1749,7 @@
                 "Cinder Stance": {
                     "name": "Postawa popiołu",
                     "condition": "Znasz Runę Płomienia.",
-                    "description": "<p>Przyjmujesz <strong>Postawę popiołu</strong>, czerpiąc moc z Runy Płomienia. W tej postawie twoje ciosy bronią zadają 2 dodatkowe <strong>obrażenia od ognia</strong>.</p>",
+                    "description": "<p>Przyjmujesz <strong>Postawę popiołu</strong>, czerpiąc z <strong>Runy Płomienia</strong>. W tej <strong>postawie</strong> twoje @Rule[action.strike]{uderzenia} bronią zadają 2 dodatkowe obrażenia od <strong>ognia</strong>.</p>",
                     "effects": [
                         {
                             "name": "Postawa popiołu"
@@ -1640,7 +1785,7 @@
                 "Scathing Mockery": {
                     "name": "Uszczypliwa kpina",
                     "condition": "Twój odbiorca słyszy Cię i rozumie.",
-                    "description": "<p>Wyolbrzymiasz wady przeciwnika w ciętej ripoście. Improwizujesz atak umiejętnością @Rule[skill.performance]{Występy} przeciwko @Rule[defense.willpower]{Woli} celu. Przy @Rule[dice.success]{sukcesie} cel otrzymuje niewielkie obrażenia <strong>psychiczne</strong> w @Rule[resource.morale].</p><p>Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} otrzymuje również stan @Condition[enraged] na <strong>1 rundę</strong>.</p>",
+                    "description": "<p>Wyolbrzymiasz wady przeciwnika ciętą ripostą, wykonując improwizowany atak @Rule[skill.performance]{Występami} przeciw @Rule[defense.willpower]{Woli} celu. Przy @Rule[dice.success]{sukcesie} zadajesz @Rule[action.slight]{lekkie} obrażenia @Rule[damageType.psychic]{psychiczne} w jego @Rule[resource.morale].</p><p>Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} cel zyskuje również stan @Condition[enraged] na <strong>1 rundę</strong>.</p>",
                     "effects": [
                         {
                             "name": "Uszczypliwa kpina"
@@ -1659,9 +1804,13 @@
             "actions": {
                 "Quick Draw": {
                     "name": "Szybkie naciągnięcie",
-                    "description": "<p>Potrafisz oddać strzał pod presją, choć z mniejszą celnością. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.difficult], ale ze zmniejszonym kosztem @Rule[resource.action].</p>"
+                    "description": "<p>Potrafisz oddać szybki strzał pod presją kosztem celności. Wykonujesz @Rule[action.difficult]{trudne} @Rule[action.strike]{uderzenie} o obniżonym koszcie @Rule[resource.action]{Akcji}.</p>"
                 }
             }
+        },
+        "Quickened Life": {
+            "name": "Życie na zawołanie",
+            "description": "<p>Życie rozkwita w chwili, gdy o nim pomyślisz. Ciało goi się w tym samym momencie, w którym wyobrażasz je sobie zdrowe. Twoje użycie <strong>Runy Życia</strong> skaluje się z @Rule[ability.intellect]{Intelektem} zamiast z @Rule[ability.wisdom]{Mądrością}.</p>"
         },
         "Quickening": {
             "name": "Ożywienie",
@@ -1720,7 +1869,7 @@
             "actions": {
                 "Refocus": {
                     "name": "Ponowne skupienie",
-                    "description": "<p>Używasz wyposażonego <strong>Talizmanu</strong>, aby spróbować odzyskać nieco @Rule[resource.focus]. Wykonujesz <strong>Uderzenie</strong> z cechą @Rule[action.harmless] przeciwko własnej obronie @Rule[defense.madness].</p><p>Przy sukcesie odzyskujesz @Rule[resource.focus]{+1 Skupienia}, jeśli używasz jednoręcznego <strong>Talizmanu</strong>, lub @Rule[resource.focus]{+2 Skupienia}, jeśli używasz dwuręcznego <strong>Talizmanu</strong>. Przy @Rule[dice.criticalSuccess] ilość odzyskanego @Rule[resource.focus] zwiększa się o dodatkowe +1.</p>"
+                    "description": "<p>Używasz wyposażonego <strong>talizmanu</strong>, aby spróbować odzyskać @Rule[resource.focus]{Skupienie}. Wykonujesz @Rule[action.harmless]{nieszkodliwe} @Rule[action.strike]{uderzenie} przeciw własnemu @Rule[defense.madness]{progowi mobilizacji}.</p><p>Przy sukcesie odzyskujesz @Rule[resource.focus]{+1 Skupienie}, jeśli używasz <strong>talizmanu</strong> jednoręcznego, albo @Rule[resource.focus]{+2 Skupienia}, jeśli używasz <strong>talizmanu</strong> dwuręcznego. Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} odzyskujesz dodatkowy punkt @Rule[resource.focus]{Skupienia}.</p>"
                 }
             }
         },
@@ -1849,7 +1998,7 @@
         },
         "Rune: Soul": {
             "name": "Runa: Dusza",
-            "description": "<p>Uporządkowana siła tworzenia i duchowa esencja. Runa Duszy rządzi podstawowym procesem przechodzenia dusz przez życie i śmierć oraz odnosi się do kwestii mądrości, osobowości i zdrowia psychicznego.</p><p>Runa Duszy skaluje się przy użyciu <strong>@Rule[ability.presence]{Prezencji}</strong> i zapewnia <strong>Przywrócenie</strong> <strong>@Rule[resource.morale]{Morale}</strong>. W szczególnych okolicznościach może służyć do zadawania obrażeń <strong>Psychicznych</strong>, którym przeciwstawia się <strong>@Rule[defense.willpower]{Wola}</strong>. Przeciwstawia się jej chaotyczna runa <strong>Nicości</strong>.</p>",
+            "description": "<p>Uporządkowana siła stworzenia i duchowej esencji. Runa <strong>Duszy</strong> rządzi wędrówką dusz przez życie i śmierć oraz wiąże się z rozumem, osobowością i zdrowiem psychicznym.</p><p>Runa <strong>Duszy</strong> skaluje się z @Rule[ability.presence]{Prezencją} i pozwala <strong>przywracać</strong> @Rule[resource.morale]. W szczególnych okolicznościach można nią zadawać obrażenia od <strong>pustki</strong>, którym przeciwstawia się @Rule[defense.willpower]{Wola}. Jest przeciwstawna chaotycznej runie <strong>Nicości</strong>.</p>",
             "actions": {
                 "Evoke": {
                     "name": "Wywoływanie",
@@ -1878,7 +2027,7 @@
                 "Ruthless Momentum": {
                     "name": "Bezlitosny pęd",
                     "condition": "Atakiem wręcz obezwładniasz przeciwnika.",
-                    "description": "<p>Po pokonaniu wroga natychmiast przemieszczasz się na odległość do swojego @Rule[movement.stride]{Biegu} i <strong>uderzasz</strong> kolejnego przeciwnika, obok którego przechodzisz lub obok którego kończysz swój ruch.</p>"
+                    "description": "<p>Po pokonaniu wroga natychmiast poruszasz się na odległość do wartości swojego @Rule[movement.stride]{Biegu} i wykonujesz @Rule[action.strike]{uderzenie} przeciw innemu wrogowi, którego mijasz lub przy którym kończysz ruch.</p>"
                 }
             }
         },
@@ -1888,7 +2037,7 @@
         },
         "Safecracker": {
             "name": "Włamywacz",
-            "description": "<p>Jesteś biegły w sztuce rozbrajania pułapek i otwierania zamków. Otrzymujesz +1 @Rule[dice.boon]{Korzyści} do testów <strong>@Rule[skill.stealth]{Skradania}</strong> w celu unieszkodliwienia urządzenia lub otwarcia zamka.</p>"
+            "description": "<p>Znasz się na rozbrajaniu pułapek i otwieraniu zamków wytrychem. Zyskujesz @Rule[dice.boon]{+2 Korzyści} do testów @Rule[skill.stealth]{Skradania}, gdy próbujesz unieszkodliwić mechanizm lub otworzyć zamek wytrychem.</p>"
         },
         "Sage": {
             "name": "Mędrzec",
@@ -1913,6 +2062,26 @@
                     ]
                 }
             }
+        },
+        "Scornful Resistance": {
+            "name": "Pogardliwy opór",
+            "description": "<p>Twojej prezencji nic nie zachwieje. Gdy próba złamania cię zawiedzie, okazujesz napastnikowi otwartą pogardę, która zapowiada odwet i odbiera mu odwagę.</p>",
+            "actions": {
+                "Scornful Resistance": {
+                    "name": "Pogardliwy opór",
+                    "condition": "Odpierasz atak wymierzony w twój Refleks, Wytrwałość lub Wolę.",
+                    "description": "<p>Gdy odeprzesz atak wymierzony w twój @Rule[defense.reflex], @Rule[defense.fortitude]{Wytrwałość} lub @Rule[defense.willpower]{Wolę}, możesz w ramach @Rule[action.reaction]{reakcji} okazać napastnikowi pogardę. Wykonujesz atak @Rule[skill.intimidation]{Zastraszaniem} przeciw jego @Rule[defense.willpower]{Woli}. Przy sukcesie zyskuje on stan @Condition[frightened] do końca swojej następnej tury.</p>",
+                    "effects": [
+                        {
+                            "name": "Przerażony"
+                        }
+                    ]
+                }
+            }
+        },
+        "Searing Illumination": {
+            "name": "Paląca światłość",
+            "description": "<p>Siłą woli skupiasz światłość na wrogach, aż jej blask zacznie ich palić. Twoje użycie <strong>Runy Światłości</strong> skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.presence]{Prezencją}.</p>"
         },
         "Seasoned Veteran": {
             "name": "Doświadczony weteran",
@@ -1976,7 +2145,7 @@
             "actions": {
                 "Shield Bash": {
                     "name": "Uderzenie tarczą",
-                    "description": "<p>Po wykonaniu podstawowej akcji @Action[default strike] bronią główną wykonujesz <strong>Uderzenie</strong> tarczą i nakładasz stan @Condition[staggered] na <strong>1 rundę</strong>.</p>",
+                    "description": "<p>Po wykonaniu podstawowej akcji @Action[default strike] bronią w głównej ręce wykonujesz @Rule[action.strike]{uderzenie} tarczą, nakładając na cel stan @Condition[staggered] na <strong>1 rundę</strong>.</p>",
                     "effects": [
                         {
                             "name": "Uderzenie tarczą"
@@ -1987,11 +2156,11 @@
         },
         "Shield Charge": {
             "name": "Szarża tarczą",
-            "description": "<p>Technika obronna, w której pędzisz do przodu, uderzając i odpychając przeciwników ze swojej drogi. Pędzisz do 20 stóp w linii prostej i wykonujesz <strong>uderzenie</strong> tarczą w każdego kolejnego przeciwnika na swojej drodze.</p>",
+            "description": "<p>Technika obronna polegająca na zaszarżowaniu i spychaniu wrogów z drogi. Szarżujesz w linii prostej na odległość do <strong>20 stóp</strong> i wykonujesz @Rule[action.strike]{uderzenie} tarczą z drugiej ręki przeciw każdemu kolejnemu wrogowi na swojej drodze.</p>",
             "actions": {
                 "Shield Charge": {
                     "name": "Szarża tarczą",
-                    "description": "<p>Pędzisz do przodu w linii prostej, przechodząc przez przestrzeń wszystkich napotkanych stworzeń i wykonując <strong>uderzenie</strong> przeciwko każdemu kolejnemu przeciwnikowi. Każde stworzenie, które otrzymało <strong>@Rule[dice.criticalSuccess]{Trafienie krytyczne}</strong> w wyniku ataku, może zostać zepchnięte do wybranej przez ciebie sąsiedniej przestrzeni. Nie możesz zakończyć szarży w tej samej przestrzeni, co inne stworzenie.</p>"
+                    "description": "<p>Szarżujesz w linii prostej, przechodząc przez pola napotkanych stworzeń i wykonując @Rule[action.strike]{uderzenie} przeciw każdemu kolejnemu wrogowi. Stworzenie, które otrzymało @Rule[dice.criticalSuccess]{trafienie krytyczne}, możesz odepchnąć na wybrane przez siebie sąsiednie pole. Nie możesz zakończyć szarży na polu zajmowanym przez inne stworzenie.</p>"
                 }
             }
         },
@@ -2057,7 +2226,7 @@
         },
         "Spellblade": {
             "name": "Zaklęte ostrze",
-            "description": "<p>Jesteś tajemniczym wojownikiem, który potrafi połączyć uderzenia i zaklęcia, wykorzystując w walce zarówno techniki walki wręcz, jak i magiczne. Fizyczne uderzenia twojej broni częściowo zastępują gesty somatyczne tradycyjnej magii.</p><p>Kiedy dzierżysz broń <strong>do walki wręcz</strong> jako broń główną, zaklęcia rzucane za pomocą <strong>Gestu: Uderzenie</strong> korzystają z premii do obrażeń twojej broni.</p><p>Natychmiast po wykonaniu <strong>ataku</strong> bronią do walki wręcz możesz rzucić zaklęcie, którego koszt <strong>@Rule[resource.action]{Akcji}</strong> zostanie zmniejszony o 1.</p>"
+            "description": "<p>Jesteś wojownikiem łączącym @Rule[action.strike]{uderzenia} i <strong>zaklęcia</strong>, korzystając w walce z technik bojowych i arkanów. Ruchy bronią częściowo zastępują gesty tradycyjnego czaroznawstwa.</p><p>Gdy w głównej ręce dzierżysz broń do <strong>walki wręcz</strong>, zaklęcia rzucane za pomocą <strong>Gestu: Uderzenie</strong> korzystają z premii do obrażeń tej broni.</p><p>Bezpośrednio po @Rule[action.strike]{uderzeniu} bronią do walki wręcz możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} obniżonym o 1.</p>"
         },
         "Spellcatch": {
             "name": "Przechwycenie zaklęcia",
@@ -2102,7 +2271,7 @@
         },
         "Strike First": {
             "name": "Pierwszy cios",
-            "description": "Najpierw strzelaj, potem zadawaj pytania. Otrzymujesz <strong>@Rule[dice.boon]{+1 Korzyść}</strong> do każdego uderzenia lub ataku zaklęciem przeciwko przeciwnikowi, którego inicjatywa jest niższa od twojej."
+            "description": "<p>Najpierw strzelaj, potem zadawaj pytania. Zyskujesz @Rule[dice.boon]{+1 Korzyść} do każdego @Rule[action.strike]{uderzenia} lub ataku <strong>zaklęciem</strong> przeciw wrogowi o niższej inicjatywie niż twoja.</p>"
         },
         "Strong Grip": {
             "name": "Silny chwyt",
@@ -2114,7 +2283,7 @@
             "actions": {
                 "Stunning Strike": {
                     "name": "Oszałamiające uderzenie",
-                    "description": "<p><strong>Uderzasz</strong> w ważny punkt nacisku, powodując stan @Rule[condition.stunned] wobec przeciwnika na 1 rundę, jeśli atak się powiedzie.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} we wrażliwy punkt. Przy sukcesie wróg zyskuje stan @Rule[condition.stunned]{Oszołomiony} na <strong>1 rundę</strong>.</p>",
                     "effects": [
                         {
                             "name": "Oszałamiające uderzenie"
@@ -2133,7 +2302,7 @@
             "actions": {
                 "Sundering Strike": {
                     "name": "Rozbijające uderzenie",
-                    "description": "<p>Wykonujesz <strong>uderzenie</strong> bronią, której skuteczność jest proporcjonalna do @Rule[ability.strength]{Siły}; jeśli atak się powiedzie, nałożysz na cel stan @Condition[exposed] na 3 rundy. Atak ten jest <strong>@Rule[action.difficult]{Trudny}</strong> do wykonania i zadaje @Rule[action.weakened]{osłabione} obrażenia.</p>",
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bronią skalującą się z @Rule[ability.strength]{Siłą}. Przy sukcesie cel zyskuje stan @Condition[exposed] na <strong>3 rundy</strong>. Atak jest @Rule[action.difficult]{trudny} i zadaje @Rule[action.weakened]{osłabione} obrażenia.</p>",
                     "effects": [
                         {
                             "name": "Pęknięty pancerz"
@@ -2148,7 +2317,7 @@
         },
         "Swashbuckler": {
             "name": "Zawadiaka",
-            "description": "<p>Twoja brawura inspiruje sojuszników i onieśmiela wrogów. Kiedy wykonujesz @Rule[defense.dodge]{Unik} lub @Rule[defense.parry]{Parowanie} ciosu, atakujący traci @Rule[resource.morale]{Morale} równe twojej wartości @Rule[ability.presence]{Prezencji}. Kiedy zadajesz @Rule[dice.criticalSuccess]{Trafienie Krytyczne}, wszyscy sojusznicy w pobliżu, którzy cię widzą, zyskują @Rule[resource.morale]{Morale} równe twojej wartości @Rule[ability.presence]{Prezencji}.</p>"
+            "description": "<p>Twoja brawura dodaje odwagi sojusznikom i studzi zapał wrogów. Gdy odpierasz @Rule[action.strike]{uderzenie} za pomocą @Rule[defense.dodge]{uniku} lub @Rule[defense.parry]{parowania}, napastnik traci tyle @Rule[resource.morale], ile wynosi twoja @Rule[ability.presence]{Prezencja}. Gdy uzyskasz @Rule[dice.criticalSuccess]{trafienie krytyczne}, wszyscy sojusznicy w odległości do <strong>30 stóp</strong>, którzy cię widzą, zyskują tyle @Rule[resource.morale], ile wynosi twoja @Rule[ability.presence]{Prezencja}.</p>"
         },
         "Swipe": {
             "name": "Zamach",
@@ -2156,7 +2325,7 @@
             "actions": {
                 "Swipe": {
                     "name": "Zamach",
-                    "description": "<p>Wykonujesz <strong>uderzenie</strong> przeciwko dwóm sąsiadującym wrogom, atakując ich obu jednym zamachem swojej wielkiej broni.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} przeciw dwóm sąsiadującym ze sobą wrogom, atakując ich jednym zamachem wielkiej broni.</p>"
                 }
             }
         },
@@ -2217,7 +2386,7 @@
         },
         "Tormentor": {
             "name": "Dręczyciel",
-            "description": "<p>Ducha, którego można podnieść, można równie skutecznie złamać. Zaklęcia tworzone za pomocą <strong>Runy duszy</strong> stają się zaklęciami udręki. Zadają obrażenia typu @Rule[damageType.psychic] zasobowi @Rule[resource.morale] zamiast go przywracać, a odpiera się je obroną @Rule[defense.willpower].</p>"
+            "description": "<p>Skoro można podnieść kogoś na duchu, równie łatwo można go złamać. Posługujesz się <strong>Runą Duszy</strong>, by zadawać udrękę. Zaklęcia komponowane za jej pomocą zadają obrażenia od @Rule[damageType.void]{pustki} w @Rule[resource.morale], a cel broni się przed nimi @Rule[defense.willpower]{Wolą}. Nadal możesz komponować zaklęcia przywracające @Rule[resource.morale], lecz otrzymujesz wtedy jedną @Rule[dice.bane]{Zgubę}.</p>"
         },
         "Tracery": {
             "name": "Kunszt kreski",
@@ -2250,13 +2419,17 @@
             "actions": {
                 "Twinned Shot": {
                     "name": "Podwójny strzał",
-                    "description": "<p>Skupiasz się, by naciągnąć łuk i wystrzelić dwa pociski jednocześnie, wykonując dwa <strong>uderzenia</strong> w ten sam cel.</p>"
+                    "description": "<p>W skupieniu zakładasz dwa pociski naraz i wykonujesz dwa jednoczesne @Rule[action.strike]{uderzenia} przeciw temu samemu celowi.</p>"
                 }
             }
         },
         "Unarmed Blocking": {
             "name": "Blokowanie bez użycia broni",
             "description": "<p>Twoje wyćwiczone refleksy i wytrzymałość fizyczna pozwalają ci blokować ciosy przeciwnika gołymi kończynami. Gdy jesteś <strong>Nieuzbrojony</strong> lub posługujesz się wyłącznie bronią naturalną, połowa twojej wartości @Rule[ability.toughness]{Wytrzymałości} wlicza się do twojej obrony <strong>@Rule[defense.block]{Bloku}</strong>.</p>"
+        },
+        "Unarmored Discipline": {
+            "name": "Dyscyplina bez pancerza",
+            "description": "<p>Bez ciężaru zbroi polegasz na ciele i umyśle, by uniknąć krzywdy. Gdy jesteś <strong>nieopancerzony</strong>, zyskujesz premię +2 do @Rule[defense.reflex]{Refleksu} i @Rule[defense.willpower]{Woli}.</p>"
         },
         "Undaunted": {
             "name": "Niezrażony",
@@ -2286,11 +2459,11 @@
         },
         "Uppercut": {
             "name": "Uderzenie z wybicia",
-            "description": "Technika walki bronią dwuręczną, polegająca na zamachu bronią w górę, po czym wykonuje się drugi cios podczas zamachu w tył.",
+            "description": "<p>Technika walki bronią ciężką polegająca na wykonaniu drugiego @Rule[action.strike]{uderzenia} zamachem w górę w drodze powrotnej broni.</p>",
             "actions": {
                 "Uppercut": {
                     "name": "Uderzenie z wybicia",
-                    "description": "<p>Po wykonaniu podstawowej akcji @Action[default strike], które nie zakończyło się @Rule[dice.criticalFailure]{krytycznym pudłem}, ponownie <strong>uderzasz</strong> ten sam cel zamachem broni przy zmniejszonym koszcie <strong>@Rule[resource.action]{Akcji}</strong>.</p>"
+                    "description": "<p>Jeśli podstawowa akcja @Action[default strike] nie skończyła się @Rule[dice.criticalFailure]{krytycznym pudłem}, wykonujesz kolejne @Rule[action.strike]{uderzenie} powrotnym zamachem tej samej broni w ten sam cel, wydając mniej @Rule[resource.action]{Akcji}.</p>"
                 }
             }
         },
@@ -2413,7 +2586,7 @@
         },
         "Weak Points": {
             "name": "Słabe punkty",
-            "description": "<p>Wykrywasz okazje do uderzenia w słabe punkty wroga. Atakując cel, który znajduje się w stanie @Condition[unaware], @Condition[flanked] lub @Condition[exposed], przy użyciu broni, której siła zależy od <strong>@Rule[ability.dexterity]{Zręczności}</strong>, zyskujesz +2 do obrażeń zadawanych każdym ciosem.</p>"
+            "description": "<p>Dostrzegasz momenty, w których możesz ugodzić w słabe punkty wroga. Jeśli cel ma stan @Condition[unaware], @Condition[flanked] lub @Condition[exposed], zyskujesz +2 do obrażeń każdego @Rule[action.strike]{uderzenia} bronią skalującą się ze @Rule[ability.dexterity]{Zręcznością}.</p>"
         },
         "Whipstitch": {
             "name": "Ścieg obrzucający",
@@ -2432,7 +2605,7 @@
             "actions": {
                 "Wild Strike": {
                     "name": "Dzikie uderzenie",
-                    "description": "<p>Natychmiast po wykonaniu podstawowej akcji @Action[default strike] wykonujesz kolejne <strong>Uderzenie</strong> o zmniejszonym koszcie przeciwko temu samemu celowi, używając innej dostępnej ci broni <strong>Naturalnej</strong>.</p>"
+                    "description": "<p>Natychmiast po wykonaniu podstawowej akcji @Action[default strike] wykonujesz kolejne @Rule[action.strike]{uderzenie} przeciw temu samemu celowi obniżonym kosztem, używając innej dostępnej ci <strong>broni naturalnej</strong>.</p>"
                 }
             }
         },
@@ -2491,7 +2664,7 @@
                 "Zealous Smite": {
                     "name": "Gorliwy cios",
                     "condition": "Atakujesz wroga bronią opartą na Sile.",
-                    "description": "<p><strong>Uderzasz</strong> bronią skalującą się z @Rule[ability.strength]{Siłą}. Atak zyskuje cechę @Rule[action.deadly], a wszelkie zadane obrażenia są <strong>Świetliste</strong>.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bronią skalującą się z @Rule[ability.strength]{Siłą}. Atak staje się @Rule[action.deadly]{morderczy} i zadaje obrażenia <strong>świetliste</strong>.</p>"
                 }
             }
         }

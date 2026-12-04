@@ -43,7 +43,7 @@
             "actions": {
                 "Alchemist's Fire": {
                     "name": "Ogień alchemika",
-                    "description": "<p>Rzucasz @ref[item.name], zadając natychmiastowo obrażenia od <strong>Ognia</strong> ze stanem @Rule[action.weakened] i powodując stan @Condition[burning] u wszystkich wrogów w promieniu 4 stóp <strong>Wybuchu</strong>, którzy nie zdołali uniknąć ataku.</p><p>Wielkość obrażeń od płonięcia i czas ich trwania zależą od jakości @ref[item.name]:</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
+                    "description": "<p>Rzucasz @ref[item.name], zadając natychmiast @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.fire]{ognia} i nakładając stan @Condition[burning] na wszystkich wrogów w promieniu 4 stóp od środka <strong>wybuchu</strong>, którzy nie unikną ataku.</p><p>Wielkość obrażeń od płonięcia i czas ich trwania zależą od jakości @ref[item.name].</p><ul><li><p>@Rule[quality.shoddy] – 2 obrażenia przez 2 rundy</p></li><li><p>@Rule[quality.standard] – 3 obrażenia przez 3 rundy</p></li><li><p>@Rule[quality.fine] – 4 obrażenia przez 4 rundy</p></li><li><p>@Rule[quality.superior] – 6 obrażeń przez 5 rund</p></li><li><p>@Rule[quality.masterwork] – 8 obrażeń przez 6 rund</p></li></ul>",
                     "effects": [
                         {
                             "name": "Ogień alchemika"
@@ -130,11 +130,11 @@
                             "action": {
                                 "name": "Uruchom pułapkę obuchową",
                                 "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, płaski przedmiot zatacza łuk i uderza stworzenie, zadając obrażenia typu @Rule[damageType.bludgeoning]. Jeśli atak to @Rule[dice.criticalSuccess], stworzenie dodatkowo otrzymuje stan @Condition[stunned] do końca swojej następnej tury.</p>",
-                                "effects": {
-                                    "0": {
+                                "effects": [
+                                    {
                                         "name": "Pułapka obuchowa"
                                     }
-                                }
+                                ]
                             }
                         }
                     }
@@ -243,11 +243,11 @@
                             "action": {
                                 "name": "Uruchom pułapkę z kolczatkami",
                                 "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia wchodzącego na ten obszar lub rozpoczynającego w nim turę, najwyżej raz na rundę. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] oraz stany @Condition[bleeding] i @Condition[slowed].</p>",
-                                "effects": {
-                                    "0": {
+                                "effects": [
+                                    {
                                         "name": "Pułapka z kolczatkami"
                                     }
-                                }
+                                ]
                             }
                         }
                     }
@@ -268,7 +268,7 @@
             "actions": {
                 "Caustic Phial": {
                     "name": "Fiolka z substancją żrącą",
-                    "description": "<p>Rzucasz @ref[item.name], zadając natychmiastowo obrażenia od <strong>Kwasu</strong> ze stanem @Rule[action.weakened] i powodując stan @Condition[corroding] u wszystkich wrogów w promieniu 4 stóp <strong>Wybuchu</strong>, którzy nie zdołali uniknąć ataku.</p><p>Wielkość obrażeń od korodowania i czas ich trwania zależą od jakości @ref[item.name]:</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
+                    "description": "<p>Rzucasz @ref[item.name], zadając natychmiast @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.acid]{kwasu} i nakładając stan @Condition[corroding] na wszystkich wrogów w promieniu 4 stóp od środka <strong>wybuchu</strong>, którzy nie unikną ataku.</p><p>Wielkość obrażeń od korozji i czas ich trwania zależą od jakości @ref[item.name].</p><ul><li><p>@Rule[quality.shoddy] – 2 obrażenia przez 2 rundy</p></li><li><p>@Rule[quality.standard] – 3 obrażenia przez 3 rundy</p></li><li><p>@Rule[quality.fine] – 4 obrażenia przez 4 rundy</p></li><li><p>@Rule[quality.superior] – 6 obrażeń przez 5 rund</p></li><li><p>@Rule[quality.masterwork] – 8 obrażeń przez 6 rund</p></li></ul>",
                     "effects": [
                         {
                             "name": "Fiolka z substancją żrącą"
@@ -351,7 +351,7 @@
             }
         },
         "Claws": {
-            "name": "Pazury",
+            "name": "Pazury bojowe",
             "description": {
                 "public": "<p>Noszone na rękach niczym drugi zestaw szponów, broń pazurowa – czy to stalowe przedłużenia, czy potworne wyroby z kości – rozdziera i rozrywa dzikimi, szybkimi cięciami.</p>"
             }
@@ -377,7 +377,12 @@
                     "actions": {
                         "affixDisguise": {
                             "name": "Przebranie",
-                            "description": "<p>Raz na odpoczynek przybierasz iluzoryczną postać, która zmienia Twój wygląd oraz ubiór. Iluzja nie może zmienić Twojego pochodzenia, ale może zmienić inne aspekty Twojej anatomii, w tym widoczną płeć. Sam przedmiot nie zmienia wyglądu i pozostaje widoczny.</p><p>Iluzja utrzymuje się przez czas nieokreślony i może zostać zniesiona w dowolnym momencie. Po aktywacji przedmiot nie może wytworzyć kolejnej iluzji w ten sposób przez 24 godziny.</p>"
+                            "description": "<p>Raz na odpoczynek przybierasz iluzoryczną postać, która zmienia Twój wygląd oraz ubiór. Iluzja nie może zmienić Twojego pochodzenia, ale może zmienić inne aspekty Twojej anatomii, w tym widoczną płeć. Sam przedmiot nie zmienia wyglądu i pozostaje widoczny.</p><p>Iluzja utrzymuje się przez czas nieokreślony i może zostać zniesiona w dowolnym momencie. Po aktywacji przedmiot nie może wytworzyć kolejnej iluzji w ten sposób przez 24 godziny.</p>",
+                            "effects": [
+                                {
+                                    "name": "Przebranie"
+                                }
+                            ]
                         },
                         "Disguise": {
                             "name": "Przebranie",
@@ -473,7 +478,7 @@
             "actions": {
                 "Electrocharge Ampoule": {
                     "name": "Ampułka z ładunkiem elektrycznym",
-                    "description": "<p>@ref[item.name] jest rzucana, zadając osłabione <strong>obrażenia elektryczne</strong> wszystkim wrogom znajdującym się w promieniu wybuchu, którym nie udało się uniknąć ataku i powodując u nich krótkotrwały stan @Condition[staggered]. Promień <strong>wyładowania</strong> zależy od jakości bomby:</p><ul><li><p><strong>Tandetna jakość</strong> - 3 stopy</p></li><li><p><strong>Standardowa jakość</strong> - 4 stopy</p></li><li><p><strong>Dobra jakość</strong> - 6 stóp</p></li><li><p><strong>Wybitna jakość</strong> - 8 stóp</p></li><li><p><strong>Mistrzowska jakość</strong> - 10 stóp</p></li></ul>",
+                    "description": "<p>Rzucasz @ref[item.name], zadając @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.electricity]{elektryczności} wszystkim wrogom w promieniu działania, którzy nie unikną ataku. Zyskują oni także krótkotrwały stan @Condition[staggered]. Promień <strong>wyładowania</strong> zależy od jakości bomby.</p><ul><li><p>@Rule[quality.shoddy] – 3 stopy</p></li><li><p>@Rule[quality.standard] – 4 stopy</p></li><li><p>@Rule[quality.fine] – 6 stóp</p></li><li><p>@Rule[quality.superior] – 8 stóp</p></li><li><p>@Rule[quality.masterwork] – 10 stóp</p></li></ul>",
                     "effects": [
                         {
                             "name": "Ampułka z ładunkiem elektrycznym"
@@ -581,7 +586,7 @@
             "actions": {
                 "Frostdrop Phial": {
                     "name": "Fiolka ze szronem",
-                    "description": "<p>@ref[item.name] jest rzucana, zadając osłabione <strong>obrażenia od zimna</strong> wszystkim wrogom znajdującym się w promieniu wybuchu, którym nie udało się uniknąć ataku i powodując, że na krótko zostaną oni @Condition[slowed]. Promień <strong>wybuchu</strong> zależy od jakości bomby:</p><ul><li><p><strong>Tandetna jakość</strong> - 3 stopy</p></li><li><p><strong>Standardowa jakość</strong> - 4 stopy</p></li><li><p><strong>Dobra jakość</strong> - 6 stóp</p></li><li><p><strong>Wybitna jakość</strong> - 8 stóp</p></li><li><p><strong>Mistrzowska jakość</strong> - 10 stóp</p></li></ul>",
+                    "description": "<p>Rzucasz @ref[item.name], zadając @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.cold]{zimna} wszystkim wrogom w promieniu działania, którzy nie unikną ataku. Zyskują oni także krótkotrwały stan @Condition[slowed]. Promień <strong>wybuchu</strong> zależy od jakości bomby.</p><ul><li><p>@Rule[quality.shoddy] – 3 stopy</p></li><li><p>@Rule[quality.standard] – 4 stopy</p></li><li><p>@Rule[quality.fine] – 6 stóp</p></li><li><p>@Rule[quality.superior] – 8 stóp</p></li><li><p>@Rule[quality.masterwork] – 10 stóp</p></li></ul>",
                     "effects": [
                         {
                             "name": "Fiolka ze szronem"
@@ -616,7 +621,12 @@
                     "actions": {
                         "affixLuminous": {
                             "name": "Aktywacja iluminacji",
-                            "description": "<p>Wypowiadasz słowo-komendę, a @ref[item.name]{przedmiot} rozbłyskuje stałym, nieziemskim blaskiem. Promień jasnego światła zależy od <strong>stopnia</strong> tego przyrostka I, a dodatkowy promień słabego światła rozciąga się na taką samą odległość poza nim.</p><ul><li><p><strong>Stopień 1:</strong> 20 stóp jasnego światła, 40 stóp słabego światła.</p></li><li><p><strong>Stopień 2:</strong> 40 stóp jasnego światła, 80 stóp słabego światła.</p></li><li><p><strong>Stopień 3:</strong> 60 stóp jasnego światła, 120 stóp słabego światła.</p></li></ul><p>Światło utrzymuje się, dopóki nie zlikwidujesz efektu lub nie usuniesz przedmiotu.</p>"
+                            "description": "<p>Wypowiadasz słowo-komendę, a @ref[item.name]{przedmiot} rozbłyskuje stałym, nieziemskim blaskiem. Promień jasnego światła zależy od <strong>stopnia</strong> tego przyrostka I, a dodatkowy promień słabego światła rozciąga się na taką samą odległość poza nim.</p><ul><li><p><strong>Stopień 1:</strong> 20 stóp jasnego światła, 40 stóp słabego światła.</p></li><li><p><strong>Stopień 2:</strong> 40 stóp jasnego światła, 80 stóp słabego światła.</p></li><li><p><strong>Stopień 3:</strong> 60 stóp jasnego światła, 120 stóp słabego światła.</p></li></ul><p>Światło utrzymuje się, dopóki nie zlikwidujesz efektu lub nie usuniesz przedmiotu.</p>",
+                            "effects": [
+                                {
+                                    "name": "Świetlisty"
+                                }
+                            ]
                         },
                         "Activate Illumination": {
                             "name": "Aktywacja iluminacji",
@@ -816,6 +826,32 @@
                 "private": "<p>Jest to podstawowy szablon akcesorium przeznaczony do ulepszania jakości i zaklinania z afiksami.</p>"
             }
         },
+        "Hobble Stakes": {
+            "name": "Pale na olbrzymy",
+            "description": {
+                "public": "<p>Pułapka składa się z kilku wąskich, zaostrzonych pali, z których każdy ma ponad stopę długości. Tkwią blisko siebie, ostrzami w górę. Mniejsze stworzenia przechodzą między nimi bez trudu, lecz gdy nadepnie na nie duże stworzenie, pale przebijają mu stopy.</p>"
+            },
+            "actions": {
+                "Arm Hobble Stakes": {
+                    "name": "Rozstaw pale na olbrzymy",
+                    "description": "<p>Rozstawiasz pułapkę, tworząc zagrożenie, które zadziała po uruchomieniu. Obejmuje ono obszar w kształcie koła o promieniu 2 stóp.</p><p>Pułapkę uruchamia tylko stworzenie o @Rule[movement.size]{Rozmiarze} 6 lub większym. Stworzenie, które rozstawiło pułapkę, wykonuje atak @Rule[skill.wilderness]{Dziczą} przeciw @Rule[defense.reflex]{Refleksowi} celu. Jeśli cel nie odeprze ataku, otrzymuje obrażenia @Rule[damageType.piercing]{kłute} oraz stany @Condition[bleeding] i @Condition[slowed]. Stworzenie może wydać @Rule[resource.action]{3 Akcje} na akcję @Action[default interact], aby wyjąć pale z siebie lub z sąsiadującego sojusznika i zakończyć oba stany. Obrażenia od krwawienia i czas trwania obu stanów zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> – 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> – 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> – 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> – 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> – 6 obrażeń, 6 rund</p></li></ul>",
+                    "regionBehavior": {
+                        "name": "Uruchom pułapkę z palami",
+                        "system": {
+                            "action": {
+                                "name": "Uruchom pułapkę z palami",
+                                "description": "<p>Jeśli stworzenie, które uruchomiło pułapkę, ma @Rule[movement.size]{Rozmiar} 6 lub większy, stworzenie, które ją rozstawiło, wykonuje atak @Rule[skill.wilderness]{Dziczą} przeciw @Rule[defense.reflex]{Refleksowi} celu. Jeśli cel nie odeprze ataku, otrzymuje obrażenia @Rule[damageType.piercing]{kłute} oraz stany @Condition[bleeding] i @Condition[slowed].</p>",
+                                "effects": [
+                                    {
+                                        "name": "Pale na olbrzymy"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "Holy Symbol": {
             "name": "Święty symbol",
             "description": {
@@ -987,12 +1023,12 @@
         "Omniglot Decoction": {
             "name": "Wywar wszechmowy",
             "description": {
-                "public": "<p>Zaskakująco rzadki płyn o ziemistym, ziołowym smaku.</p>"
+                "public": "<p>Zaskakująco rzadki, jasnozielony płyn o ziemistym, ziołowym smaku. Łatwo go przełknąć, a na języku i w gardle pozostawia przyjemne mrowienie i odrętwienie.</p>"
             },
             "actions": {
                 "Omniglot Decoction": {
                     "name": "Wywar wszechmowy",
-                    "description": "<p>Po wypiciu wywaru zyskujesz zdolność czytania, mówienia i rozumienia języków. Jakość wywaru określa czas trwania efektu:</p><ul><li><p><strong>Tandetna</strong> - 10 minut</p></li><li><p><strong>Standardowa</strong> - 1 godzina</p></li><li><p><strong>Dobra</strong> - 4 godziny</p></li><li><p><strong>Wybitna</strong> - 12 godzin</p></li><li><p><strong>Mistrzowska</strong> - 24 godziny</p></li></ul>",
+                    "description": "<p>Po wypiciu wywaru potrafisz czytać w każdym języku pisanym i płynnie rozmawiać w każdym języku mówionym. Jakość wywaru określa czas trwania efektu.</p><ul><li><p><strong>Tandetna</strong> – 15 minut</p></li><li><p><strong>Standardowa</strong> – 1 godzina</p></li><li><p><strong>Dobra</strong> – 4 godziny</p></li><li><p><strong>Wybitna</strong> – 12 godzin</p></li><li><p><strong>Mistrzowska</strong> – 24 godziny</p></li></ul>",
                     "effects": [
                         {
                             "name": "Wywar wszechmowy"
@@ -1080,18 +1116,18 @@
             "actions": {
                 "Arm Poison Barb Snare": {
                     "name": "Uzbrój pułapkę z zatrutymi kolcami",
-                    "description": "<p>Rozstawienie pułapki tworzy zagrożenie, które wywołuje swój efekt po uruchomieniu. Obszar pułapki jest kołem o promieniu 2 stóp.</p><p>Po uruchomieniu stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned]. Obrażenia od trucizny i czas trwania stanu zależą od jakości pułapki.</p><ul><li><p><strong>Tandetna</strong> - 1 obrażenie, 1 runda</p></li><li><p><strong>Standardowa</strong> - 2 obrażenia, 2 rundy</p></li><li><p><strong>Dobra</strong> - 3 obrażenia, 3 rundy</p></li><li><p><strong>Wybitna</strong> - 4 obrażenia, 4 rundy</p></li><li><p><strong>Mistrzowska</strong> - 6 obrażeń, 6 rund</p></li></ul>",
+                    "description": "<p>Rozstawiasz pułapkę, tworząc zagrożenie, które zadziała po uruchomieniu. Obejmuje ono obszar w kształcie koła o promieniu 2 stóp.</p><p>Po uruchomieniu pułapki stworzenie, które ją rozstawiło, wykonuje atak @Rule[skill.wilderness]{Dziczą} przeciw @Rule[defense.reflex]{Refleksowi} celu. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego w ramach @Rule[action.slight]{lekkiego} ataku, zadając obrażenia od @Rule[damageType.poison]{trucizny} i nakładając stan @Condition[poisoned]. Obrażenia od zatrucia i czas trwania stanu zależą od jakości pułapki.</p><ul><li><p>@Rule[quality.shoddy] – 1 obrażenie, 1 runda</p></li><li><p>@Rule[quality.standard] – 2 obrażenia, 2 rundy</p></li><li><p>@Rule[quality.fine] – 3 obrażenia, 3 rundy</p></li><li><p>@Rule[quality.superior] – 4 obrażenia, 4 rundy</p></li><li><p>@Rule[quality.masterwork] – 6 obrażeń, 6 rund</p></li></ul>",
                     "regionBehavior": {
                         "name": "Uruchom pułapkę z zatrutymi kolcami",
                         "system": {
                             "action": {
                                 "name": "Uruchom pułapkę z zatrutymi kolcami",
-                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego atakiem @Rule[action.weakened], zadając obrażenia typu @Rule[damageType.poison] i nakładając stan @Condition[poisoned].</p>",
-                                "effects": {
-                                    "0": {
+                                "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak @Rule[skill.wilderness]{Dziczą} przeciw @Rule[defense.reflex]{Refleksowi} stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, zatrute kolce wbijają się w niego w ramach @Rule[action.slight]{lekkiego} ataku, zadając obrażenia od @Rule[damageType.poison]{trucizny} i nakładając stan @Condition[poisoned].</p>",
+                                "effects": [
+                                    {
                                         "name": "Pułapka z zatrutymi kolcami"
                                     }
-                                }
+                                ]
                             }
                         }
                     }
@@ -1133,7 +1169,7 @@
             "actions": {
                 "Potion of Gliding": {
                     "name": "Mikstura szybowania",
-                    "description": "<p>Przez czas działania mikstury pijący korzysta z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}, jak stworzenie posiadające tę cechę, zmieniając upadki w kontrolowane <strong>Szybowanie</strong>.</p><p>Jakość mikstury określa czas trwania efektu:</p><ul><li><p><strong>Tandetna</strong> - 10 minut</p></li><li><p><strong>Standardowa</strong> - 1 godzina</p></li><li><p><strong>Dobra</strong> - 4 godziny</p></li><li><p><strong>Wybitna</strong> - 12 godzin</p></li><li><p><strong>Mistrzowska</strong> - 24 godziny</p></li></ul>",
+                    "description": "<p>Przez czas działania mikstury korzystasz z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}, jak stworzenie posiadające tę cechę. Zamiast spadać, możesz szybować w kontrolowany sposób. Jakość mikstury określa czas trwania efektu.</p><ul><li><p><strong>Tandetna</strong> – 15 minut</p></li><li><p><strong>Standardowa</strong> – 1 godzina</p></li><li><p><strong>Dobra</strong> – 4 godziny</p></li><li><p><strong>Wybitna</strong> – 12 godzin</p></li><li><p><strong>Mistrzowska</strong> – 24 godziny</p></li></ul>",
                     "effects": [
                         {
                             "name": "Mikstura szybowania"
@@ -1318,6 +1354,23 @@
                 "public": "<p>Dzięki szerokiemu, zakrzywionemu ostrzu i zabójczemu łukowi, szabla ta tańczy na polu bitwy, przecinając wrogów eleganckimi, zamaszystymi ciosami.</p>"
             }
         },
+        "Scrivener's Philter": {
+            "name": "Mikstura skryby",
+            "description": {
+                "public": "<p>Mała fiolka pełna bladego, opalizującego płynu, który mieni się kolorami jak olej na wodzie. Jest gęsty jak miód, leje się powoli i pachnie lekko sadzą z lampy oraz roztartą miętą. Z początku jest gorzki, a potem zostawia na języku suchy, papierowy posmak.</p>"
+            },
+            "actions": {
+                "Scrivener's Philter": {
+                    "name": "Mikstura skryby",
+                    "description": "<p>Po wypiciu mikstury korzystasz z talentu @UUID[Compendium.crucible.talent.Item.versatileTransla]{Wszechstronny tłumacz}. Jakość mikstury określa czas trwania efektu.</p><ul><li><p><strong>Tandetna</strong> – 15 minut</p></li><li><p><strong>Standardowa</strong> – 1 godzina</p></li><li><p><strong>Dobra</strong> – 4 godziny</p></li><li><p><strong>Wybitna</strong> – 12 godzin</p></li><li><p><strong>Mistrzowska</strong> – 24 godziny</p></li></ul>",
+                    "effects": [
+                        {
+                            "name": "Mikstura skryby"
+                        }
+                    ]
+                }
+            }
+        },
         "Scrivener's Portable Workbench": {
             "name": "Przenośny warsztat skryby",
             "description": {
@@ -1409,7 +1462,7 @@
             "actions": {
                 "Read Scroll": {
                     "name": "Czytanie zwoju",
-                    "description": "<p>Przeczytaj ten zwój zaklęcia, aby tymczasowo uzyskać wiedzę na temat jego składników magicznych na 10 minut.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
+                    "description": "<p>Przeczytaj zwój zaklęcia, by na 1 godzinę poznać jego składniki czaroznawcze.</p><p>W danej chwili możesz korzystać z efektu tylko jednego zwoju zaklęcia. Przeczytanie kolejnego zwoju zastępuje bieżący efekt.</p>",
                     "effects": [
                         {
                             "name": "Czytanie zwoju"
@@ -1426,7 +1479,7 @@
             "actions": {
                 "Read Scroll": {
                     "name": "Czytanie zwoju",
-                    "description": "<p>Przeczytaj ten zwój zaklęcia, aby tymczasowo uzyskać wiedzę na temat jego składników magicznych na 10 minut.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
+                    "description": "<p>Przeczytaj zwój zaklęcia, by na 1 godzinę poznać jego składniki czaroznawcze.</p><p>W danej chwili możesz korzystać z efektu tylko jednego zwoju zaklęcia. Przeczytanie kolejnego zwoju zastępuje bieżący efekt.</p>",
                     "effects": [
                         {
                             "name": "Czytanie zwoju"
@@ -1443,7 +1496,7 @@
             "actions": {
                 "Read Scroll": {
                     "name": "Czytanie zwoju",
-                    "description": "<p>Przeczytaj ten zwój zaklęcia, aby tymczasowo uzyskać wiedzę na temat jego składników magicznych na 10 minut.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
+                    "description": "<p>Przeczytaj zwój zaklęcia, by na 1 godzinę poznać jego składniki czaroznawcze.</p><p>W danej chwili możesz korzystać z efektu tylko jednego zwoju zaklęcia. Przeczytanie kolejnego zwoju zastępuje bieżący efekt.</p>",
                     "effects": [
                         {
                             "name": "Czytanie zwoju"
@@ -1515,11 +1568,11 @@
                             "action": {
                                 "name": "Uruchom pułapkę szczękową",
                                 "description": "<p>Stworzenie, które rozstawiło pułapkę, wykonuje atak umiejętnością @Rule[skill.wilderness] przeciwko obronie @Rule[defense.reflex] stworzenia, które ją uruchomiło. Jeśli cel nie odeprze ataku, otrzymuje obrażenia typu @Rule[damageType.piercing] i stan @Condition[restrained].</p>",
-                                "effects": {
-                                    "0": {
+                                "effects": [
+                                    {
                                         "name": "Wnyki szczękowe"
                                     }
-                                }
+                                ]
                             }
                         }
                     }

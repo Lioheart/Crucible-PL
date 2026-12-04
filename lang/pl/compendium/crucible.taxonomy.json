@@ -7,6 +7,7 @@
         "Monstrosity": "Potworność",
         "Undead": "Nieumarli",
         "Giant": "Olbrzym",
+        "Fey": "Fey",
         "Humanoid": "Humanoid",
         "Construct": "Konstrukt",
         "Beast": "Bestia",
@@ -17,6 +18,9 @@
         "Amphibian": {
             "name": "Płaz",
             "description": "<p>Zwierzęta zamieszkujące wody lub ich okolice. Płazy są zazwyczaj zwinne, ale niektóre gatunki są silne lub duże.</p><ul><li><p><strong>@Rule[movement.size]{Rozmiar}</strong>: zmienny</p></li><li><p><strong>@Rule[movement.stride]</strong>: zmienny</p></li></ul>"
+        },
+        "Animated Armor": {
+            "name": "Ożywiony pancerz"
         },
         "Apparatus": {
             "name": "Aparatura",
@@ -46,6 +50,10 @@
             "name": "Dzik",
             "description": "<p>Ssaki o grubej skórze, niebezpiecznych kłach i potężnym, nisko osadzonym środku ciężkości.</p>"
         },
+        "Cockatrice": {
+            "name": "Kuroliszek",
+            "description": "<p>Kuroliszki to potwory o ciele wiwerny i głowie koguta. Ich oddech potrafi zamieniać inne istoty w kamień.</p>"
+        },
         "Crystal Spider": {
             "name": "Pająk kryształowy",
             "description": "<p>Pajęczak złożony z lub pokryty refrakcyjnymi płytkami krystalicznymi i formacjami.</p>"
@@ -69,6 +77,10 @@
         "Frost Elemental": {
             "name": "Żywiołak mrozu",
             "description": "<p>Istoty żywiołowe odpowiadające żywiołowi mrozu.</p>"
+        },
+        "Frost Ooze": {
+            "name": "Mroźny śluz",
+            "description": "<p>Falująca masa zamarzniętej zgnilizny. W jej półprzezroczystym ciele widać martwe liście, kości i ciemny bagienny muł. Śluz zostawia po sobie pełznący szron i mdły odór. Na jego powierzchni wyrastają i pękają kryształki lodu, a wyziewy zatruwają powietrze wokół.</p>"
         },
         "Ghoul": {
             "name": "Ghoul",
@@ -98,6 +110,14 @@
             "name": "Meduza",
             "description": "<p>Morskie bezkręgowce znane z bezkształtnych, półprzezroczystych ciał.</p>"
         },
+        "Kelpie": {
+            "name": "Kelpie",
+            "description": "<p>Zmiennokształtne istoty Fey żyjące w wodzie i w jej pobliżu. W naturalnej postaci przypominają potężne konie, których grzywy i ogony wyglądają jak wodne zielsko. Przybierają postacie koni i humanoidów, często po to, by zwabić niczego niepodejrzewające ofiary i utopić je.</p>"
+        },
+        "Kinetic Animation": {
+            "name": "Kinetyczne ożywienie",
+            "description": "<p>Ucieleśnienie metamagicznej idei Kinetyki.</p>"
+        },
         "Mammoth": {
             "name": "Mamut",
             "description": "<p>Potężny, gęsto owłosiony przedstawiciel słoniowatych, dobrze przystosowany do chłodu. Jego ciosy skręcają się spiralnie i osiągają imponującą długość.</p>"
@@ -109,6 +129,10 @@
         "Mud Elemental": {
             "name": "Cząstka żywiołu",
             "description": "<p>Bezkształtne żywiołaki z żrącego błota i szlamu: miękkie, pozbawione rozumu i niszczące. Pożerają i rozpuszczają to, czego nie są w stanie zmiażdżyć.</p>"
+        },
+        "Naiad": {
+            "name": "Najada",
+            "description": "<p>Wodne nimfy z ludu Fey strzegące zbiorników słodkiej wody. Najady zwykle przypominają humanoidalne kobiety. Każda jest związana z konkretnym zbiornikiem i na ogół niechętnie się od niego oddala. Z potrzeby lub własnej woli może związać się z innym zbiornikiem.</p>"
         },
         "Ogre": {
             "name": "Ogr",

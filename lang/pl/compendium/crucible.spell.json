@@ -194,11 +194,11 @@
             }
         },
         "Revive": {
-            "name": "Ożywienie",
+            "name": "Wskrzeszenie",
             "description": "<p>Ożywienie to potężna magia Życia i Kontroli, która pozwala rzucającemu zaklęcie ingerować w naturalny proces śmierci poprzez wtłoczenie esencji życia do ciała niedawno zmarłego. Osoby, które doświadczyły Ożywienia, często niechętnie o tym mówią, ale opisują to jako nieprzyjemne uczucie przypominające nagłe przebudzenie z głębokiego snu i odkrycie, że są przemarznięte – ciało mrowi i boli, umysł kręci się, a dusza cierpi z powodu wspomnienia przerwanej śmierci.</p>",
             "actions": {
                 "Revive": {
-                    "name": "Ożywienie",
+                    "name": "Wskrzeszenie",
                     "description": "<p>Przywracasz do życia stworzenie, które niedawno znalazło się w stanie @Condition[dead], zmniejszając jego <strong>@Rule[resource.wounds]{Ran}</strong> o wartość twojej <strong>@Rule[ability.wisdom]{Mądrości}</strong>. Jeśli operacja się powiedzie, ożywione stworzenie pozostaje w stanie @Condition[disoriented] i @Condition[staggered] przez 10 minut.</p>",
                     "effects": [
                         {

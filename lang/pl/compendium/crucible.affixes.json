@@ -14,6 +14,7 @@
         "Skills": "Umiejętności",
         "Runes": "Runy",
         "Creature Bane": "Tworzące Zgubę",
+        "Effects": "Efekty",
         "Gestures": "Gesty",
         "Resources": "Zasoby",
         "Inflections": "Fleksje",
@@ -97,10 +98,25 @@
             "description": "<p>Zwiększa odporność na <strong>Obuchowe</strong> obrażenia o 3 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Odporności przed obr. obuchowymi"
         },
+        "Calming": {
+            "name": "Uspokojenie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[enraged], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Uspokojenia"
+        },
         "Celestial Bane": {
             "name": "Zguba niebian",
             "description": "<p>Ta broń jest szczególnie skuteczna przeciwko istotom typu <strong>Niebianin</strong>. Podczas wykonywania <strong>uderzenia</strong> przeciwko celowi tego typu napastnik otrzymuje dodatkowe @Rule[dice.boon]{Korzyści} równe <strong>Stopniowi</strong> tego przyrostka I.</p>",
             "adjective": "Zguby niebian"
+        },
+        "Clarifying": {
+            "name": "Jasność umysłu",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[confused], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Jasności umysłu"
+        },
+        "Cohering": {
+            "name": "Spójność",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[entropy], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Spójności"
         },
         "Cold Conversion": {
             "name": "Konwersja zimna",
@@ -364,6 +380,11 @@
             "description": "<p>Zwiększa maksymalne @Rule[resource.health] o 6 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Krzepy"
         },
+        "Hexbreaking": {
+            "name": "Przełamanie uroku",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[hexed], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Przełamania uroku"
+        },
         "Illumination Potency": {
             "name": "Mocy światłości",
             "description": "<p>Zwiększa <strong>Premię Zaklinania</strong> dla zaklęć wykorzystujących runę <strong>Światłości</strong> o 1 za każdy <strong>Stopień</strong> tego przyrostka II.</p>",
@@ -394,6 +415,11 @@
             "description": "<p>Test na @Action[default search] otrzymuje @Rule[dice.boon]{+2 Korzyści}.</p>",
             "adjective": "Inspekcja"
         },
+        "Insulating": {
+            "name": "Izolacja",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[shocked], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Izolacji"
+        },
         "Intimidation": {
             "name": "Zastraszanie",
             "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.intimidation] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
@@ -413,6 +439,11 @@
             "name": "Czaroznawstwo kinetyki",
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kinetyki</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Kinetyki</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinematycznym</strong>.</p>",
             "adjective": "Runy kinetyki"
+        },
+        "Liberating": {
+            "name": "Wyzwolenie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[dominated], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Wyzwolenia"
         },
         "Life Potency": {
             "name": "Mocy życia",
@@ -465,6 +496,11 @@
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Negacja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Negacji</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Negacji"
         },
+        "Neutralizing": {
+            "name": "Neutralizacja",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[corroding], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Neutralizacji"
+        },
         "Nimbleness": {
             "name": "Zwinności",
             "description": "<p>Zwiększa @Rule[defense.reflex] o 1 za każdy <strong>Stopień</strong> tego przyrostka II.</p>",
@@ -489,6 +525,11 @@
             "name": "Zguba śluzów",
             "description": "<p>Ta broń jest szczególnie skuteczna przeciwko istotom typu <strong>Śluz</strong>. Podczas wykonywania <strong>uderzenia</strong> przeciwko celowi tego typu napastnik otrzymuje dodatkowe @Rule[dice.boon]{Korzyści} równe <strong>Stopniowi</strong> tego przyrostka I.</p>",
             "adjective": "Zguby śluzów"
+        },
+        "Orienting": {
+            "name": "Orientacja",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[disoriented], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Orientacji"
         },
         "Outsider Bane": {
             "name": "Zguba przybyszów",
@@ -535,6 +576,11 @@
             "description": "<p>Dodaje <strong>Premię Zaklinania</strong> do wszystkich <strong>uderzeń</strong> wykonywanych tą bronią, zależną od <strong>Stopnia</strong> tego afiksu.</p>",
             "adjective": "Mocy"
         },
+        "Preserving": {
+            "name": "Ochrona przed rozkładem",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[decaying], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Ochrony przed rozkładem"
+        },
         "Psychic Conversion": {
             "name": "Konwersja obrażeń psychicznych",
             "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Psychiczne</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Psychiczne</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
@@ -560,10 +606,20 @@
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Impuls</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Impuls</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
             "adjective": "Impulsu"
         },
+        "Purging": {
+            "name": "Oczyszczenie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[poisoned], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Oczyszczenia"
+        },
         "Push Spellcraft": {
             "name": "Czaroznawstwo pchnięcia",
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Pchnięcie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Pchnięcia</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Pchnięcia"
+        },
+        "Quenching": {
+            "name": "Gaszenie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[burning], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Gaszenia"
         },
         "Quicken Spellcraft": {
             "name": "Czaroznawstwo przyspieszenia",
@@ -635,6 +691,11 @@
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Zmysł</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Zmysł</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
             "adjective": "Zmysłów"
         },
+        "Shading": {
+            "name": "Ocienienie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[irradiated], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Ocienienia"
+        },
         "Slashing Damage": {
             "name": "Obrażeń ciętych",
             "description": "<p>Dodaje obrażenia typu <strong>Cięte</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Cięte</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Cięte</strong> obrażenia.</p>",
@@ -665,10 +726,25 @@
             "description": "<p>Zwiększa maksymalne @Rule[resource.morale] o 6 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Natchnienia"
         },
+        "Staunching": {
+            "name": "Tamowanie krwi",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[bleeding], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Tamowania krwi"
+        },
+        "Steadying": {
+            "name": "Stabilizacja",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[staggered], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Stabilizacji"
+        },
         "Stealth": {
             "name": "Skradanie",
             "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.stealth] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Skradania"
+        },
+        "Steeling": {
+            "name": "Hart ducha",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[frightened], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Hartu ducha"
         },
         "Step Spellcraft": {
             "name": "Czaroznawstwo kroku",
@@ -705,10 +781,20 @@
             "description": "<p>Zwiększa @Rule[defense.fortitude] o 1 za każdy <strong>Stopień</strong> tego przyrostka II.</p>",
             "adjective": "Uporu"
         },
+        "Thawing": {
+            "name": "Odtajanie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[freezing], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Odtajania"
+        },
         "Undead Bane": {
             "name": "Zguba nieumarłych",
             "description": "<p>Ta broń jest szczególnie skuteczna przeciwko istotom typu <strong>Nieumarły</strong>. Podczas wykonywania <strong>uderzenia</strong> przeciwko celowi tego typu napastnik otrzymuje dodatkowe @Rule[dice.boon]{Korzyści} równe <strong>Stopniowi</strong> tego przyrostka I.</p>",
             "adjective": "Zguby nieumarłych"
+        },
+        "Unfettering": {
+            "name": "Oswobodzenie",
+            "description": "<p>Gdy noszący przedmiot zyskuje stan @Condition[slowed], skróć jego czas trwania o 1 rundę za każdy <strong>stopień</strong> tego przyrostka, do minimum 1 rundy.</p>",
+            "adjective": "Oswobodzenia"
         },
         "Unshakeable": {
             "name": "Niewzruszenia",

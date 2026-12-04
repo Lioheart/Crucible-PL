@@ -110,7 +110,7 @@
                     "description": "<p>Płynnie posługujesz się magią tkacką, używając Runy Kontroli. Otrzymujesz <strong>+1 premii umiejętności</strong> do zaklęć rzucanych przy użyciu tej Runy.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent ostatecznie zapewni również ulepszenie akcji <strong>Motywowanie</strong>, zwiększając jej skuteczność lub dodając nowe opcje jej wykorzystania.</p>"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -127,15 +127,15 @@
             "name": "Mrówka kwasowa",
             "items": {
                 "Acid Spray": {
-                    "name": "Rozprysk kwasu",
+                    "name": "Kwasowy oprysk",
                     "description": "<p>Stworzenie posiada gruczoły ślinowe, które wytwarzają żrący kwasowy rozprysk.</p>",
                     "actions": {
                         "Acid Spray": {
-                            "name": "Rozprysk kwasu",
+                            "name": "Kwasowy oprysk",
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w promieniu 10 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -153,7 +153,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -175,21 +175,21 @@
                     "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Rozprysk kwasu"
+                            "name": "Kwasowy oprysk"
                         }
                     ]
                 }
             }
         },
         "Acid Spray": {
-            "name": "Rozprysk kwasu",
+            "name": "Kwasowy oprysk",
             "actions": {
                 "Acid Spray": {
-                    "name": "Rozprysk kwasu",
+                    "name": "Kwasowy oprysk",
                     "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w promieniu 10 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Rozprysk kwasu"
+                            "name": "Kwasowy oprysk"
                         }
                     ]
                 }
@@ -206,7 +206,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -250,14 +250,14 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -278,7 +278,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -329,7 +329,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -365,7 +365,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -431,7 +431,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -452,7 +452,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -528,7 +528,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -549,7 +549,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -593,7 +593,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -630,7 +630,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -701,13 +701,13 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -740,7 +740,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski",
@@ -842,7 +842,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -878,7 +878,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -944,7 +944,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -965,7 +965,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1016,7 +1016,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1052,7 +1052,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1088,7 +1088,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1106,14 +1106,14 @@
                     "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -1149,7 +1149,7 @@
                     "name": "Drenujący pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Raking Talons": {
                     "name": "Drapieżne szpony",
@@ -1182,7 +1182,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1203,7 +1203,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1288,7 +1288,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1309,7 +1309,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1364,7 +1364,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1411,7 +1411,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -1444,7 +1444,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1488,7 +1488,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -1515,7 +1515,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1536,7 +1536,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1607,7 +1607,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1643,7 +1643,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1729,7 +1729,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1750,7 +1750,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1846,7 +1846,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -1867,7 +1867,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -1911,7 +1911,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -1968,7 +1968,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2059,13 +2059,13 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2098,7 +2098,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski",
@@ -2144,7 +2144,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -2230,7 +2230,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2251,7 +2251,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -2322,7 +2322,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2358,7 +2358,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -2414,7 +2414,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2432,14 +2432,14 @@
                     "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -2475,7 +2475,7 @@
                     "name": "Drenujący pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Raking Talons": {
                     "name": "Drapieżne szpony",
@@ -2528,7 +2528,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2549,7 +2549,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -2654,7 +2654,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2675,7 +2675,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -2750,7 +2750,7 @@
                     "description": "Twoja wytrzymałość fizyczna sprawia, że jesteś bardziej odporny na obrażenia. Zyskujesz +2 do odporności na obrażenia od uderzeń Obuchowych, Ciętych i Kłutych."
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -2842,7 +2842,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -2959,7 +2959,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -3013,7 +3013,7 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} precyzyjnie postrzega otoczenie na podstawie różnic temperatur, co pozwala jej lokalizować istoty, których temperatura ciała odbiega od norm otoczenia. </p><p>Pozwala to na wykrycie stworzeń, których temperatura ciała jest <strong>Lodowata</strong>, <strong>Chłodna</strong>, <strong>Ciepła</strong> lub <strong>Gorąca</strong> w odległości do 60 stóp, o ile nie znajdują się one za całkowitą osłoną i o ile @ref[actor.name]{stworzenie} nie jest w stanie @Condition[blinded] lub @Condition[incapacitated]. Stworzenie wykryte w ten sposób jest traktowane jako widoczne dla celów akcji wymagających wzroku.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Constrict": {
                     "name": "Zaciskanie",
@@ -3124,7 +3124,7 @@
             }
         },
         "Bite": {
-            "name": "Ugryzienie"
+            "name": "Kąsanie"
         },
         "Black Dragon Wyrmling": {
             "name": "Pisklę czarnego smoka",
@@ -3137,7 +3137,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -3151,7 +3151,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -3190,7 +3190,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -3279,7 +3279,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 }
             },
             "archetype": {
@@ -3316,7 +3316,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -3370,7 +3370,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -3608,10 +3608,10 @@
                     "description": "<p>W jasnym świetle @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy każdej akcji.</p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -3632,7 +3632,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Protective Mirage": {
                     "name": "Ochronny miraż",
@@ -3698,7 +3698,7 @@
                     "description": "<p>Ta istota zyskuje szybkość lotu równą długości swojego biegu.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -3741,7 +3741,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Thermal Vision": {
                     "name": "Widzenie termiczne",
@@ -3951,7 +3951,7 @@
                     "description": "<p>Płynnie posługujesz się naturalną bronią ciała. Otrzymujesz rangę <strong>Specjalisty</strong> oraz premię <strong>+1 do umiejętności</strong> z bronią z kategorii <strong>Naturalna</strong>.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Horns": {
                     "name": "Rogi"
@@ -4032,7 +4032,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -4152,7 +4152,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
@@ -4190,7 +4190,7 @@
                     "description": "<p>Kształtujesz esencję runy w szeroki lub rozbity łuk, aby uderzyć wiele celów znajdujących się w bliskiej odległości. </p><p>Gest wachlarza skaluje się przy użyciu <strong>Intelektu</strong> i obejmuje łuk 120 stopni o promieniu 6 stóp. Zadaje <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Flame Claw": {
                     "name": "Płomienny pazur"
@@ -4226,7 +4226,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -4535,7 +4535,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
@@ -4732,7 +4732,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -4746,7 +4746,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -4840,15 +4840,15 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
                 },
                 "Grab": {
-                    "name": "Chwyt",
+                    "name": "Oplatający chwyt",
                     "description": "<p>Stworzenie próbuje chwycić inną istotę swoimi mackami przypominającymi bicze i wycisnąć z niej życie.</p>",
                     "actions": {
                         "Grab": {
-                            "name": "Chwyt",
+                            "name": "Oplatający chwyt",
                             "description": "<p>Stworzenie owija swoje pnącze niczym macki wokół celu. Jeśli atak się powiedzie, a cel ma taki sam lub mniejszy <strong>rozmiar</strong>, dostaje stan <strong>@Condition[restrained]</strong>, dopóki stworzenie nie zdecyduje się go uwolnić lub dopóki unieruchomienie nie zostanie w inny sposób przerwane. W ramach tej akcji można unieruchomić tylko jeden cel na raz.</p>",
                             "effects": [
                                 {
-                                    "name": "Chwyt"
+                                    "name": "Oplatający chwyt"
                                 }
                             ]
                         }
@@ -4918,7 +4918,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Mental Fortress": {
                     "name": "Twierdza umysłu",
@@ -5060,7 +5060,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
@@ -5097,7 +5097,7 @@
                     "name": "Płomienny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Fire Absorption": {
                     "name": "Absorpcja ognia",
@@ -5134,7 +5134,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -5369,7 +5369,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
@@ -5548,14 +5548,14 @@
             "name": "Mroczny elf mag",
             "items": {
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -5643,14 +5643,14 @@
             "name": "Mroczny elf kapłan",
             "items": {
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -5755,14 +5755,14 @@
             "name": "Mroczny elf zwiadowca",
             "items": {
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -5856,14 +5856,14 @@
             "name": "Mroczny elf wojownik",
             "items": {
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -5961,10 +5961,10 @@
                     "description": "<p>W jasnym świetle @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy każdej akcji.</p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -6105,7 +6105,7 @@
                     "description": "<p>Posiadasz wysokie umiejętności w zakresie tkania Runy Iluzji. Zaklęcia wykorzystujące tę Runę powodują stan @Condition[confused] przy Trafieniach krytycznych.</p><p>Efekt Skonfundowany trwa przez <strong>1 rundę</strong>, zadaje połowę twojej wartości <strong>Intelektu</strong> jako obrażenia <strong>psychiczne</strong> do <strong>Morale</strong> i nakłada stan @Condition[disoriented].</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Bones": {
                     "name": "Kości"
@@ -6370,14 +6370,14 @@
                     "description": "Twoja nadprzyrodzona wytrzymałość sprawia, że jesteś odporny na trucizny i toksyny. Zyskujesz +5 do odporności na obrażenia od trucizny."
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -6656,16 +6656,16 @@
                     }
                 },
                 "Flaming Death Burst": {
-                    "name": "Płonący wybuch śmierci",
+                    "name": "Ognisty wybuch po śmierci",
                     "description": "<p>Kiedy @ref[actor.name]{stworzenie} ginie, wybucha gwałtownym płomieniem.</p>",
                     "actions": {
                         "Flaming Death Burst": {
-                            "name": "Płonący wybuch śmierci",
+                            "name": "Ognisty wybuch po śmierci",
                             "condition": "Stworzenie staje się martwe.",
                             "description": "<p>Gdy @ref[actor.name]{stworzenie} przechodzi w stan @Condition[dead], wybucha, wyrzucając strumień <strong>ognia</strong>, który atakuje <strong>Refleks</strong> wszystkich pobliskich stworzeń, którym nie udało się oprzeć się temu efektowi, a w przypadku trafienia krytycznego nakłada na nie stan @Condition[burning] na <strong>3 rundy</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Płonący wybuch śmierci"
+                                    "name": "Ognisty wybuch po śmierci"
                                 }
                             ]
                         }
@@ -6882,7 +6882,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie",
+                    "name": "Kąsanie",
                     "effects": {
                         "Potency": {
                             "name": "Mocy",
@@ -6912,7 +6912,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon",
+                    "name": "Cios ogonem",
                     "effects": {
                         "Potency": {
                             "name": "Mocy",
@@ -7013,7 +7013,7 @@
                     "name": "Widelec"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 }
             },
             "archetype": {
@@ -7074,7 +7074,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -7110,7 +7110,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -7149,7 +7149,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -7275,7 +7275,7 @@
                     "description": "<p>Dostrajasz swój umysł do tajemnej mocy runy, aby wyczuć pobliskie źródła energii.</p><p>Gest Zmysłu skaluje się wraz z <strong>Prezencją</strong> i wytwarza emanację o promieniu 30 stóp, której środek pozostaje w pozycji rzucającego zaklęcie. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>. Opcjonalnie można go <strong>Podtrzymywać</strong> za dodatkowy koszt <strong>1 Skupienia</strong> w każdej kolejnej rundzie. </p><p>Zaklęcie to pozwala rzucającemu wykryć obecność magii wykorzystującej tę samą runę, co zaklęcie. Zmysły rzucającego wykryją również chwilowo obecność stworzeń zgodnie z ich typem.</p><ul><li><p><strong>Kontrola</strong>: Diabły</p></li><li><p><strong>Śmierć</strong>: Nieumarli</p></li><li><p><strong>Ziemia</strong>: Szlamy i żywiołaki ziemi</p></li><li><p><strong>Płomień</strong>: Smoki i żywiołaki ognia</p></li><li><p><strong>Mróz</strong>: Giganci i żywiołaki mrozu</p></li><li><p><strong>Światłość</strong>: Niebiańskie istoty</p></li><li><p><strong>Iluzja</strong>: Fey</p></li><li><p><strong>Kinetyka</strong>: Potworności</p></li><li><p><strong>Życie</strong>: Rośliny i bestie</p></li><li><p><strong>Błyskawica</strong>: Konstrukty i żywiołaki burzy</p></li><li><p><strong>Nicość</strong>: Przybysze</p></li><li><p><strong>Dusza</strong>: Humanoidy</p></li></ul>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Great Hammer": {
                     "name": "Wielki młot",
@@ -7307,7 +7307,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
@@ -7348,7 +7348,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
@@ -7389,7 +7389,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
@@ -7429,7 +7429,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
@@ -7551,7 +7551,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Inflection: Quicken": {
                     "name": "Fleksja: Przyspieszanie",
@@ -7572,7 +7572,7 @@
             "name": "Konwersja elektryczności"
         },
         "Elemental Armor": {
-            "name": "Pancerz żywiołów"
+            "name": "Osłona żywiołów"
         },
         "Elusive Flight": {
             "name": "Nieuchwytny lot"
@@ -7704,15 +7704,15 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} może patrzeć w całkowitej ciemności i widzieć normalnie. Magiczna ciemność nie ogranicza jego widzenia.</p><p><strong>Rozwój systemu</strong>: Ta funkcja wymaga automatyzacji, aby skonfigurować tryby widzenia i wykrywania, na które nie ma wpływu magiczna ciemność.</p>"
                 },
                 "Venomous Bite": {
-                    "name": "Jadowite ugryzienie",
+                    "name": "Jadowite ukąszenie",
                     "description": "<p>@ref[actor.name]{Stworzenie} wstrzykuje toksynę poprzez ugryzienie.</p>",
                     "actions": {
                         "Venomous Bite": {
-                            "name": "Jadowite ugryzienie",
+                            "name": "Jadowite ukąszenie",
                             "description": "<p>@ref[actor.name]{Stworzenie} atakuje, wstrzykując toksynę, która w przypadku powodzenia powoduje stan @Condition[poisoned] przez <strong>6 tur</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Jadowite ugryzienie"
+                                    "name": "Jadowite ukąszenie"
                                 }
                             ]
                         }
@@ -7723,7 +7723,7 @@
                     "description": "<p>Wykrywasz okazje do uderzenia w słabe punkty wroga. Atakując cel, który znajduje się w stanie @Condition[unaware], @Condition[flanked] lub @Condition[exposed], przy użyciu broni, której siła zależy od <strong>Zręczności</strong>, zyskujesz +2 do obrażeń zadawanych każdym ciosem.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie",
+                    "name": "Kąsanie",
                     "effects": {
                         "Fey Bane": {
                             "name": "Zguba fey",
@@ -7855,7 +7855,7 @@
                     "description": "<p>Magia dziwnie się zakrzywia wokół tej istoty; zaklęcia, które ją wybierają jako cel, otrzymują +2 do Zguby niezależnie od swoich efektów.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -7977,7 +7977,7 @@
                     "name": "Pazur"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 },
                 "Demonic Armor": {
                     "name": "Demoniczny pancerz"
@@ -8143,7 +8143,7 @@
                     "description": "<p>Posiadasz doskonałą znajomość posługiwania się bronią bojową. Otrzymujesz rangę <strong>Specjalisty</strong> i premię <strong>+1 do umiejętności</strong> posługiwania się bronią <strong>Prostą</strong>, <strong>Ciężką</strong> i <strong>Wyważoną</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Katana": {
                     "name": "Katana",
@@ -8233,7 +8233,7 @@
                     "name": "Płomienny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 }
             },
             "archetype": {
@@ -8256,7 +8256,7 @@
                     "name": "Płomienny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Fire Absorption": {
                     "name": "Absorpcja ognia",
@@ -8298,7 +8298,7 @@
                     "description": "<p>Kształtujesz esencję runy w szeroki lub rozbity łuk, aby uderzyć wiele celów znajdujących się w bliskiej odległości. </p><p>Gest wachlarza skaluje się przy użyciu <strong>Intelektu</strong> i obejmuje łuk 120 stopni o promieniu 6 stóp. Zadaje <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Flame Claw": {
                     "name": "Płomienny pazur"
@@ -8335,7 +8335,7 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do przetrwania w ekstremalnie gorącym środowisku. Jego odporność na <strong>Ogień</strong> jest podwojona, a jeśli ta odporność spowoduje zmniejszenie ilości obrażeń poniżej zera, ujemna wartość zostanie zamieniona na <strong>Uzdrawianie</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Flame Claw": {
                     "name": "Płomienny pazur"
@@ -8394,15 +8394,15 @@
             }
         },
         "Flaming Death Burst": {
-            "name": "Płonący wybuch śmierci",
+            "name": "Ognisty wybuch po śmierci",
             "actions": {
                 "Flaming Death Burst": {
-                    "name": "Płonący wybuch śmierci",
+                    "name": "Ognisty wybuch po śmierci",
                     "condition": "Stworzenie staje się martwe.",
                     "description": "<p>Gdy @ref[actor.name]{stworzenie} przechodzi w stan @Condition[dead], wybucha, wyrzucając strumień <strong>ognia</strong>, który atakuje <strong>Refleks</strong> wszystkich pobliskich stworzeń, którym nie udało się oprzeć się temu efektowi, a w przypadku trafienia krytycznego nakłada na nie stan @Condition[burning] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Płonący wybuch śmierci"
+                            "name": "Ognisty wybuch po śmierci"
                         }
                     ]
                 }
@@ -8528,7 +8528,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -8744,7 +8744,7 @@
                     "name": "Ziemski pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 }
             },
             "archetype": {
@@ -8860,7 +8860,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -8901,7 +8901,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Strike First": {
                     "name": "Pierwszy cios",
@@ -8967,7 +8967,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -9059,7 +9059,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Fist": {
                     "name": "Pięść"
@@ -9100,14 +9100,14 @@
             }
         },
         "Grab": {
-            "name": "Chwyt",
+            "name": "Oplatający chwyt",
             "actions": {
                 "Grab": {
-                    "name": "Chwyt",
+                    "name": "Oplatający chwyt",
                     "description": "<p>Stworzenie owija swoje pnącze niczym macki wokół celu. Jeśli atak się powiedzie, a cel ma taki sam lub mniejszy <strong>rozmiar</strong>, dostaje stan <strong>@Condition[restrained]</strong>, dopóki stworzenie nie zdecyduje się go uwolnić lub dopóki unieruchomienie nie zostanie w inny sposób przerwane. W ramach tej akcji można unieruchomić tylko jeden cel na raz.</p>",
                     "effects": [
                         {
-                            "name": "Chwyt"
+                            "name": "Oplatający chwyt"
                         }
                     ]
                 }
@@ -9151,7 +9151,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -9183,14 +9183,14 @@
             "name": "Półpająk",
             "items": {
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -9528,7 +9528,7 @@
                     "description": "<p>Posiadasz doskonałą znajomość posługiwania się bronią bojową. Otrzymujesz rangę <strong>Specjalisty</strong> i premię <strong>+1 do umiejętności</strong> posługiwania się bronią <strong>Prostą</strong>, <strong>Ciężką</strong> i <strong>Wyważoną</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Trident": {
                     "name": "Trójząb"
@@ -9597,7 +9597,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -9648,7 +9648,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -9703,7 +9703,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -9761,7 +9761,7 @@
                     "name": "Lodowy pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -10190,7 +10190,7 @@
                     }
                 },
                 "Stinger": {
-                    "name": "Żądło",
+                    "name": "Jadowite żądło",
                     "effects": {
                         "Poison Damage": {
                             "name": "Obrażeń od trucizny",
@@ -10529,7 +10529,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -10594,7 +10594,7 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} posiada wyjątkową zdolność do życia w środowiskach kwaśnych. Jego odporność na <strong>Kwas</strong> jest podwojona, a jeśli ta odporność zmniejszyłaby ilość obrażeń poniżej zera, ujemna wartość jest traktowana jako <strong>Uzdrawianie</strong>.</p>"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Earthen Claw": {
                     "name": "Ziemski pazur"
@@ -11048,7 +11048,7 @@
                     }
                 },
                 "Pincer": {
-                    "name": "Szczypce"
+                    "name": "Kleszcze"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -11119,7 +11119,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Pitchfork": {
                     "name": "Widelec"
@@ -11349,7 +11349,7 @@
                     "description": "<p>Masz wykształcenie lingwistyczne lub intuicyjny talent do języków. Twoje umiejętności pozwalają Ci rozszyfrować podstawowe znaczenie tekstów napisanych w różnych językach.</p><p>Potrafisz przetłumaczyć tekst w języku, którego nie znasz, napisany przy użyciu wspólnego zestawu znaków lub symboli, na język, który znasz. Tworzenie takiego tłumaczenia wymaga poświęcenia jednej minuty na każde słowo, aby przepisać tekst na język, który rozumiesz.</p><p>Twoje tłumaczenia są podstawowe i często brakuje im niuansów, ale zawierają wszystkie istotne punkty tekstu.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Mesmer": {
                     "name": "Hipnotyk",
@@ -11420,7 +11420,7 @@
                     }
                 },
                 "Pseudopod": {
-                    "name": "Nibynóżka"
+                    "name": "Ramię śluzu"
                 },
                 "Demonic Armor": {
                     "name": "Demoniczny pancerz"
@@ -11452,7 +11452,7 @@
                     "description": "<p>Ta istota zyskuje szybkość lotu równą długości swojego biegu.</p>"
                 },
                 "Stinger": {
-                    "name": "Żądło",
+                    "name": "Jadowite żądło",
                     "effects": {
                         "Poison Damage": {
                             "name": "Obrażeń od trucizny",
@@ -11558,7 +11558,7 @@
             }
         },
         "Pincer": {
-            "name": "Szczypce"
+            "name": "Kleszcze"
         },
         "Pincer Demon": {
             "name": "Szczypcowy demon",
@@ -11593,7 +11593,7 @@
                     }
                 },
                 "Pincer": {
-                    "name": "Szczypce"
+                    "name": "Kleszcze"
                 },
                 "Demonic Armor": {
                     "name": "Demoniczny pancerz"
@@ -11716,7 +11716,7 @@
                     "description": "<p>Stworzenie to potrafi oddychać zarówno pod wodą, jak i w powietrzu.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -11822,7 +11822,7 @@
             }
         },
         "Pseudopod": {
-            "name": "Nibynóżka"
+            "name": "Ramię śluzu"
         },
         "Psychic Absorption": {
             "name": "Absorpcja psychiczna"
@@ -11847,7 +11847,7 @@
                     "description": "<p>@ref[actor.name]{Stworzenie} jest szczególnie nieuchwytne w locie. Może wlatywać w obszar walki i go opuszczać bez prowokowania <strong>ataku odwetowego</strong>. Gdy wyląduje, może zostać objęte zaangażowaniem. Jeśli ponownie wzbije się w powietrze, może sprowokować taki atak.</p>"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -11957,7 +11957,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -12291,14 +12291,14 @@
                     "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -12335,14 +12335,14 @@
                     "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -12378,7 +12378,7 @@
                     "name": "Drenujący pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -12445,7 +12445,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -12741,7 +12741,7 @@
                     }
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 },
                 "Counter Riposte": {
                     "name": "Kontr-riposta",
@@ -13098,7 +13098,7 @@
             }
         },
         "Stinger": {
-            "name": "Żądło"
+            "name": "Jadowite żądło"
         },
         "Storm Genie": {
             "name": "Burzowy dżin",
@@ -13167,7 +13167,7 @@
                     }
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Scimitar": {
                     "name": "Bułat",
@@ -13209,7 +13209,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 }
             },
             "archetype": {
@@ -13246,7 +13246,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
@@ -13283,7 +13283,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
@@ -13324,7 +13324,7 @@
                     "name": "Elektryczny pazur"
                 },
                 "Elemental Armor": {
-                    "name": "Pancerz żywiołów"
+                    "name": "Osłona żywiołów"
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
@@ -13405,7 +13405,7 @@
             }
         },
         "Sunlight Weakness": {
-            "name": "Podatność na światło słoneczne"
+            "name": "Wrażliwość na słońce"
         },
         "Surgeweaver": {
             "name": "Iskrzyciel"
@@ -13443,7 +13443,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -13474,7 +13474,7 @@
             }
         },
         "Tail": {
-            "name": "Ogon"
+            "name": "Cios ogonem"
         },
         "Tail Needles": {
             "name": "Igły ogonowe"
@@ -13506,7 +13506,7 @@
             "name": "Szpon"
         },
         "Talons": {
-            "name": "Szpony"
+            "name": "Zakrzywione szpony"
         },
         "Telecognition": {
             "name": "Telepoznanie",
@@ -13574,7 +13574,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Claw": {
                     "name": "Pazur"
@@ -13700,10 +13700,10 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Tail": {
-                    "name": "Ogon"
+                    "name": "Cios ogonem"
                 },
                 "Natural Armor": {
                     "name": "Naturalny pancerz"
@@ -13729,14 +13729,14 @@
             }
         },
         "Venomous Bite": {
-            "name": "Jadowite ugryzienie",
+            "name": "Jadowite ukąszenie",
             "actions": {
                 "Venomous Bite": {
-                    "name": "Jadowite ugryzienie",
+                    "name": "Jadowite ukąszenie",
                     "description": "<p>@ref[actor.name]{Stworzenie} atakuje, wstrzykując toksynę, która w przypadku powodzenia powoduje stan @Condition[poisoned] przez <strong>6 tur</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Jadowite ugryzienie"
+                            "name": "Jadowite ukąszenie"
                         }
                     ]
                 }
@@ -13805,10 +13805,10 @@
                     }
                 },
                 "Talons": {
-                    "name": "Szpony"
+                    "name": "Zakrzywione szpony"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Flight": {
                     "name": "Latanie",
@@ -13879,7 +13879,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -13949,7 +13949,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -13978,7 +13978,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -14003,7 +14003,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14072,7 +14072,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14141,7 +14141,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14220,7 +14220,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14249,7 +14249,7 @@
                             "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                             "effects": [
                                 {
-                                    "name": "Rozprysk kwasu"
+                                    "name": "Kwasowy oprysk"
                                 }
                             ]
                         }
@@ -14342,7 +14342,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -14375,7 +14375,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski",
@@ -14448,7 +14448,7 @@
                     }
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 }
             },
             "archetype": {
@@ -14484,7 +14484,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14553,7 +14553,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14622,7 +14622,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14658,14 +14658,14 @@
                     "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
                 },
                 "Sunlight Weakness": {
-                    "name": "Podatność na światło słoneczne",
+                    "name": "Wrażliwość na słońce",
                     "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy wykonywaniu wszystkich akcji. </p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
                     "effects": {
                         "Sunlight Weakness": {
-                            "name": "Podatność na światło słoneczne",
-                            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                            "name": "Wrażliwość na słońce",
+                            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                             "changes": {
-                                "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                                "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                             }
                         }
                     }
@@ -14701,7 +14701,7 @@
                     "name": "Drenujący pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Raking Talons": {
                     "name": "Drapieżne szpony",
@@ -14737,7 +14737,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"
@@ -14825,7 +14825,7 @@
                     "name": "Pazur"
                 },
                 "Bite": {
-                    "name": "Ugryzienie"
+                    "name": "Kąsanie"
                 },
                 "Dragon Scales": {
                     "name": "Smocze łuski"

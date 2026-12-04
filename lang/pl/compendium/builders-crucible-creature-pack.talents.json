@@ -23,22 +23,22 @@
                     "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w linii o długości 30 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Rozprysk kwasu"
+                            "name": "Kwasowy oprysk"
                         }
                     ]
                 }
             }
         },
         "Acid Spray": {
-            "name": "Rozprysk kwasu",
+            "name": "Kwasowy oprysk",
             "description": "<p>Stworzenie posiada gruczoły ślinowe, które wytwarzają żrący kwasowy rozprysk.</p>",
             "actions": {
                 "Acid Spray": {
-                    "name": "Rozprysk kwasu",
+                    "name": "Kwasowy oprysk",
                     "description": "<p>Stworzenie wyrzuca strumień kwaśnej żółci w promieniu 10 stóp.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak ten powoduje stan @Condition[corroding] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Rozprysk kwasu"
+                            "name": "Kwasowy oprysk"
                         }
                     ]
                 }
@@ -196,16 +196,16 @@
             }
         },
         "Flaming Death Burst": {
-            "name": "Płonący wybuch śmierci",
+            "name": "Ognisty wybuch po śmierci",
             "description": "<p>Kiedy @ref[actor.name]{stworzenie} ginie, wybucha gwałtownym płomieniem.</p>",
             "actions": {
                 "Flaming Death Burst": {
-                    "name": "Płonący wybuch śmierci",
+                    "name": "Ognisty wybuch po śmierci",
                     "condition": "Stworzenie staje się martwe.",
                     "description": "<p>Gdy @ref[actor.name]{stworzenie} przechodzi w stan @Condition[dead], wybucha, wyrzucając strumień <strong>ognia</strong>, który atakuje <strong>Refleks</strong> wszystkich pobliskich stworzeń, którym nie udało się oprzeć się temu efektowi, a w przypadku trafienia krytycznego nakłada na nie stan @Condition[burning] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Płonący wybuch śmierci"
+                            "name": "Ognisty wybuch po śmierci"
                         }
                     ]
                 }
@@ -246,15 +246,15 @@
             }
         },
         "Grab": {
-            "name": "Chwyt",
+            "name": "Oplatający chwyt",
             "description": "<p>Stworzenie próbuje chwycić inną istotę swoimi mackami przypominającymi bicze i wycisnąć z niej życie.</p>",
             "actions": {
                 "Grab": {
-                    "name": "Chwyt",
+                    "name": "Oplatający chwyt",
                     "description": "<p>Stworzenie owija swoje pnącze niczym macki wokół celu. Jeśli atak się powiedzie, a cel ma taki sam lub mniejszy <strong>rozmiar</strong>, dostaje stan <strong>@Condition[restrained]</strong>, dopóki stworzenie nie zdecyduje się go uwolnić lub dopóki unieruchomienie nie zostanie w inny sposób przerwane. W ramach tej akcji można unieruchomić tylko jeden cel na raz.</p>",
                     "effects": [
                         {
-                            "name": "Chwyt"
+                            "name": "Oplatający chwyt"
                         }
                     ]
                 }
@@ -298,10 +298,10 @@
             "description": "<p>W jasnym świetle @ref[actor.name]{stworzenie} otrzymuje <strong>2 Zguby</strong> przy każdej akcji.</p><p>Mechanika ta jest realizowana poprzez <strong>efekt aktywny</strong>, który można łatwo włączyć lub wyłączyć w odpowiednim momencie.</p>",
             "effects": [
                 {
-                    "name": "Podatność na światło słoneczne",
-                    "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                    "name": "Wrażliwość na słońce",
+                    "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                     "changes": {
-                        "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
+                        "system.rollBonuses.banes.sunlightWeakness.label": "Wrażliwość na słońce"
                     }
                 }
             ]
@@ -645,8 +645,8 @@
             }
         },
         "Sunlight Weakness": {
-            "name": "Podatność na światło słoneczne",
-            "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>"
+            "name": "Wrażliwość na słońce",
+            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>"
         },
         "Telepathy": {
             "name": "Telepatia",
@@ -715,7 +715,7 @@
         "description": "system.description",
         "effects": {
             "path": "effects",
-            "converter": "embeddedEffectsConverter"
+            "converter": "itemEffectsConverter"
         }
     }
 }

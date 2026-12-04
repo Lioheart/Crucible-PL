@@ -7,6 +7,7 @@
         "Bites": "Ugryzienia",
         "Biological": "Biologiczny",
         "Construct": "Konstrukt",
+        "Miscellaneous": "Różne",
         "Communication": "Komunikacja",
         "Undead": "Nieumarli",
         "Beast": "Bestia",
@@ -74,7 +75,7 @@
             "actions": {
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
-                    "description": "<p>Gdy @ref[actor.name]{stworzenie} znajduje się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym w odległości do 120 stóp. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                    "description": "<p>Gdy @ref[actor.name]{stworzenie} znajduje się w wodzie, może natychmiast przenieść się do dowolnego wolnego miejsca w tym samym zbiorniku wodnym, oddalonego o maksymalnie 120 stóp. Aby wykonać ten @Rule[action.movement]{ruch}, nie musi widzieć miejsca docelowego.</p>"
                 }
             }
         },
@@ -111,7 +112,7 @@
         },
         "Bloodless": {
             "name": "Bezkrwawy",
-            "description": "<p>@ref[actor.name]{Stworzenie} nie ma krwi, ważnych organów ani słabych punktów, które można wykorzystać. Jest odporne na stan @Condition[bleeding], a @Rule[dice.criticalSuccessThreshold]{próg trafienia krytycznego} dla <strong>Uderzeń</strong> wymierzonych w nie zostaje zwiększony o 2.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} nie ma krwi, ważnych organów ani słabych punktów, które można wykorzystać. Jest odporne na stan @Condition[bleeding], a @Rule[dice.criticalSuccessThreshold]{próg trafienia krytycznego} dla @Rule[action.strike]{uderzeń} wymierzonych w nie rośnie o 2.</p>"
         },
         "Bonded Mind": {
             "name": "Połączone umysły",
@@ -155,7 +156,7 @@
                 "Burnout": {
                     "name": "Wypalenie",
                     "condition": "@ref[actor.name]{Konstrukt} jest ranny",
-                    "description": "<p>@ref[actor.name]{Konstrukt} pęka, wyrzucając strumień płomieni i dymu, atakując @Rule[defense.reflex] każdego celu w promieniu i zadając obrażenia <strong>od ognia</strong>. Ci, którzy otrzymają obrażenia od tego ataku, są @Condition[blinded] przez 3 tury.</p>",
+                    "description": "<p>@ref[actor.name]{Konstrukt} pęka, wyrzucając strumień płomieni i dymu. Atakuje @Rule[defense.reflex]{Refleks} każdego celu w promieniu i zadaje obrażenia od <strong>ognia</strong>. Cele, które otrzymają obrażenia, zyskują stan @Condition[blinded] na 3 rundy.</p>",
                     "effects": [
                         {
                             "name": "Wypalenie"
@@ -171,7 +172,7 @@
                 "Explosive Emergence": {
                     "name": "Wybuchowe pojawienie się",
                     "condition": "Podczas kopania.",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wyłania się z ziemi z zaskakującą i nagłą siłą. Akcja ta może zostać aktywowana tylko natychmiast po opuszczeniu przez stworzenie stanu @Condition[burrowing].</p><p>@ref[actor.name]{Stworzenie} wyskakuje, aby <strong>uderzyć</strong> wszystkich wrogów znajdujących się w zasięgu jego broni, wykonując @Rule[action.empowered] atak.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} wyłania się z ziemi z nagłą siłą. Może wykonać tę akcję tylko bezpośrednio po wyjściu ze stanu @Condition[burrowing].</p><p>@ref[actor.name]{Stworzenie} wyskakuje i wykonuje @Rule[action.massive]{potężne} @Rule[action.strike]{uderzenie} przeciw wszystkim wrogom w zasięgu swojej broni.</p>"
                 },
                 "Submerging Withdrawal": {
                     "name": "Podwodne wycofanie",
@@ -185,7 +186,7 @@
             "actions": {
                 "Dropping Strike": {
                     "name": "Uderzenie z góry",
-                    "description": "<p>@ref[actor.name]{Stworzenie} może rzucić się z góry, aby <strong>uderzyć</strong> stworzenie znajdujące się pod nim. Cel ataku otrzymuje @Rule[action.empowered] atak, który w przypadku powodzenia powoduje @Condition[prone] oraz zadaje obrażenia.</p><p>@ref[actor.name]{Stworzenie} może otrzymać obrażenia od upadku w wyniku tego ataku tylko wtedy, gdy nie trafi w cel.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} może zeskoczyć z góry i wykonać @Rule[action.strike]{uderzenie} przeciw istocie poniżej. Cel otrzymuje @Rule[action.empowered]{wzmocniony} atak, który w razie powodzenia zadaje obrażenia i nakłada stan @Condition[prone].</p><p>@ref[actor.name]{Stworzenie} może otrzymać obrażenia od upadku tylko wtedy, gdy nie trafi w cel.</p>",
                     "effects": [
                         {
                             "name": "Uderzenie z góry"
@@ -200,7 +201,7 @@
         },
         "Colossal Form": {
             "name": "Ogromna postać",
-            "description": "<p>@ref[actor.name]{Stworzenie} jest gigantyczne — jego słabe punkty są oddalone od siebie i dobrze chronione, a samo stworzenie jest znacznie bardziej wytrzymałe niż większość innych. @Rule[dice.criticalSuccessThreshold] dla <strong>ataków</strong> wymierzonych przeciwko niemu zostaje zwiększone o 2, a żadna siła, z wyjątkiem tych najpotężniejszych, nie jest w stanie przesunąć go wbrew jego woli.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} jest gigantyczne. Jego słabe punkty są od siebie oddalone i dobrze chronione, a samo stworzenie jest znacznie odporniejsze od większości innych. @Rule[dice.criticalSuccessThreshold]{Próg trafienia krytycznego} dla @Rule[action.strike]{uderzeń} wymierzonych w nie rośnie o 2. Tylko najpotężniejsze siły mogą je przesunąć wbrew jego woli.</p>"
         },
         "Concussive Death Burst": {
             "name": "Ogłuszający wybuch śmierci",
@@ -225,7 +226,7 @@
                 "Corrode Weapon": {
                     "name": "Korodowanie broni",
                     "condition": "Uderzony w walce wręcz bronią wykonaną z metalu.",
-                    "description": "<p>Po uderzeniu bronią białą wykonaną z metalu, śluz próbuje pochłonąć samą broń, potencjalnie ją łamiąc. </p><p>Atak ten jest @Rule[action.harmless], ale jeśli się powiedzie, <strong>Jakość</strong> broni użytej do ataku zostaje obniżona o jeden poziom. W przypadku @Rule[dice.criticalSuccess]{Krytycznego sukcesu} lub jeśli broń jest już <strong>Tandetna</strong>, broń zostaje całkowicie <strong>Zepsuta</strong>. Broń <strong>zaklęta</strong> jest chroniona przed tym efektem.</p>"
+                    "description": "<p>Gdy śluz otrzyma cios metalową bronią do walki wręcz, próbuje ją pochłonąć i może ją uszkodzić.</p><p>To @Rule[action.harmless]{nieszkodliwy} atak. Jeśli się powiedzie, użyta broń zyskuje stan <strong>Zepsuty</strong>. <strong>Zaklęta</strong> broń jest chroniona przed tym efektem.</p>"
                 }
             }
         },
@@ -294,7 +295,7 @@
             "actions": {
                 "Debilitating Tendrils": {
                     "name": "Osłabiające macki",
-                    "description": "<p>Ten atak jest skierowany przeciwko @Rule[defense.fortitude] i naraża stworzenie na działanie neurotoksyny, która może spowodować osłabienie. Ten @Rule[action.weakened] atak zadaje obrażenia typu @Rule[damageType.poison] na @Rule[resource.morale] oraz nakłada na cel stan @Condition[poisoned] na 3 tury.</p><p>W przypadku krytycznego sukcesu nakłada również stan @Condition[paralyzed] na 2 tury.</p>",
+                    "description": "<p>To uderzenie jest wymierzone w @Rule[defense.fortitude]{Wytrwałość} celu i naraża go na działanie obezwładniającej neurotoksyny. Ten @Rule[action.slight]{lekki} atak zadaje obrażenia od @Rule[damageType.poison]{trucizny} w @Rule[resource.morale] i nakłada na cel stan @Condition[poisoned] na 3 tury.</p><p>Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} nakłada też stan @Condition[paralyzed] na 2 tury.</p>",
                     "effects": [
                         {
                             "name": "Osłabiające macki"
@@ -324,7 +325,7 @@
                 },
                 "Regurgitate": {
                     "name": "Zwracanie",
-                    "description": "<p>Wydalasz wszystkie stworzenia przetrzymywane w workach trawiennych. Wracają do przestrzeni wokół ciebie, a wywołane przez worki stany @Condition[restrained] i @Condition[corroding] ustępują.</p>"
+                    "description": "<p>Wydalasz maksymalnie trzy stworzenia przetrzymywane w workach trawiennych. Wracają do przestrzeni wokół ciebie, a wywołane przez worki stany @Condition[restrained] i @Condition[corroding] ustępują.</p>"
                 }
             }
         },
@@ -361,7 +362,7 @@
             "actions": {
                 "Earthmeld": {
                     "name": "Wtopienie w skałę",
-                    "description": "<p>Gdy @ref[actor.name]{stworzenie} styka się z litą skałą, może natychmiast przenieść się do dowolnego wolnego miejsca stykającego się z tą samą formacją skalną, oddalonego o maksymalnie <strong>30 stóp</strong>. Nie musi widzieć miejsca docelowego, aby wykonać ten <strong>Ruch</strong>.</p>"
+                    "description": "<p>Gdy @ref[actor.name]{stworzenie} styka się z litą skałą, może natychmiast przenieść się do dowolnego wolnego miejsca przylegającego do tej samej formacji skalnej, oddalonego o maksymalnie <strong>30 stóp</strong>. Aby wykonać ten @Rule[action.movement]{ruch}, nie musi widzieć miejsca docelowego.</p>"
                 }
             }
         },
@@ -408,6 +409,21 @@
                 }
             }
         },
+        "Enticing Lure": {
+            "name": "Zwodnicze wabienie",
+            "description": "<p>@ref[actor.name]{Stworzenie} za pomocą magii próbuje wzbudzić w innych istotach chęć zbliżenia się do niego. Może posłużyć się pieśnią syreny, wtargnięciem do umysłu lub tajemniczymi ruchami.</p>",
+            "actions": {
+                "Enticing Lure": {
+                    "name": "Zwodnicze wabienie",
+                    "description": "<p>@ref[actor.name]{Stworzenie} próbuje magicznie zwabić cel, który jest w stanie wyczuć. Wykonuje test @Rule[skill.performance]{Występów} przeciw @Rule[defense.willpower]{Woli} celu. Przy @Rule[dice.success]{sukcesie} cel musi na początku swojej następnej tury ruszyć w stronę @ref[actor.name]{stworzenia}, wydając na to 2 @Rule[resource.action]{Akcje}. Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} musi wydać 4 @Rule[resource.action]{Akcje}.</p>",
+                    "effects": [
+                        {
+                            "name": "Wymuszony ruch"
+                        }
+                    ]
+                }
+            }
+        },
         "Entropic Death Burst": {
             "name": "Entropiczny wybuch śmierci",
             "description": "<p>Kiedy @ref[actor.name]{stworzenie} umiera, eksploduje, uwalniając gwałtowną falę energii pustki.</p>",
@@ -431,6 +447,16 @@
         "False Appearance": {
             "name": "Fałszywy wygląd",
             "description": "<p>@ref[actor.name]{Stworzenie} jest nie do odróżnienia od innych obiektów lub materiałów, gdy pozostaje nieruchome.</p>"
+        },
+        "False Form": {
+            "name": "Fałszywa postać",
+            "description": "<p>@ref[actor.name]{Stworzenie} może zmienić postać, by wyglądać jak istota innego rodzaju. Zakres przemiany zależy od stworzenia, ale przybrana postać musi mieć taki sam rozmiar jak ono.</p>",
+            "actions": {
+                "Reveal Form": {
+                    "name": "Ujawnienie postaci",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zrzuca zwodnicze przebranie i wraca do swojej prawdziwej postaci.</p>"
+                }
+            }
         },
         "Field Repairs": {
             "name": "Naprawy terenowe",
@@ -610,6 +636,10 @@
             "name": "Żyjący głaz",
             "description": "<p>@ref[actor.name]{Stworzenie} czerpie moc z ziemi poprzez swoją masę fizyczną, a nie umysł. Jej wykorzystanie runy <strong>Runy Ziemi</strong> zależy od @Rule[ability.toughness]{Wytrzymałości}, a nie od @Rule[ability.wisdom]{Mądrości}.</p>"
         },
+        "Living Weapon": {
+            "name": "Żywa broń",
+            "description": "<p>Ciało @ref[actor.name]{stworzenia} jest bronią. Stworzenie nie może używać akcji @Action[default throwWeapon]. Gdy ma na wyposażeniu wyłącznie broń i nie nosi pancerza, dodaje wartość swojej @Rule[ability.toughness]{Wytrzymałości} do @Rule[defense.parry]{parowania}.</p>"
+        },
         "Loyal Protector": {
             "name": "Wierny obrońca",
             "description": "<p>@ref[actor.name]{Towarzysz} jest niezwykle lojalny wobec swojego pana i natychmiast po wezwaniu podejdzie do niego, zapewniając mu wsparcie obronne.</p>",
@@ -660,7 +690,7 @@
             "actions": {
                 "Natural Invisibility": {
                     "name": "Naturalna niewidzialność",
-                    "description": "<p>Zyskujesz stan @Condition[invisible] i nie można cię wykryć za pomocą zmysłu wzroku. Nie można cię bezpośrednio wybrać jako cel żadnej akcji. Efekt ten trwa przez 10 minut lub do momentu wykonania dowolnej akcji innej niż <strong>Ruch</strong>.</p>",
+                    "description": "<p>Zyskujesz stan @Condition[invisible] i nie można cię wykryć wzrokiem. Żadna akcja nie może obrać cię za bezpośredni cel. Efekt trwa 10 minut lub do chwili, gdy wykonasz akcję inną niż @Rule[action.movement]{ruch}.</p>",
                     "effects": [
                         {
                             "name": "Naturalna niewidzialność"
@@ -675,7 +705,7 @@
             "actions": {
                 "Necrotic Bite": {
                     "name": "Nekrotyczne ugryzienie",
-                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje zaraźliwym ugryzieniem, które jest @Rule[action.empowered] i zadaje obrażenia od <strong>zepsucia</strong>.</p><p>W przypadku @Rule[dice.criticalSuccess]{Krytycznego sukcesu} atak powoduje stan @Condition[decaying] na <strong>3 tury</strong>.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} zadaje zaraźliwe ugryzienie. Ten @Rule[action.massive]{potężny} atak zadaje obrażenia od @Rule[damageType.corruption]{zepsucia}.</p><p>Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} atak nakłada stan @Condition[decaying] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Nekrotyczne ugryzienie"
@@ -737,6 +767,30 @@
             "name": "Stadny łowca",
             "description": "<p>Ta istota poluje w stadzie, polegając na swoich sojusznikach, którzy flankują i nękają cel, aby narazić go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
         },
+        "Petrifying Cloud": {
+            "name": "Petryfikujący obłok",
+            "description": "<p>@ref[actor.name]{Stworzenie} może wydzielić z paszczy obłok gazu zamieniającego w kamień.</p>",
+            "actions": {
+                "Petrifying Cloud": {
+                    "name": "Petryfikujący obłok",
+                    "description": "<p>@ref[actor.name]{Stworzenie} otwiera paszczę i wypuszcza gęsty obłok gazu zamieniającego w kamień. Ma on kształt <strong>wybuchu</strong> o rozmiarze 6 stóp i utrzymuje się przez <strong>6 rund</strong>.</p><p>Gdy stworzenie po raz pierwszy wejdzie w obłok lub rozpocznie w nim turę, jego @Rule[defense.fortitude]{Wytrwałość} zostaje zaatakowana. Przy @Rule[dice.failure]{porażce} nic się nie dzieje. Przy @Rule[dice.success]{sukcesie} petryfikacja przechodzi do następnego etapu:</p><p><strong>Etap 1:</strong> Stworzenie zyskuje stan @Condition[slowed] na <strong>6 rund</strong>.</p><p><strong>Etap 2:</strong> Stworzenie zyskuje stany @Condition[slowed] i @Condition[staggered] na <strong>6 rund</strong>.</p><p><strong>Etap 3:</strong> Stworzenie zyskuje stany @Condition[slowed] i @Condition[stunned] na <strong>6 rund</strong>.</p><p><strong>Etap 4:</strong> Stworzenie zamienia się w kamień i zyskuje stan @Condition[paralyzed] <strong>na czas nieokreślony</strong>.</p><p>Jeśli którykolwiek z etapów wygaśnie, zanim petryfikacja przejdzie do kolejnego, stworzenie w pełni odzyskuje pierwotną postać.</p>",
+                    "effects": [
+                        {
+                            "name": "Petryfikujący obłok"
+                        }
+                    ],
+                    "regionBehavior": {
+                        "name": "Petryfikujący obłok",
+                        "system": {
+                            "action": {
+                                "name": "Petryfikujący obłok",
+                                "description": "<p>Gdy stworzenie po raz pierwszy wejdzie w obłok lub rozpocznie w nim turę, jego @Rule[defense.fortitude]{Wytrwałość} zostaje zaatakowana. Przy @Rule[dice.failure]{porażce} nic się nie dzieje. Przy @Rule[dice.success]{sukcesie} petryfikacja przechodzi do następnego etapu:</p><p><strong>Etap 1:</strong> Stworzenie zyskuje stan @Condition[slowed] na <strong>6 rund</strong>.</p><p><strong>Etap 2:</strong> Stworzenie zyskuje stany @Condition[slowed] i @Condition[staggered] na <strong>6 rund</strong>.</p><p><strong>Etap 3:</strong> Stworzenie zyskuje stany @Condition[slowed] i @Condition[stunned] na <strong>6 rund</strong>.</p><p><strong>Etap 4:</strong> Stworzenie zamienia się w kamień i zyskuje stan @Condition[paralyzed] <strong>na czas nieokreślony</strong>.</p><p>Jeśli którykolwiek z etapów wygaśnie, zanim petryfikacja przejdzie do kolejnego, stworzenie w pełni odzyskuje pierwotną postać.</p>"
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "Polybrachial": {
             "name": "Wieloramienny",
             "description": "<p>@ref[actor.name]{Stworzenie} posiada wiele ramion, których może używać do wykonywania różnych akcji. Niezależnie od tego, jakie przedmioty ma na sobie, zawsze uznaje się, że ma dwie wolne ręce do rzucania zaklęć lub interakcji.</p>"
@@ -747,7 +801,7 @@
             "actions": {
                 "Pouncing Strike": {
                     "name": "Atak z wyskoku",
-                    "description": "<p>Atak ten może zostać wykonany po wykonaniu <strong>Ruchu</strong>, który zbliża @ref[actor.name]{stworzenie} o co najmniej 10 stóp do celu. Jeśli stworzenie znajdowało się nad celem, atak ten zyskuje @Rule[dice.boon]{+1 Korzyść} za każde 10 stóp spadku wysokości podczas tego ruchu.</p><p>Jeśli atak ten jest @Rule[dice.criticalSuccess]{Trafieniem krytycznym}, cel ataku natychmiast zostaje @Condition[prone].</p>",
+                    "description": "<p>Można wykonać ten atak po akcji @Action[default move], która zbliżyła @ref[actor.name]{stworzenie} do celu o co najmniej 10 stóp. Jeśli stworzenie było nad celem, atak zyskuje @Rule[dice.boon]{+1 Korzyść} za każde 10 stóp obniżenia wysokości podczas tego ruchu.</p><p>Przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} cel natychmiast zyskuje stan @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Atak z wyskoku"
@@ -801,7 +855,7 @@
             "actions": {
                 "Repugnant Pustules": {
                     "name": "Odrażające czyraki",
-                    "description": "<p>Kiedy @ref[actor.name]{stworzenie} zostanie trafione przez <strong>uderzenie</strong>, może częściowo pęknąć, uwalniając strumień obrzydliwego płynu, który zadaje obrażenia od <strong>Zepsucia</strong>. Akcja ta jest skalowana w zależności od @Rule[ability.toughness]{Wytrzymałości} i atakuje @Rule[defense.reflex] każdej istoty w promieniu 3 stóp.</p><p>W przypadku @Rule[dice.criticalSuccess]{Krytycznego sukcesu} dotknięty cel staje się tymczasowo @Condition[diseased] na <strong>3 rundy</strong>.</p>",
+                    "description": "<p>Gdy @ref[actor.name]{stworzenie} otrzyma @Rule[action.strike]{uderzenie}, może częściowo pęknąć i rozprysnąć odrażający płyn, zadając @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.corruption]{zepsucia}. Akcja skaluje się z @Rule[ability.toughness]{Wytrzymałością} stworzenia i atakuje @Rule[defense.reflex]{Refleks} każdej istoty w promieniu 3 stóp.</p><p>Przy @Rule[dice.criticalSuccess]{krytycznym sukcesie} trafiony cel zyskuje stan @Condition[diseased] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
                             "name": "Odrażające czyraki"
@@ -812,7 +866,13 @@
         },
         "Restless Dead": {
             "name": "Niespokojni umarli",
-            "description": "<p>Życie @ref[actor.name]{stworzenia} jest podtrzymywane przez magię nekromantyczną lub siły z innego świata. Kiedy można by uznać, że jest @Condition[dead], jest ono zamiast tego @Condition[incapacitated].</p><p>Po zakończeniu walki @ref[actor.name]{stworzenie} może rozpocząć akcję Odzyskiwania, odzyskując przytomność po zakończeniu regeneracji. Odzyskaniu w ten sposób można zapobiec w jeden z następujących sposobów:</p><ul><li><p>Stworzenie zostało obezwładnione przez rodzaj obrażeń, na które jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które spowodowały jego powstanie jako nieumarłego, zostały zakłócone, zneutralizowane lub w inny sposób rozproszone.</p></li><li><p>Ciało stworzenia zostało zniszczone w takim stopniu, że nie może ono dłużej utrzymać swojej fizycznej formy.</p></li></ul>"
+            "description": "<p>Istnienie @ref[actor.name]{stworzenia} podtrzymuje magia nekromantyczna lub siły z innego świata. Jeśli @ref[actor.name]{stworzenie} ma stan @Condition[dead] i nie zostało całkowicie zniszczone, mistrz gry może pozwolić mu wykonać akcję Powstanie z martwych, nawet w trakcie tej samej walki. Stworzenie wraca z połową maksymalnego @Rule[resource.health]{Zdrowia} i @Rule[resource.morale], bez @Rule[resource.action]{Akcji}, @Rule[resource.focus]{Skupienia} i @Rule[resource.heroism]{Heroizmu}. Może działać dopiero od swojej następnej tury.</p><p>@ref[actor.name]{Stworzenie} nie może wykonać akcji Powstanie z martwych, jeśli zachodzi choć jedna z poniższych okoliczności:</p><ul><li><p>Pokonano je obrażeniami typu, na który jest <strong>podatne</strong>.</p></li><li><p>Siły magiczne, które uczyniły je nieumarłym, zostały zakłócone, skontrowane lub w inny sposób rozproszone.</p></li><li><p>Jego ciało zostało zniszczone do tego stopnia, że nie może utrzymać fizycznej postaci.</p></li></ul>",
+            "actions": {
+                "Rise Again": {
+                    "name": "Powstanie z martwych",
+                    "description": "<p>Siły podtrzymujące twoje istnienie scalają twoje ciało. Powstajesz z martwych z połową maksymalnego @Rule[resource.health]{Zdrowia} i @Rule[resource.morale]. Wracasz bez @Rule[resource.action]{Akcji}, @Rule[resource.focus]{Skupienia} i @Rule[resource.heroism]{Heroizmu}.</p>"
+                }
+            }
         },
         "Restraining Chomp": {
             "name": "Zaciśnięcie",
@@ -836,7 +896,7 @@
                 "Sacrifice Self": {
                     "name": "Poświęcenie siebie",
                     "condition": "Pobliskiego sojusznika atakuje wróg.",
-                    "description": "<p>@ref[actor.name]{Stworzenie} reaguje, wykonując <strong>Ruch</strong> o długości równej @Rule[movement.stride]{Biegu}, aby stanąć między pobliskim sojusznikiem a źródłem zagrożenia, które jest w stanie dostrzec.</p><p>@ref[actor.name]{Stworzenie} staje się @Condition[dead], ginąc w wyniku swojego poświęcenia, ale wywołująca to działanie akcja nie powoduje żadnych skutków dla pierwotnego celu.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} reaguje, wykonując @Rule[action.movement]{ruch} do wartości swojego @Rule[movement.stride]{Biegu}, by stanąć między pobliskim sojusznikiem a dostrzegalnym źródłem zagrożenia.</p><p>@ref[actor.name]{Stworzenie} ginie w wyniku poświęcenia i zyskuje stan @Condition[dead]. Akcja, na którą zareagowało, nie wywiera żadnych skutków na pierwotny cel.</p>",
                     "effects": [
                         {
                             "name": "Poświęcenie siebie"
@@ -851,7 +911,7 @@
             "actions": {
                 "Self-Repair": {
                     "name": "Samonaprawa",
-                    "description": "<p>Konstrukt odzyskuje swoją wartość @Rule[ability.toughness]{Wytrzymałości} w postaci @Rule[resource.health]{Zdrowia} i natychmiast kończy jeden wybrany przez siebie stan, który obecnie na niego oddziałuje.</p>"
+                    "description": "<p>Konstrukt wykonuje test @Rule[skill.athletics]{Atletyki} przeciw własnemu @Rule[defense.wounds]{progowi leczenia}. Jeśli test się powiedzie, odzyskuje tyle punktów @Rule[resource.health]{Zdrowia}, ile wynosi jego @Rule[ability.toughness]{Wytrzymałość} powiększona o nadwyżkę z testu. Konstrukt kończy też działający na niego efekt zadający największe obrażenia rozłożone w czasie.</p>"
                 }
             }
         },
@@ -871,7 +931,7 @@
             "actions": {
                 "Shadow Gait": {
                     "name": "Widmowy chód",
-                    "description": "<p>W słabym świetle lub ciemności @ref[actor.name] może wtopić się w cień i zniknąć z pola widzenia. Może się <strong>Poruszyć</strong> i pojawić się ponownie w innym miejscu, również słabo oświetlonym lub zaciemnionym. Jest to ruch typu <strong>Przemieszczenie</strong>, który nie powoduje wycofania się z walki.</p>"
+                    "description": "<p>W słabym świetle lub ciemności @ref[actor.name] może wtopić się w cień i zniknąć z pola widzenia. Może się @Rule[action.movement]{poruszyć} i pojawić w innym miejscu w słabym świetle lub ciemności. Jest to <strong>przemieszczenie</strong>, które nie wywołuje skutków wycofania się z walki.</p>"
                 }
             }
         },
@@ -932,11 +992,11 @@
         },
         "Sunlight Weakness": {
             "name": "Podatność na światło słoneczne",
-            "description": "<p>W świetle słonecznym @ref[actor.name]{stworzenie} otrzymuje @Rule[dice.bane]{+2 Zguby} do wszystkich akcji. </p><p>Ta mechanika jest obsługiwana przez <strong>Aktywny efekt</strong>, który można łatwo przełączać w odpowiednich okolicznościach.</p>",
+            "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
             "effects": [
                 {
                     "name": "Podatność na światło słoneczne",
-                    "description": "<p>Istota ta ponosi kary za wszystkie działania, gdy jest wystawiona na działanie promieni słonecznych.</p>",
+                    "description": "<p>Stworzenie otrzymuje Zguby do wszystkich akcji, gdy jest wystawione na działanie światła słonecznego.</p>",
                     "changes": {
                         "system.rollBonuses.banes.sunlightWeakness.label": "Podatność na światło słoneczne"
                     }
@@ -961,7 +1021,7 @@
                 },
                 "Regurgitate": {
                     "name": "Zwracanie",
-                    "description": "<p>Wypluwasz wszystkie połknięte stworzenia. Wracają do przestrzeni wokół ciebie, a wywołane przez twoją gardziel stany @Condition[blinded] i @Condition[restrained] ustępują.</p>"
+                    "description": "<p>Wypluwasz jedno z połkniętych stworzeń. Wraca ono do przestrzeni wokół ciebie, a wywołane przez twoją gardziel stany @Condition[blinded] i @Condition[restrained] ustępują.</p>"
                 }
             }
         },
@@ -975,7 +1035,7 @@
             "actions": {
                 "Swooping Strike": {
                     "name": "Atak z powietrza",
-                    "description": "<p>Atak ten może zostać wykonany po wykonaniu <strong>Ruchu</strong>, który spowodował spadek o co najmniej 10 stóp w kierunku celu. Atak zyskuje @Rule[dice.boon]{+1 Korzyść} za każde 10 stóp spadku wysokości podczas tego ruchu.</p><p>Jeśli atak ten jest @Rule[dice.criticalSuccess]{Trafieniem krytycznym}, cel ataku zostaje natychmiast @Condition[prone].</p>",
+                    "description": "<p>Można wykonać ten atak po akcji @Action[default move], podczas której nastąpiło obniżenie wysokości o co najmniej 10 stóp w kierunku celu. Atak zyskuje @Rule[dice.boon]{+1 Korzyść} za każde 10 stóp obniżenia wysokości podczas tego ruchu.</p><p>Przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} cel natychmiast zyskuje stan @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Atak z powietrza"
@@ -1005,13 +1065,22 @@
             "actions": {
                 "Terrifying Presence": {
                     "name": "Przerażająca obecność",
-                    "condition": "Wróg przemieszcza się w promieniu 20 stóp.",
-                    "description": "<p>Gdy przeciwnik zbliży się na odległość 20 stóp od @ref[actor.name]{stworzenia}, zostaje on narażony na działanie przerażającej obecności, która atakuje jego @Rule[defense.willpower]{Wolę} i w razie powodzenia nakłada na niego stan @Condition[frightened].</p>",
+                    "condition": "Przerażająca obecność stworzenia nie jest obecnie aktywna.",
+                    "description": "<p>@ref[actor.name]{Stworzenie} roztacza wokół siebie aurę grozy. Przez następne <strong>6 rund</strong> atakuje @Rule[defense.willpower]{Wolę} każdego wroga znajdującego się w odległości do <strong>20 stóp</strong> od @ref[actor.name]{stworzenia} lub wchodzącego w ten obszar. Przy @Rule[dice.success]{sukcesie} atak zadaje obrażenia @Rule[damageType.psychic]{psychiczne} w @Rule[resource.morale] celu i nakłada na niego stan @Condition[frightened] do początku jego następnej tury.</p>",
                     "effects": [
                         {
                             "name": "Przerażająca obecność"
                         }
-                    ]
+                    ],
+                    "regionBehavior": {
+                        "name": "Przerażająca obecność",
+                        "system": {
+                            "action": {
+                                "name": "Przerażająca obecność",
+                                "description": "<p>Gdy wróg znajdzie się w odległości do <strong>20 stóp</strong> od @ref[actor.name]{stworzenia}, jego @Rule[defense.willpower]{Wola} zostaje zaatakowana. Przy @Rule[dice.success]{sukcesie} atak zadaje obrażenia @Rule[damageType.psychic]{psychiczne} w @Rule[resource.morale] celu i nakłada na niego stan @Condition[frightened] do początku jego następnej tury.</p>"
+                            }
+                        }
+                    }
                 }
             }
         },
@@ -1067,7 +1136,7 @@
             "actions": {
                 "Tusk Charge": {
                     "name": "Szarża kłami",
-                    "description": "<p>Wykonaj Szarżę w linii prostej na odległość równą wartości @Rule[movement.stride] i zadaj <strong>Uderzenie</strong> pierwszej napotkanej istocie. Jeśli się powiedzie, cel otrzymuje stan @Condition[prone].</p>",
+                    "description": "<p>Szarżujesz w linii prostej na odległość do wartości swojego @Rule[movement.stride]{Biegu} i wykonujesz @Rule[action.strike]{uderzenie} przeciw pierwszej napotkanej istocie. Przy sukcesie cel zyskuje stan @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Szarża kłami"
@@ -1077,15 +1146,15 @@
             }
         },
         "Venomous Bite": {
-            "name": "Jadowite ugryzienie",
+            "name": "Jadowite ukąszenie",
             "description": "<p>@ref[actor.name]{Stworzenie} wstrzykuje toksynę poprzez ugryzienie.</p>",
             "actions": {
                 "Venomous Bite": {
-                    "name": "Jadowite ugryzienie",
+                    "name": "Jadowite ukąszenie",
                     "description": "<p>@ref[actor.name]{Stworzenie} atakuje, wstrzykując toksynę, która w przypadku powodzenia powoduje stan @Condition[poisoned] przez <strong>6 tur</strong>.</p>",
                     "effects": [
                         {
-                            "name": "Jadowite ugryzienie"
+                            "name": "Jadowite ukąszenie"
                         }
                     ]
                 }
@@ -1129,7 +1198,7 @@
         },
         "effects": {
             "path": "effects",
-            "converter": "embeddedEffectsConverter"
+            "converter": "itemEffectsConverter"
         }
     }
 }

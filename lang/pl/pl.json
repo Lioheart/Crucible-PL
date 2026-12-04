@@ -46,6 +46,13 @@
       "RemoveFavorite": "Usuń z ulubionych"
     },
     "DEFAULT_ACTIONS": {
+      "BypassLock": {
+        "Description": "Próbujesz obejść zamek. Możesz go sforsować testem @Rule[skill.athletics]{Atletyki}. Jeśli masz wyposażone @UUID[Compendium.crucible.equipment.Item.lockpicks0000000], możesz otworzyć go wytrychem, wykonując test @Rule[skill.stealth]{Skradania}. Wyposażenie @UUID[Compendium.crucible.equipment.Item.crowbar000000000]{łomu} sprawia, że forsowanie zamka jest intuicyjne. Wyposażony łom lub zestaw wytrychów ułatwia próbę stosownie do swojej jakości i zaklęć.",
+        "Force": "Sforsuj zamek",
+        "Mechanism": "Obejdź mechanizm",
+        "Name": "Obejście zamka",
+        "Pick": "Otwórz wytrychem"
+      },
       "Cast": {
         "Description": "Spleć magiczną moc, aby stworzyć zaklęcie.",
         "Name": "Rzucenie zaklęcia"
@@ -67,7 +74,7 @@
         "Name": "Ucieczka"
       },
       "Fall": {
-        "Description": "Spadasz na powierzchnię znajdującą się pod tobą. Upadki z wysokości od 11 do 30 stóp wymagają rzutu na Refleks i zadają obrażenia obuchowe. Upadki z wysokości powyżej 30 stóp stanowią ciężkie zagrożenie wymagające rzutu na Wytrwałość. Jeśli rzut nie powiedzie się, postać staje się przewrócona.",
+        "Description": "Spadasz na powierzchnię poniżej. Upadek z wysokości 11–30 stóp jest zagrożeniem wymierzonym w Refleks i zadaje obrażenia obuchowe w Zdrowiu. Upadek z wysokości powyżej 30 stóp jest ciężkim zagrożeniem wymierzonym w Wytrwałość. Jeśli stworzenie nie odeprze zagrożenia, zyskuje stan Przewrócony.",
         "Name": "Upadek",
         "NameDistance": "Upadek ({distance} stóp)"
       },
@@ -102,7 +109,7 @@
         "Name": "Przeładowanie broni"
       },
       "Rest": {
-        "Description": "Poświęć dziesięć godzin na pełen odpoczynek, wliczając czas na jedzenie, sen, opatrywanie ran i odzyskiwanie zasobów.",
+        "Description": "Odpoczywasz przez 10 godzin. Masz czas zjeść, przespać się, opatrzyć rany i odzyskać zasoby. Zyskujesz wszystkie korzyści akcji <strong>Odzyskiwanie</strong>. Zmniejszasz liczbę <strong>Ran</strong> o swój <strong>poziom</strong> powiększony o <strong>Wytrzymałość</strong>, a wartość <strong>Obłędu</strong> o swój <strong>poziom</strong> powiększony o <strong>Prezencję</strong>. Kończą się też efekty tymczasowe o dłuższym czasie trwania.",
         "Name": "Odpoczynek"
       },
       "Search": {
@@ -323,8 +330,10 @@
       "DisarmTooltip": "Jeśli akcja się powiedzie, spowoduje to upuszczenie broni przez cel.",
       "DualWield": "Walka dwoma broniami",
       "DualWieldTooltip": "Aby wykonać tę akcję, należy posługiwać się dwiema oddzielnymi broniami lub być całkowicie nieuzbrojonym.",
+      "Elusive": "Nieuchwytny",
+      "ElusiveTooltip": "Na tę akcję nie można odpowiedzieć reakcją obejmującą uderzenie.",
       "Empowered": "Wzmocniony",
-      "EmpoweredTooltip": "Ta akcja jest potężna i zadaje dodatkowe obrażenia, zapewniając +6 do obrażeń w przypadku sukcesu.",
+      "EmpoweredTooltip": "Ta akcja zapewnia premię +3 do obrażeń w razie sukcesu.",
       "Finesse": "Finezyjne",
       "FinesseTooltip": "Wykonanie tej akcji wymaga pewnej zręczności. Musisz dzierżyć broń, której skuteczność zależy od Zręczności.",
       "Flanking": "Flankowanie",
@@ -335,14 +344,22 @@
       "HarmlessTooltip": "Ta akcja nie wywiera bezpośrednio szkodliwego wpływu, jej mnożnik obrażeń wynosi zero.",
       "Healing": "Uzdrawianie",
       "HealingTooltip": "Ta akcja zapewnia regenerację poprzez sprawdzenie progu Ran sojusznika.",
+      "Heavy": "Ciężki",
+      "HeavyTooltip": "Ta akcja wymaga użycia broni ciężkiej.",
       "IconicSpell": "Zaklęcie ikoniczne",
       "IconicSpellTooltip": "Ta akcja jest zaklęciem ikoniczym, którego naukę zdobywa się poprzez opanowanie jego składników.",
+      "Involuntary": "Mimowolny",
+      "InvoluntaryTooltip": "Ta akcja zachodzi niezależnie od woli stworzenia, nawet gdy jest ono Obezwładnione.",
+      "Irreversible": "Nieodwracalny",
+      "IrreversibleTooltip": "Po zatwierdzeniu tej akcji nie można jej cofnąć, więc mistrz gry musi zatwierdzić ją ręcznie.",
       "Keen": "Ostra",
       "KeenTooltip": "Ta akcja jest precyzyjna, obniża próg trafienia krytycznego o 2 i zwiększa prawdopodobieństwo zadania trafienia krytycznego.",
       "MainHand": "Główna ręka",
       "MainHandTooltip": "Ta akcja wykorzystuje broń w ręce głównej do wykonania ataku.",
       "Maintained": "Podtrzymywany",
       "MaintainedTooltip": "Ta akcja może być utrzymana, co powoduje poniesienie jej kosztu skupienia na początku twoich tur.",
+      "Massive": "Potężny",
+      "MassiveTooltip": "Ta akcja zapewnia premię +6 do obrażeń.",
       "Mechanical": "Mechaniczna",
       "MechanicalTooltip": "Ta akcja wymaga użycia broni mechanicznej.",
       "Melee": "Walka wręcz",
@@ -379,6 +396,8 @@
       "PartyTooltip": "Ta akcja wymaga przynależności do aktywnej drużyny.",
       "Projectile": "Miotana",
       "ProjectileTooltip": "Ta akcja wymaga użycia broni miotającej.",
+      "QualityDuration": "Czas trwania zależny od jakości",
+      "QualityDurationTooltip": "Czas trwania efektów tej akcji zależy od jakości przedmiotu.",
       "Rallying": "Mobilizacja",
       "RallyingTooltip": "Ta akcja zapewnia przywrócenie poprzez sprawdzenie progu Obłędu sojusznika.",
       "Ranged": "Dystansowy",
@@ -395,6 +414,8 @@
       "ShieldTooltip": "Wykonanie tej akcji wymaga użycia tarczy.",
       "Skill": "Umiejętność",
       "SkillTooltip": "Ta akcja wymaga wykonania celowego lub przeciwstawnego testu umiejętności.",
+      "Slight": "Lekki",
+      "SlightTooltip": "Ta akcja zadaje lekki cios z modyfikatorem −6 do obrażeń.",
       "Spell": "Zaklęcie",
       "SpellTooltip": "Ta akcja wymaga znajomości używania magii.",
       "Strike": "Uderzenie",
@@ -417,7 +438,7 @@
       "Vocal": "Wokalny",
       "VocalTooltip": "Ta akcja wymaga od użytkownika mówienia lub wydawania dźwięków.",
       "Weakened": "Osłabiony",
-      "WeakenedTooltip": "Ta akcja jest słabsza od normalnych ataków i ma premię -6 do obrażeń."
+      "WeakenedTooltip": "Ta akcja jest słabsza od zwykłego ataku i ma modyfikator −3 do obrażeń."
     },
     "TAG_CATEGORIES": {
       "Attack": "Atak",
@@ -477,17 +498,21 @@
       },
       "CannotAffordMove": "{name} nie ma wystarczającej ilości akcji, aby pokonać tę odległość, która wymaga {cost}A!",
       "CannotConfirmTarget": "Nie można {change} akcji {action}, gdy akcja, na którą odpowiada, ma stan: {state}.",
-      "CannotSpendAction":"{name} nie może wykonać akcji, ponieważ jest Obezwładniony!",
+      "CannotReact": "Nie możesz wykonać akcji {action} w reakcji na {target}.",
+      "CannotReverse": "Akcja {action} jest nieodwracalna. Po zatwierdzeniu nie można jej cofnąć.",
+      "CannotSpendAction": "{name} nie może wykonać akcji, ponieważ jest Obezwładniony!",
       "CannotSpendFocus": "{name} nie może wydawać punktów skupienia, ponieważ obecnie ma status {status}!",
       "CannotTargetSelf": "Nie możesz użyć tej akcji przeciwko sobie!",
       "CannotThrow": "Nie możesz rzucać tą bronią.",
       "CannotUse": "{name} nie spełnia warunków wstępnych wymaganych do wykonania {action}.",
       "CannotUseReason": "{name} nie spełnia warunków koniecznych do skorzystania z {action}: {reason}",
       "CannotUseTagGeneric": "z tagiem {tag}",
+      "CyclicEffects": "Akcja {action} nie może tworzyć efektów zależnych od siebie w pętli.",
       "DirectMovementOnly": "Ta akcja wymaga bezpośredniej ścieżki ruchu bez punktów pośrednich.",
       "CannotHideEngaged": "Nie możesz się ukryć, gdy jesteś związany walką z wrogiem.",
       "GemConjuredFlameShoddy": "Klejnot przywołanego płomienia marnej jakości nie przywołuje żadnego żywiołaka.",
       "HideObservers": "Dodatkowi obserwatorzy",
+      "Incapacitated": "{name} nie może działać w stanie Obezwładniony.",
       "IncorrectTargets": "Możesz wyznaczyć maksymalnie {number} celów {type} dla {action}!",
       "InteractRange": "Jesteś zbyt daleko, aby wejść w interakcję z tym obiektem.",
       "InvalidTarget": "Musisz wyznaczyć co najmniej jeden cel {type} dla {action}!",
@@ -502,16 +527,23 @@
       "MissingSummonEffect": "Aby śledzić tymczasowe przywołanie utworzone przez akcję „{action}”, należy zdefiniować dane ActiveEffect",
       "MovementTooFar": "Planowana trasa ruchu przekracza maksymalny zasięg dozwolony w ramach tej akcji.",
       "MovementTooShort": "Zaplanowana trasa ruchu nie spełnia minimalnych wymagań dotyczących zasięgu dla tej akcji.",
+      "MustBeGrappling": "Akcję {action} możesz wykonać tylko wtedy, gdy trzymasz stworzenie w chwycie.",
       "MustFollowMainhandStrike": "Akcję {action} możesz wykonać dopiero po wykonaniu podstawowej akcji Uderzenia bronią w ręce głównej.",
       "MustFollowMeleeDefense": "Akcję {action} możesz wykonać dopiero po obronie ataku wręcz za pomocą {defense}.",
       "MustFollowMeleeKill": "Akcję {action} możesz wykonać dopiero po obezwładnieniu wroga atakiem wręcz.",
+      "MustFollowMove": "Akcję {action} możesz wykonać tylko bezpośrednio po akcji Ruch.",
       "MustFollowRanged": "Akcję {action} można wykonać wyłącznie po ataku bronią dystansową.",
       "MustFollowRest": "Akcję {action} można wykonać wyłącznie bezpośrednio po odpoczynku.",
       "MustFollowStrike": "Akcję {action} można wykonać dopiero po wykonaniu podstawowej akcji Uderzenia",
       "MustJoinParty": "Akcję {action} możesz wykonać tylko jako członek drużyny.",
+      "MustReactAttack": "Akcję {action} możesz wykonać tylko w reakcji na atak.",
+      "MustReactDefense": "Akcję {action} możesz wykonać tylko w reakcji na atak wymierzony w twoją obronę {defense}.",
+      "MustReactMelee": "Akcję {action} możesz wykonać tylko w reakcji na atak wręcz.",
+      "MustReactResult": "Akcję {action} możesz wykonać tylko w reakcji na atak z wynikiem {results}.",
       "MustReactHit": "Akcję {action} można wykonać wyłącznie w odpowiedzi na atak, który trafił lub zadał draśnięcie.",
       "MustReactSingleTarget": "Akcję {action} można wykonać wyłącznie w odpowiedzi na akcję, która miała tylko jeden cel.",
       "MustReactStrike": "Akcję {action} można wykonać wyłącznie w odpowiedzi na atak bronią.",
+      "MustReactTargeted": "Akcję {action} możesz wykonać tylko w reakcji na atak wymierzony w ciebie.",
       "MustReload": "Aby wykonać tę akcję, musisz przeładować broń.",
       "MustScaleDex": "Każda broń używana w tej akcji musi być skalowana na podstawie zręczności.",
       "MustScaleStrength": "Każda broń używana w tej akcji musi być skalowana na podstawie siły.",
@@ -540,6 +572,7 @@
       "RequiresRanged": "Aby wykonać tę akcję, musisz mieć wyposażoną broń dystansową.",
       "RequiresRune": "Musisz znać runę wymaganą dla tej akcji.",
       "RequiresSlashingMelee": "{action} wymaga broni do walki wręcz, która zadaje obrażenia cięte.",
+      "RequiresStatus": "Akcja {action} wymaga stworzenia w stanie {status}.",
       "RequiresTalisman": "{action} wymaga użycia broni typu Talisman.",
       "RequiresTwoHanded": "Aby wykonać tę akcję, musisz mieć wyposażoną broń dwuręczną.",
       "RequireTemplate": "Musisz umieścić szablon pomiarowy, aby wskazać obszar działania {action}.",
@@ -547,6 +580,7 @@
       "Restrained": "Nie możesz się ruszać, gdy jesteś Unieruchomiony!",
       "Silenced": "Nie możesz użyć tej akcji, gdy jesteś Wyciszony.",
       "TargetTooLarge": "Cel „{target}” jest zbyt duży dla {action}.",
+      "TargetTooSmall": "Cel „{target}” jest za mały, aby wykonać wobec niego akcję {action}.",
       "UnimplementedTarget": "Automatyzacja dla typu celu {type} dla akcji {name} nie jest jeszcze obsługiwana, należy ręcznie wybrać odpowiednie tokeny.",
       "WeaponDropped": "Twoja broń wypadła z rąk i musisz ją podnieść, aby wykonać tę akcję.",
       "WrongMovementToken": "Aby wykonać tę akcję, musisz przesunąć token."
@@ -582,6 +616,7 @@
     "SkillCheck": "Test umiejętności {skill}",
     "SkillCheckGeneric": "Test umiejętności",
     "StandardCheck": "Test standardowy",
+    "SummonsFolder": "Przywołania",
     "Targets": "Cele",
     "TemplateTargets": "Cele szablonu",
     "Unconfirmed": "Niepotwierdzone",
@@ -619,7 +654,7 @@
       "RequiresOpening": "Estokada wymaga celu odsłoniętego, powalonego, spowolnionego, zachwianego, sparaliżowanego lub rozbrojonego."
     },
     "FieldStudy": {
-      "Effect": "Badania terenowe: {knowledge}",
+      "Effect": "Badania terenowe",
       "Label": "Temat badań",
       "Required": "Musisz wybrać dziedzinę wiedzy, którą chcesz studiować.",
       "Title": "Badania terenowe"
@@ -631,7 +666,8 @@
       "AnteWon": "Gambit (+{count})",
       "Charges": "Gambit ({count})",
       "ChargeDescription": "Liczba punktów Gambitu, które można wykorzystać zamiast <strong>Heroizmu</strong> do wykonania akcji \"Wszystko na jedną kartę\".",
-      "LoadedDice": "Podrobione kości"
+      "LoadedDice": "Podrobione kości",
+      "Name": "Gambit"
     },
     "Glide": {
       "MustDescend": "Szybowanie musi zakończyć się na niższym poziomie niż ten, na którym się rozpoczął."
@@ -642,7 +678,7 @@
       "TooLarge": "{name} jest zbyt duży, byś mógł go pochwycić."
     },
     "Grudgebearer": {
-      "Grudge": "Uraza: {target}"
+      "Grudge": "Uraza"
     },
     "ImbueAffix": {
       "AffixLabel": "Afiks",
@@ -657,6 +693,20 @@
     },
     "LoyalProtector": {
       "NotMaster": "Musisz wskazać pana towarzysza jako cel."
+    },
+    "PetrifyingCloud": {
+      "Petrification": "Petryfikacja",
+      "Stage": "Etap {stage}"
+    },
+    "Pickpocket": {
+      "Caught": "Przyłapanie",
+      "Feigned": "Pozorowany przypadek",
+      "Noticed": "Zauważenie",
+      "Perfect": "Bez śladu",
+      "Suspected": "Podejrzenie"
+    },
+    "Regurgitate": {
+      "NotHeld": "Nie przetrzymujesz stworzenia {target}."
     },
     "Revive": {
       "RequiresDead": "Wskrzeszenie wymaga martwego celu."
@@ -676,6 +726,7 @@
     }
   },
   "ACTIVE_EFFECT": {
+    "ContextName": "{effect} ({context})",
     "ACTIONS": {
       "Create": "Stwórz efekt",
       "Delete": "Usuń efekt",
@@ -1151,7 +1202,7 @@
       },
       "itemTypes": {
         "label": "Typy przedmiotu",
-        "hint": "Do jakich typów przedmiotów można zastosować ten afiks. Jeśli nie zaznaczono żadnych konkretnych typów, dopuszczalne są wszystkie typy przedmiotów."
+        "hint": "Typy lub kategorie przedmiotów, do których można zastosować ten afiks. Przedmiot musi pasować do co najmniej jednej wybranej pozycji. Jeśli nie wybierzesz żadnej, dopuszczalne są wszystkie typy."
       },
       "properties": {
         "label": "Właściwości afiksu"
@@ -1175,6 +1226,7 @@
       "Cursed": "Przeklęty"
     },
     "SUPPRESSION": {
+      "Broken": "Wyłączony, dopóki przedmiot jest zepsuty",
       "Duplicate": "Zastąpiony przez inne wystąpienie tego samego afiksu"
     },
     "WARNINGS": {
@@ -1183,6 +1235,7 @@
     "CursedName": "Przeklęty przedmiot: {name}",
     "ConfigIdentity": "Identyfikacja afiksu",
     "ConfigTier": "Konfiguracja stopnia",
+    "ItemTypeAny": "Dowolny typ z kategorii {type}",
     "TierRestriction": "Zakres stopnia",
     "Prefixes": "Przyrostki I",
     "Suffixes": "Przyrostki II",
@@ -1494,14 +1547,14 @@
     }
   },
   "BASE_EFFECT": {
-    "Difficulty": "Trudność {dc}",
+    "Difficulty": "ST usunięcia {dc}",
     "Suspended": "Wstrzymane",
     "ACTIONS": {
       "AddDoT": "Dodaj obrażenia okresowe",
       "DeleteDoT": "Usuń obrażenia okresowe",
       "Maintain": "Podtrzymaj",
       "MaintainCost": "Podtrzymaj ({cost} Skupienia)",
-      "MaintainDetail": "Wydaj Skupienie, by podtrzymać efekt {effect}.",
+      "MaintainDetail": "Podtrzymaj efekt {effect}.",
       "MaintainName": "Podtrzymaj {effect}"
     },
     "PROPERTIES": {
@@ -1510,7 +1563,7 @@
       "Magical": "Magiczny",
       "MagicalTooltip": "Ten efekt ma charakter magiczny i może zostać zniesiony przez zdolności przeciwdziałające magii.",
       "Maintained": "Podtrzymywany",
-      "MaintainedTooltip": "Efekt wygasa na koniec twojej tury, jeśli nie wydasz Skupienia na jego podtrzymanie.",
+      "MaintainedTooltip": "Efekt wygaśnie na końcu twojej tury, jeśli go nie podtrzymasz.",
       "Removable": "Możliwy do usunięcia",
       "RemovableTooltip": "Ten efekt można usunąć, pokonując trudność jego usunięcia."
     },
@@ -1520,7 +1573,9 @@
       "Removal": "Usunięcie"
     },
     "SUPPRESSION": {
-      "Maintenance": "Wymaga podtrzymywania"
+      "Incapacitated": "Wyłączony w stanie Obezwładniony",
+      "Maintenance": "Wymaga podtrzymywania",
+      "Source": "Wyłączony, gdy źródło jest nieaktywne"
     },
     "MAINTENANCE": {
       "EndConfirm": "Podtrzymanie efektu {effect} zakończy efekty {effects}, których nie możesz już podtrzymywać.",
@@ -1672,6 +1727,18 @@
     "VisualizeFlanking": "Wizualizacja oskrzydlenia"
   },
   "CRUCIBLE": {
+    "MIGRATION": {
+      "STEPS": {
+        "detailItems": "Synchronizowanie elementów postaci",
+        "flankedEffects": "Usuwanie nieaktualnych efektów oskrzydlenia",
+        "heroTalents": "Resetowanie talentów bohaterów",
+        "talismanIdentifiers": "Zmienianie identyfikatorów talizmanów",
+        "worldActors": "Synchronizowanie aktorów świata",
+        "worldEquipment": "Synchronizowanie wyposażenia w świecie"
+      },
+      "Progress": "Migracja danych świata — {step} ({index} z {total})",
+      "Title": "Migracja danych świata"
+    },
     "SHEETS": {
       "Accessory": "Karta akcesoriów Crucible",
       "ActionBehavior": "Arkusz zachowania akcji Crucible",
@@ -1779,6 +1846,7 @@
     "WoundsShort": "Uzdrawianie"
   },
   "DETECTION_MODES": {
+    "Blindsight": "Ślepowidzenie",
     "BloodSense": "Zmysł krwi",
     "Echolocation": "Echolokacja",
     "SenseCreature": "Wyczuwanie stworzeń",
@@ -1903,6 +1971,10 @@
         "hint": "Materiał powierzchni, od którego zależy odgłos kroków.",
         "label": "Materiał"
       },
+      "materialPriority": {
+        "hint": "Gdy regiony materiałów nachodzą na siebie, wygrywa region o najwyższym priorytecie. Podnieś priorytet tylko małego regionu dodającego szczegół na większym regionie bazowym.",
+        "label": "Priorytet materiału"
+      },
       "materialVolume": {
         "hint": "Materiał wypełnia cały zakres wysokości regionu, jak w zbiorniku wodnym, zamiast pokrywać wyłącznie jego powierzchnie.",
         "label": "Materiał wypełnia objętość"
@@ -1926,6 +1998,7 @@
   "HAZARD": {
     "DefaultActor": "Środowisko",
     "DefaultName": "Zagrożenie środowiskowe",
+    "EnvironmentTalent": "Wszechwiedzące otoczenie",
     "Falling": "Spadanie",
     "Hazard": "Zagrożenie",
     "Parenthetical": "{label} ({tags})",
@@ -2102,6 +2175,7 @@
       "PriceMax": "Cena maksymalna",
       "BaseItem": "Przedmiot podstawowy",
       "ItemTypes": "Typy przedmiotu",
+      "ItemTypesHint": "Ogranicz dobór przedmiotów bazowych do wskazanych typów lub kategorii. Jeśli nie wybierzesz żadnej pozycji, dozwolony będzie każdy przedmiot, który można zakląć.",
       "Quality": "Stopień jakości",
       "QualityAny": "Cokolwiek",
       "Generate": "Generuj",
@@ -2186,6 +2260,10 @@
           "hint": "Jak często ta akcja może oddziaływać na żeton wyzwalający?",
           "label": "Częstotliwość"
         },
+        "immediate": {
+          "hint": "Wykonaj tę akcję także wobec żetonów, które spełniają warunki i znajdują się w regionie w chwili jego utworzenia.",
+          "label": "Uruchom od razu"
+        },
         "origin": {
           "hint": "Efekt odpowiedzialny za śledzenie istnienia tego zachowania.",
           "label": "Geneza"
@@ -2194,6 +2272,7 @@
       "FREQUENCIES": {
         "every": "Za każdym razem",
         "once": "Raz",
+        "oncePerActor": "Raz na aktora",
         "roundActor": "Raz na rundę na aktora"
       },
       "TABS": {
@@ -2547,6 +2626,8 @@
       "PushAdj": "Odpychające",
       "Quicken": "Przyspieszanie",
       "QuickenAdj": "Przyspieszające",
+      "Reach": "Zasięg",
+      "ReachAdj": "Dalekosiężne",
       "React": "Reagowanie",
       "ReactAdj": "Reaktywne",
       "Reshape": "Przekształcanie",
@@ -2620,6 +2701,8 @@
       "NotConfigured": "To ikoniczne zaklęcie nie zostało jeszcze w pełni skonfigurowane. Wymaga zdefiniowania wszystkich trzech składników zaklęcia.",
       "SorcererNoIconic": "Jako {talent} nie możesz rzucać ikonicznych zaklęć."
     },
+    "ComposedDescription": "Zaklęcie skomponowane z runy {rune} i gestu {gesture}.",
+    "ComposedDescriptionInflected": "Zaklęcie skomponowane z runy {rune}, gestu {gesture} i fleksji {inflection}.",
     "DamageType": "Typ obrażeń",
     "Iconic": "Zaklęcie ikoniczne",
     "IconicPl": "Zaklęcia ikoniczne",
@@ -3043,6 +3126,18 @@
     "NextLevel": "Postępy w awansie na kolejny poziom",
     "SkillPoints": "Wydaj dostępne Punkty Umiejętności, zwiększając swoje rangi Umiejętności.",
     "TalentPoints": "Wydaj dostępne Punkty Talentów, otwierając Drzewko Talentów."
+  },
+  "WALL": {
+    "FIELDS": {
+      "force": {
+        "hint": "Stopień trudności testu Atletyki przy forsowaniu tych drzwi, jeśli są zamknięte na klucz.",
+        "label": "ST forsowania drzwi"
+      },
+      "pick": {
+        "hint": "Stopień trudności testu Skradania przy otwieraniu zamka tych drzwi wytrychem, jeśli są zamknięte na klucz.",
+        "label": "ST otwarcia wytrychem"
+      }
+    }
   },
   "WARNING": {
     "AbilityCannotDecrease": "Nie można dalej zmniejszać tego Atrybutu.",

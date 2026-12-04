@@ -37,7 +37,7 @@ jobs:
       - name: Create Module Archive
         run: |
           zip --recurse-paths ./module.zip \
-            module.json babele-register.js src/ lang/ styles/ static/
+            LICENSE module.json babele-register.js src/ lang/pl/ styles/ static/
 
       - name: Upload Files to Published Release
         env:

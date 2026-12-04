@@ -2,16 +2,30 @@
     "label": "Archetyp",
     "folders": {
         "Humanoids": "Humanoidy",
+        "Fey": "Fey",
         "Dragons": "Smoki",
         "Constructs": "Konstrukty",
         "Elementals": "Żywiołaki",
         "Companions": "Towarzysze",
-        "Beasts": "Bestie"
+        "Beasts": "Bestie",
+        "Ooze": "Śluz"
     },
     "entries": {
         "Adult Drake": {
             "name": "Dorosłe smoczydło",
             "description": "<p>W pełni dorosłe smoczydła, które są niebezpiecznymi prześladowcami i polują w stadach.</p>"
+        },
+        "Animated Blade": {
+            "name": "Ożywione ostrze",
+            "description": "<p>Broń ożywiona <strong>Runą Kinetyki</strong> zadaje napadniętym celom obrażenia @Rule[damageType.slashing]{cięte}.</p>"
+        },
+        "Animated Bludgeon": {
+            "name": "Ożywiony obuch",
+            "description": "<p>Broń ożywiona <strong>Runą Kinetyki</strong> zadaje napadniętym celom obrażenia @Rule[damageType.bludgeoning]{obuchowe}.</p>"
+        },
+        "Animated Needle": {
+            "name": "Ożywiona igła",
+            "description": "<p>Broń ożywiona <strong>Runą Kinetyki</strong> zadaje napadniętym celom obrażenia @Rule[damageType.piercing]{kłute}.</p>"
         },
         "Archer": {
             "name": "Łucznik",
@@ -32,6 +46,9 @@
         "Bestial Companion": {
             "name": "Zwierzęcy towarzysz",
             "description": "<p>Zwierzęta, które dzięki magii lub tresurze stały się lojalnymi towarzyszami.</p>"
+        },
+        "Blight Sludge": {
+            "name": "Szlam zarazy"
         },
         "Brigand": {
             "name": "Bandyta",
@@ -155,7 +172,7 @@
         },
         "Operator": {
             "name": "Operator",
-            "description": "<p>Operatorzy są ekspertami w manewrowaniu w napiętych sytuacjach, potrafią zrównoważyć przenikliwe wyczucie polityczne z przebiegłością i zdecydowanym działaniem.</p>"
+            "description": "<p>Operatorzy zachowują zimną krew, gdy inni tracą panowanie nad sobą. Stoją twardo mimo ran, które powaliłyby mniej odpornych wojowników, łamią wolę przeciwników chłodną groźbą i odpowiadają na każdy kryzys zdecydowanym działaniem.</p>"
         },
         "Pack Member": {
             "name": "Członek stada",
@@ -189,6 +206,10 @@
             "name": "Zmiennokształtny",
             "description": "<p>Zmiennokształtni praktykują sztukę przemiany w zwierzęta, rodzaj pierwotnej magii, która jest starożytna i różni się od powszechnie praktykowanej magii runicznej.</p>"
         },
+        "Siren": {
+            "name": "Syrena",
+            "description": "<p>Te istoty Fey usypiają czujność niczego niepodejrzewającej ofiary, po czym zwracają się przeciw niej i zadają jej śmierć.</p>"
+        },
         "Skirmisher": {
             "name": "Harcownik",
             "description": "Nieustępliwy i zdeterminowany wojownik walczący w zwarciu, który wykorzystuje połączenie zwinności i siły, aby pokonać przeciwników."
@@ -216,6 +237,10 @@
         "Thief": {
             "name": "Złodziej",
             "description": "<p>Nieuczciwe postacie, które są biegłe w infiltrowaniu obszarów, do których nie powinny mieć wstępu, i zabieraniu rzeczy, które nie powinny posiadać.</p>"
+        },
+        "Tormentor": {
+            "name": "Dręczyciel",
+            "description": "Istoty karmiące się strachem i rozpaczą. Łamią wolę ofiar okrutnymi słowami, widmami i udręką duszy."
         },
         "Trader": {
             "name": "Handlarz",
