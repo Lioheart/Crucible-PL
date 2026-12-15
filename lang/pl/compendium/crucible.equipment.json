@@ -61,7 +61,7 @@
         "Alchemist's Toolkit": {
             "name": "Zestaw narzędzi alchemika",
             "description": {
-                "public": "<p>Drewniane pudełko owinięte skórą, zawierające kamienny moździerz i tłuczek, miejsce na kilka zakorkowanych fiolek, drewnianą łyżkę oraz małą składaną żelazną ramę i mały mosiężny garnek do mieszania składników nad ogniem.</p>"
+                "public": "<p>W obitym skórą drewnianym pudełku mieszczą się kamienny moździerz z tłuczkiem, drewniana łyżka, mały składany stojak z żelaza i mosiężny garnuszek do mieszania składników nad ogniem.</p><p>Prawdziwy skarb kryje się w pozostałych przegródkach. Są tu zakorkowane fiolki z przejrzystymi i mętnymi płynami, proszki zawinięte w papier, woreczki gruboziarnistych soli, ogryzek kredy i szczelnie zamknięty słoiczek z czymś, co pachnie trochę jak powietrze po uderzeniu pioruna. Każdy składnik ma swoje miejsce i etykietę zapisaną pismem, które potrafi odczytać tylko właściciel.</p><p>Gdy nosisz zestaw w pasie podręcznym, masz odczynniki pod ręką. Czasem od tego, czy trzeba ich szukać na dnie plecaka, zależy, czy zdążysz wykorzystać swoją wiedzę.</p>"
             }
         },
         "Amulet": {
@@ -280,13 +280,13 @@
         "Ceremonial Dagger": {
             "name": "Sztylet ceremonialny",
             "description": {
-                "public": "<p>To ostrze jest mniej funkcjonalne i bardziej ozdobne niż zwykły sztylet. Jego inskrypcje i kunszt wykonania sprawiają, że nadaje się ono do użycia jako narzędzie do rzucania zaklęć. W walce emituje @Rule[damageType.piercing]{przeszywające} wybuchy magicznej energii.</p>"
+                "public": "<p>Ozdobne ostrze rytualne, lepiej przystosowane do obrzędów niż do szermierki. Czarujący mogą skupiać przez ten talizman swoją magię lub uderzać nim wrogów, zadając obrażenia @Rule[damageType.piercing]{kłute}.</p>"
             }
         },
         "Chain": {
             "name": "Łańcuch",
             "description": {
-                "public": "<p>Łańcuch stalowy o długości 75 centymetrów, który może być używany do wspomagania wspinaczki lub w połączeniu z wyposażeniem mocującym do zabezpieczania przedmiotów w miejscu.</p>"
+                "public": "<p>Stalowy łańcuch o długości 30 stóp. Przydaje się podczas wspinaczki, a w połączeniu z osprzętem mocującym pozwala unieruchomić przedmioty.</p>"
             }
         },
         "Chain Hook": {
@@ -366,7 +366,7 @@
         "Cloak of Kindly Visage": {
             "name": "Płaszcz życzliwego oblicza",
             "description": {
-                "public": "<blockquote><p>Niepozorny czarny płaszcz, który wydaje się pasować niemal do każdego stroju.</p></blockquote><p>Ten zaklęty płaszcz zapewnia premię do rzutów na <strong>@Rule[skill.diplomacy]{Dyplomację}</strong> oraz umożliwia przyjęcie iluzorycznego <strong>Przebrania</strong>.</p>",
+                "public": "<blockquote><p>Niepozorny czarny płaszcz, który wydaje się pasować niemal do każdego stroju.</p></blockquote><p>Ten zaklęty płaszcz zapewnia premię z zaklinania do testów <strong>@Rule[skill.diplomacy]{Dyplomacji}</strong> oraz umożliwia przyjęcie iluzorycznego <strong>Przebrania</strong>.</p>",
                 "private": "<p>Ten przedmiot przedstawiono jako przykład Dobrej jakości płaszcza z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.diplomacySkill00] i przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.disguise00000000].</p>"
             },
             "effects": {
@@ -392,7 +392,7 @@
                 },
                 "Diplomacy": {
                     "name": "Dyplomacja",
-                    "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności <strong>@Rule[skill.diplomacy]{Dyplomacji}</strong> o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+                    "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach <strong>@Rule[skill.diplomacy]{Dyplomacji}</strong> o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
                     "adjective": "Dyplomacji"
                 }
             }
@@ -514,7 +514,7 @@
                 "Awareness": {
                     "name": "Świadomość",
                     "description": "<p>Zwiększ <strong>premię zaklinania</strong> do testów umiejętności <strong>Świadomość</strong> o 1 za każdy <strong>stopień</strong> tego prefiksu.</p>",
-                    "adjective": "Percepcji"
+                    "adjective": "Świadomości"
                 },
                 "Inspection": {
                     "name": "Inspekcja",
@@ -538,7 +538,7 @@
         "Flame Staff": {
             "name": "Kostur ognia",
             "description": {
-                "public": "<p>Ta magiczna laska jest talizmanem pomagającym w rzucaniu zaklęć lub rzucaniu na wrogów strumieniami magicznego @Rule[damageType.fire]{ognia}.</p>"
+                "public": "<p>Długa laska z drewna pokrytego czerwonym lakierem. Gdy ktoś chwyta ją w gniewie, wyryte na niej wzory jarzą się jak żar. Czarujący mogą używać tego talizmanu do skupiania mocy zaklęć lub zadawania wrogom obrażeń od @Rule[damageType.fire]{ognia}.</p>"
             }
         },
         "Fletcher's Toolkit": {
@@ -550,13 +550,13 @@
         "Focusing Pearl": {
             "name": "Perła skupienia",
             "description": {
-                "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi zdolność <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>@Rule[resource.focus]{Skupienia}</strong>, z którego można skorzystać w trudnych chwilach.</p>",
-                "private": "<p>Ten przedmiot stanowi przykład perły Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a perła ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi akcję <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>@Rule[resource.focus]{Skupienia}</strong>, z którego można skorzystać w trudnych chwilach.</p>",
+                "private": "<p>Ta perła jest przykładem drobiazgu <strong>dobrej</strong> jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można nadać dowolnemu akcesorium. Perłę można dodatkowo zakląć, nadając jej <strong>przyrostek II stopnia 1</strong>.</p>"
             },
             "effects": {
                 "Focusing": {
                     "name": "Skupienia",
-                    "description": "<p>Zapewnia akcję <strong>Odnowienie skupienia</strong>, pozwalające posiadaczowi przywrócić <strong>@Rule[resource.focus]{Skupienie}</strong> w trudnych sytuacjach. Ilość przywróconego skupienia zależy od <strong>Stopnia</strong> tego afiksu.</p>",
+                    "description": "<p>Posiadacz zyskuje akcję <strong>Odnowienie skupienia</strong>, dzięki której w trudnej chwili może odzyskać @Rule[resource.focus]{Skupienie}. Liczba odzyskanych punktów zależy od <strong>stopnia</strong> afiksu.</p>",
                     "adjective": "Skupienia",
                     "actions": {
                         "affixFocusing": {
@@ -598,25 +598,25 @@
         "Gem Of Conjured Flame": {
             "name": "Klejnot wywołanego płomienia",
             "description": {
-                "public": "<p>Wszechstronny, surowo oszlifowany klejnot nasycony energiami żywiołów. Po rzuceniu klejnot ten rozbija się i przywołuje ducha żywiołu, który pozostaje pod kontrolą osoby, która go rozbiła. Jego jakość decyduje o poziomie przywołanego żywiołaka.</p>"
+                "public": "<p>Zgrubnie oszlifowany, wielościenny klejnot nasycony energią żywiołów. Po rzuceniu roztrzaskuje się i przywołuje ducha żywiołu, którym kieruje osoba, która rozbiła klejnot. Od jakości klejnotu zależy poziom przywołanego żywiołaka.</p>"
             },
             "actions": {
                 "Summon Flame Elemental": {
                     "name": "Przywołanie żywiołaka ognia",
-                    "description": "<p>@ref[item.name] rozbija się w wybuchu płomieni, pozostawiając po sobie ognistego żywiołaka. Żywiołaki przywołane przez ten klejnot pozostają w grze przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość - </strong>Żaden żywiołak nie zostaje przywołany</p></li><li><p><strong>Standardowa jakość</strong>- Cząstka żywiołów</p></li><li><p><strong>Dobra jakość</strong> - Duch żywiołów</p></li><li><p><strong>Wybitna jakość</strong> - Przybysz żywiołów</p></li><li><p><strong>Mistrzowska jakość - </strong>Wędrowiec żywiołów</p></li></ul>"
+                    "description": "<p>@ref[item.name] rozpryskuje się w błysku płomieni. W jego miejscu pojawia się żywiołak ognia, który pozostaje przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość</strong> – brak żywiołaka</p></li><li><p><strong>Standardowa jakość</strong> – Cząstka płomienia</p></li><li><p><strong>Dobra jakość</strong> – Duch ognia</p></li><li><p><strong>Wybitna jakość</strong> – Przybysz ognia</p></li><li><p><strong>Mistrzowska jakość</strong> – Płomienny wędrowiec</p></li></ul>"
                 }
             }
         },
         "Gem of Illumination": {
             "name": "Klejnot iluminacji",
             "description": {
-                "public": "<blockquote><p>Ten starannie oszlifowany kamień szlachetny emituje delikatną, ciepłą poświatę i jest ciepły w dotyku.</p></blockquote><p>Ten zaklęty klejnot zapewnia posiadaczowi zdolność <strong>Aktywacja iluminacji</strong>, rozlewając nieziemskie światło w szerokim promieniu, dopóki nie zostanie wyłączone.</p>",
+                "public": "<blockquote><p>Ten starannie oszlifowany kamień szlachetny emituje delikatną, ciepłą poświatę i jest ciepły w dotyku.</p></blockquote><p>Ten zaklęty klejnot zapewnia posiadaczowi akcję <strong>Aktywacja iluminacji</strong>. Po jej użyciu klejnot rozświetla rozległy obszar nieziemskim blaskiem, dopóki posiadacz nie wygasi światła.</p>",
                 "private": "<p>Ten przedmiot stanowi przykład klejnotu Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.luminous00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a klejnot ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
             },
             "effects": {
                 "Luminous": {
                     "name": "Świetlisty",
-                    "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalające posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
+                    "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalającą posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
                     "adjective": "Świetlisty",
                     "actions": {
                         "affixLuminous": {
@@ -816,7 +816,7 @@
         "Heavy Hides": {
             "name": "Utwardzona skórznia",
             "description": {
-                "public": "<p>Te wytrzymałe zbroje, wykonane z twardych skór wielkich zwierząt lub potworów, są noszone przez myśliwych i dzikich ludzi, zapewniając trwałą, ale prymitywną ochronę w terenie.</p>"
+                "public": "<p>Ten pancerz składa się z kilku zachodzących na siebie warstw utwardzonych skór wielkich bestii lub potworów. Zapewnia solidną, choć prymitywną ochronę. Chętnie noszą go berserkerzy i wojownicy, którzy z dumą pokazują, jak sprawnie polują i pokonują potwory.</p>"
             }
         },
         "Helm": {
@@ -914,7 +914,7 @@
             "actions": {
                 "Light Lantern": {
                     "name": "Zapalenie latarnii",
-                    "description": "<p>@ref[item.name] jest rozpalana, zapewniając stałe oświetlenie w szerokim promieniu. Czynność ta zużywa jedną jednostkę @UUID[Compendium.crucible.equipment.Item.lanternOil000000]{oleju do latarni} z ekwipunku; czas palenia zależy od jakości zużytego oleju:</p><ul><li><p><strong>Tandetna jakość</strong> - 1 godzina</p></li><li><p><strong>Standardowa jakość</strong> - 4 godziny</p></li><li><p><strong>Dobra jakość</strong> - 12 godzin</p></li><li><p><strong>Wybitna jakość</strong> - 24 godziny</p></li><li><p><strong>Mistrzowska jakość</strong> - 48 godzin</p></li></ul>",
+                    "description": "<p>@ref[item.name] jest rozpalana, zapewniając stałe oświetlenie w szerokim promieniu. Ta akcja zużywa jedną jednostkę @UUID[Compendium.crucible.equipment.Item.lanternOil000000]{oleju do latarni} z ekwipunku; czas palenia zależy od jakości zużytego oleju:</p><ul><li><p><strong>Tandetna jakość</strong> - 1 godzina</p></li><li><p><strong>Standardowa jakość</strong> - 4 godziny</p></li><li><p><strong>Dobra jakość</strong> - 12 godzin</p></li><li><p><strong>Wybitna jakość</strong> - 24 godziny</p></li><li><p><strong>Mistrzowska jakość</strong> - 48 godzin</p></li></ul>",
                     "effects": [
                         {
                             "name": "Latarnia"
@@ -968,8 +968,8 @@
         "Luminary Band": {
             "name": "Obręcz świetlistości",
             "description": {
-                "public": "<blockquote><p>Misternie grawerowany złoty pierścień oplatający eliptyczny, lśniący pomarańczowy klejnot.</p></blockquote><p>Ta zaczarowana obręcz zapewnia Korzyści przy rzucaniu @Rule[action.composed]{skomponowanych zaklęć} zawierających <strong>Fleksję</strong>.</p>",
-                "private": "<p>Ten przedmiot stanowi przykład obręczy Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.luminary00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a obręcz tą można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                "public": "<blockquote><p>Misternie grawerowany złoty pierścień oplatający eliptyczny, lśniący pomarańczowy klejnot.</p></blockquote><p>Ten zaklęty pierścień zapewnia Korzyści do akcji rzucania @Rule[action.composed]{skomponowanych zaklęć} zawierających <strong>fleksję</strong>.</p>",
+                "private": "<p>Ta obręcz jest przykładem biżuterii <strong>dobrej</strong> jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.luminary00000000].</p><p>Ten afiks można nadać dowolnemu akcesorium. Obręcz można dodatkowo zakląć, nadając jej <strong>przyrostek II stopnia 1</strong>.</p>"
             },
             "effects": {
                 "Luminary": {
@@ -1142,7 +1142,7 @@
             "actions": {
                 "Ingest Poison": {
                     "name": "Spożycie trucizny",
-                    "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>@Rule[action.harmless]{nieszkodliwa}</strong>, ale cel musi obronić się przed atakiem na swoją <strong>@Rule[defense.fortitude]{Wytrwałość}</strong> lub stanie się @Condition[poisoned].</p><p>Wielkość obrażeń od trucizny i czas ich trwania zależą od jakości przedmiotu @ref[item.name]:</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażeń na 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażeń na 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń na 8 rund</p></li><li><p><strong>Wybitna jakość</strong> – obrażeń na 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń na 12 rund</p></li></ul><p><em>Tę akcję należy wykonać po spożyciu trucizny, a nie po jej pierwszym zastosowaniu.</em></p>",
+                    "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>@Rule[action.harmless]{nieszkodliwa}</strong>, ale cel musi obronić się przed atakiem na swoją <strong>@Rule[defense.fortitude]{Wytrwałość}</strong> lub otrzyma stan @Condition[poisoned].</p><p>Obrażenia od trucizny i czas jej działania zależą od jakości przedmiotu @ref[item.name].</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażenia przez 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażenia przez 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń przez 8 rund</p></li><li><p><strong>Wybitna jakość</strong> – 8 obrażeń przez 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń przez 12 rund</p></li></ul><p><em>Tej akcji użyj dopiero w chwili spożycia trucizny. Samo jej naniesienie nie uruchamia efektu.</em></p>",
                     "effects": [
                         {
                             "name": "Zatruty"
@@ -1284,12 +1284,12 @@
             "name": "Pierścień szybowania",
             "description": {
                 "public": "<blockquote><p>Obręcz z eleganckiej, jasnoniebieskiej stali, której spiralny wzór sprawia wrażenie, jakby nieustannie powoli obracała się na palcu swojego właściciela.</p></blockquote><p>Ten zaczarowany pierścień zapewnia zdolność szybowania na boki podczas upadku.</p>",
-                "private": "<p>Ten przedmiot stanowi przykład pierścienia Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.gliding000000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a pierścień ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                "private": "<p>Ten pierścień jest przykładem biżuterii <strong>wybitnej</strong> jakości z przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.gliding000000000]{Szybowanie}.</p><p>Ten afiks można nadać dowolnemu akcesorium. Pierścień można dodatkowo zakląć, nadając mu <strong>przyrostek I stopnia 2</strong>.</p>"
             },
             "effects": {
                 "Gliding": {
                     "name": "Szybowanie",
-                    "description": "<p>Zapewnia akcję <strong>@UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie}</strong>, umożliwiającą posiadaczowi poruszanie się poziomo podczas upadku. Długość szybowania zależy od <strong>Stopnia</strong> tego przyrostka I.</p>",
+                    "description": "<p>Posiadacz korzysta z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie} tak, jakby sam go miał. Dzięki temu może zmienić upadek w kontrolowane <strong>szybowanie</strong>.</p>",
                     "adjective": "Szybowania",
                     "actions": {
                         "fallGlide": {
@@ -1514,7 +1514,7 @@
             "effects": {
                 "Focusing": {
                     "name": "Skupienia",
-                    "description": "<p>Zapewnia akcję <strong>Odnowienie skupienia</strong>, pozwalające posiadaczowi przywrócić <strong>@Rule[resource.focus]{Skupienie}</strong> w trudnych sytuacjach. Ilość przywróconego skupienia zależy od <strong>Stopnia</strong> tego afiksu.</p>",
+                    "description": "<p>Posiadacz zyskuje akcję <strong>Odnowienie skupienia</strong>, dzięki której w trudnej chwili może odzyskać @Rule[resource.focus]{Skupienie}. Liczba odzyskanych punktów zależy od <strong>stopnia</strong> afiksu.</p>",
                     "adjective": "Skupienia",
                     "actions": {
                         "affixFocusing": {
@@ -1624,12 +1624,12 @@
         "Torch": {
             "name": "Pochodnia",
             "description": {
-                "public": "<p>Warstwy nasączone olejem przymocowane wokół końca pręta wykonanego z kości lub innego niepalnego materiału, niedrogie, choć mało wydajne, tymczasowe źródło światła. Każda pochodnia może palić się przez godzinę, po czym nie nadaje się już do użytku.</p>"
+                "public": "<p>Nasączone olejem szmaty owinięte wokół końca pręta z kości lub innego niepalnego materiału stanowią tanie, choć mało wydajne źródło światła. Po zapaleniu pochodnia może służyć jako broń. Można ją także rzucić, by oświetlić odległe miejsce.</p>"
             },
             "actions": {
                 "Light Torch": {
                     "name": "Zapalenie pochodni",
-                    "description": "<p>@ref[item.name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>"
+                    "description": "<p>Zapalasz przedmiot @ref[item.name] i bierzesz go do wolnej ręki. Od tej chwili jest to <strong>Płonąca pochodnia</strong>. Dopóki ją trzymasz, oświetla rozległy obszar migotliwym światłem.</p>"
                 }
             }
         },
@@ -1642,7 +1642,7 @@
         "Travel Jug": {
             "name": "Kufel podróżny",
             "description": {
-                "public": "<p>Gliniany dzbanek z korkiem, owinięty skórą, który można przymocować do paska lub na zewnątrz plecaka, aby zapewnić wygodę użytkowania. Pomieści 1 litr płynu.</p>"
+                "public": "<p>Gliniany dzbanek z korkiem, obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 40 uncji płynu.</p>"
             }
         },
         "Unblinking Eye": {
@@ -1690,7 +1690,7 @@
         "Wetskin": {
             "name": "Bukłak",
             "description": {
-                "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
             }
         },
         "Whistle": {

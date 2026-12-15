@@ -24,12 +24,12 @@
     "entries": {
         "Acid Conversion": {
             "name": "Konwersja kwasu",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Kwas</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Kwas</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Kwas</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Kwas</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Kwasu"
         },
         "Acid Damage": {
             "name": "Obrażeń od kwasu",
-            "description": "<p>Dodaje obrażenia typu <strong>Kwas</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Kwas</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Kwas</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Kwas</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Kwas</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Kwas</strong>.</p>",
             "adjective": "Korozji"
         },
         "Acid Resistance": {
@@ -50,7 +50,7 @@
         },
         "Arcana": {
             "name": "Arkany",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.arcana] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.arcana] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Arkan"
         },
         "Arrow Spellcraft": {
@@ -65,7 +65,7 @@
         },
         "Athletics": {
             "name": "Atletyka",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.athletics] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.athletics] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Atletyki"
         },
         "Aura Spellcraft": {
@@ -75,8 +75,8 @@
         },
         "Awareness": {
             "name": "Świadomość",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.awareness] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
-            "adjective": "Percepcji"
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.awareness] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "adjective": "Świadomości"
         },
         "Beast Bane": {
             "name": "Zguba bestii",
@@ -90,7 +90,7 @@
         },
         "Bludgeoning Damage": {
             "name": "Obrażeń obuchowych",
-            "description": "<p>Dodaje obrażenia typu <strong>Obuchowe</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Obuchowe</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Obuchowe</strong> obrażenia.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Obuchowe</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Obuchowe</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Obuchowe</strong> obrażenia.</p>",
             "adjective": "Wstrząsu"
         },
         "Bludgeoning Resistance": {
@@ -120,12 +120,12 @@
         },
         "Cold Conversion": {
             "name": "Konwersja zimna",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Zimno</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Zimno</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Zimno</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Zimno</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Zamrożenia"
         },
         "Cold Damage": {
             "name": "Obrażeń od zimna",
-            "description": "<p>Dodaje obrażenia typu <strong>Zimno</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Zimno</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Zimno</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Zimno</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Zimno</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Zimno</strong>.</p>",
             "adjective": "Mrozu"
         },
         "Cold Resistance": {
@@ -135,8 +135,8 @@
         },
         "Compose Spellcraft": {
             "name": "Czaroznawstwo kompozycji",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kompozycja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Kompozycji</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
-            "adjective": "Kompozycja"
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kompozycja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Kompozycji</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "adjective": "Kompozycji"
         },
         "Cone Spellcraft": {
             "name": "Czaroznawstwo stożka",
@@ -145,8 +145,8 @@
         },
         "Conjure Spellcraft": {
             "name": "Czaroznawstwo przywoływania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Wywołanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Wywołanie</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
-            "adjective": "Wywołania"
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przywoływanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Przywoływanie</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
+            "adjective": "Przywoływania"
         },
         "Construct Bane": {
             "name": "Zguba konstruktów",
@@ -160,17 +160,17 @@
         },
         "Control Spellcraft": {
             "name": "Czaroznawstwo kontroli",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kontroli</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Kontroli</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinematycznym</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kontroli</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Kontroli</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinetycznym</strong>.</p>",
             "adjective": "Runy kontroli"
         },
         "Corruption Conversion": {
             "name": "Konwersja zepsucia",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Zepsucie</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Zepsucie</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
-            "adjective": "Rozkładu"
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Zepsucie</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Zepsucie</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "adjective": "Szerzenia zepsucia"
         },
         "Corruption Damage": {
             "name": "Obrażeń od zepsucia",
-            "description": "<p>Dodaje obrażenia typu <strong>Zepsucie</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Zepsucie</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Zepsucie</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Zepsucie</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Zepsucie</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Zepsucie</strong>.</p>",
             "adjective": "Zepsucia"
         },
         "Corruption Resistance": {
@@ -180,8 +180,8 @@
         },
         "Create Spellcraft": {
             "name": "Czaroznawstwo wytworu",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kształt</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Kształt</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
-            "adjective": "Kształtu"
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Wytwór</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Wytwór</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
+            "adjective": "Wytworu"
         },
         "Death Potency": {
             "name": "Mocy śmierci",
@@ -190,12 +190,12 @@
         },
         "Death Spellcraft": {
             "name": "Czaroznawstwo śmierci",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Śmierci</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Śmierci</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinematycznym</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Śmierci</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Śmierci</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinetycznym</strong>.</p>",
             "adjective": "Runy śmierci"
         },
         "Deception": {
             "name": "Oszustwo",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.deception] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.deception] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Oszustwa"
         },
         "Deflection": {
@@ -210,12 +210,12 @@
         },
         "Determine Spellcraft": {
             "name": "Czaroznawstwo determinacji",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Determinacja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Determinacji</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
-            "adjective": "Determinacja"
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Determinacja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Determinacji</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "adjective": "Fleksji Determinacja"
         },
         "Diplomacy": {
             "name": "Dyplomacja",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.diplomacy] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.diplomacy] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Dyplomacji"
         },
         "Disguise": {
@@ -242,7 +242,7 @@
         "Earth Elemental Bane": {
             "name": "Zguba żywiołaków ziemi",
             "description": "<p>Ta broń jest szczególnie skuteczna przeciwko istotom typu <strong>Żywiołak Ziemi</strong>. Podczas wykonywania <strong>uderzenia</strong> przeciwko celowi tego typu napastnik otrzymuje dodatkowe @Rule[dice.boon]{Korzyści} równe <strong>Stopniowi</strong> tego przyrostka I.</p>",
-            "adjective": "Zguby bestii"
+            "adjective": "Zguby ziemi"
         },
         "Earth Potency": {
             "name": "Mocy ziemi",
@@ -251,17 +251,17 @@
         },
         "Earth Spellcraft": {
             "name": "Czaroznawstwo ziemi",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Ziemi</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Ziemi</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Ziemi</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Ziemi</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
             "adjective": "Runy ziemi"
         },
         "Electricity Conversion": {
             "name": "Konwersja elektryczności",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Elektryczność</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Elektryczność</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Elektryczność</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Elektryczność</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Porażenia"
         },
         "Electricity Damage": {
             "name": "Obrażeń od elektryczności",
-            "description": "<p>Dodaje obrażenia typu <strong>Elektryczność</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Elektryczność</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Elektryczność</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Elektryczność</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Elektryczność</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Elektryczność</strong>.</p>",
             "adjective": "Błyskawicy"
         },
         "Electricity Resistance": {
@@ -271,8 +271,8 @@
         },
         "Elude Spellcraft": {
             "name": "Czaroznawstwo unikania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Unikanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Unikania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
-            "adjective": "Omijania"
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Unikanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Unikania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "adjective": "Fleksji Unikanie"
         },
         "Evasion": {
             "name": "Unikania",
@@ -281,7 +281,7 @@
         },
         "Extend Spellcraft": {
             "name": "Czaroznawstwo rozszerzania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Rozszerzanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Rozszerzania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Rozszerzanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Rozszerzania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Rozszerzania"
         },
         "Fan Spellcraft": {
@@ -296,12 +296,12 @@
         },
         "Fire Conversion": {
             "name": "Konwersja ognia",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Ogień</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Ogień</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Ogień</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Ogień</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Płonięcia"
         },
         "Fire Damage": {
             "name": "Obrażenia od ognia",
-            "description": "<p>Dodaje obrażenia typu <strong>Ogień</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Ogień</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Ogień</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Ogień</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Ogień</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Ogień</strong>.</p>",
             "adjective": "Płomienia"
         },
         "Fire Elemental Bane": {
@@ -321,12 +321,12 @@
         },
         "Flame Spellcraft": {
             "name": "Czaroznawstwo płomienia",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Płomienia</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Płomienia</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Płomienia</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Płomienia</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
             "adjective": "Runy płomienia"
         },
         "Focusing": {
             "name": "Skupienia",
-            "description": "<p>Zapewnia <strong>Odnowienie skupienia</strong>, pozwalającą posiadaczowi odzyskać @Rule[resource.focus] w chwilach zagrożenia. Ilość odzyskanej wartości skaluje się wraz ze <strong>Stopniem</strong> tego afiksu.</p>",
+            "description": "<p>Posiadacz zyskuje akcję <strong>Odnowienie skupienia</strong>, dzięki której w trudnej chwili może odzyskać @Rule[resource.focus]{Skupienie}. Liczba odzyskanych punktów zależy od <strong>stopnia</strong> afiksu.</p>",
             "adjective": "Skupienia",
             "actions": {
                 "Replenish Focus": {
@@ -347,7 +347,7 @@
         },
         "Frost Spellcraft": {
             "name": "Czaroznawstwo mrozu",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Mrozu</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Mrozu</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Mrozu</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Mrozu</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
             "adjective": "Runy mrozu"
         },
         "Giant Bane": {
@@ -357,7 +357,7 @@
         },
         "Gliding": {
             "name": "Szybowanie",
-            "description": "<p>Zapewnia posiadaczowi korzyści płynące z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000], tak jakby był on stworzeniem posiadającym ten talent, zamieniając sytuacje, w których normalnie doszłoby do upadku, w kontrolowane <strong>szybowanie</strong>.</p>",
+            "description": "<p>Posiadacz korzysta z talentu @UUID[Compendium.crucible.adversary-talents.Item.glider0000000000]{Szybowanie} tak, jakby sam go miał. Dzięki temu może zmienić upadek w kontrolowane <strong>szybowanie</strong>.</p>",
             "adjective": "Szybowania",
             "actions": {
                 "Glide": {
@@ -392,7 +392,7 @@
         },
         "Illumination Spellcraft": {
             "name": "Czaroznawstwo światłości",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Światłości</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Światłości</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowe</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Światłości</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Światłości</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowym</strong>.</p>",
             "adjective": "Runy światłości"
         },
         "Illusion Potency": {
@@ -402,7 +402,7 @@
         },
         "Illusion Spellcraft": {
             "name": "Czaroznawstwo iluzji",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Iluzji</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Iluzji</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowe</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Iluzji</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Iluzji</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowym</strong>.</p>",
             "adjective": "Runy iluzji"
         },
         "Influence Spellcraft": {
@@ -422,7 +422,7 @@
         },
         "Intimidation": {
             "name": "Zastraszanie",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.intimidation] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.intimidation] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Zastraszania"
         },
         "Keen": {
@@ -437,7 +437,7 @@
         },
         "Kinesis Spellcraft": {
             "name": "Czaroznawstwo kinetyki",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kinetyki</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Kinetyki</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinematycznym</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Kinetyki</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Kinetyki</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinetycznym</strong>.</p>",
             "adjective": "Runy kinetyki"
         },
         "Liberating": {
@@ -452,7 +452,7 @@
         },
         "Life Spellcraft": {
             "name": "Czaroznawstwo życia",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Życia</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Życia</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinematycznym</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Życia</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Życia</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie kinetycznym</strong>.</p>",
             "adjective": "Runy życia"
         },
         "Luminary": {
@@ -462,7 +462,7 @@
         },
         "Luminous": {
             "name": "Świetlisty",
-            "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalające posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
+            "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalającą posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
             "adjective": "Świetlisty",
             "actions": {
                 "Activate Illumination": {
@@ -478,12 +478,12 @@
         },
         "Medicine": {
             "name": "Medycyna",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.medicine] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.medicine] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Medycyny"
         },
         "Mending": {
             "name": "Regenerujący",
-            "description": "<p>Obniża @Rule[defense.wounds]{Próg leczenia} o 1 za każdy <strong>Stopień</strong> tego przedrostka, ułatwiając leczenie ran postaci noszącej przedmiot.</p>",
+            "description": "<p>Obniża @Rule[defense.wounds]{Próg leczenia} o 1 za każdy <strong>Stopień</strong> tego przyrostka I, ułatwiając leczenie ran postaci noszącej przedmiot.</p>",
             "adjective": "Regenerujący"
         },
         "Monstrosity Bane": {
@@ -493,7 +493,7 @@
         },
         "Negate Spellcraft": {
             "name": "Czaroznawstwo negacji",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Negacja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Negacji</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Negacja</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Negacji</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Negacji"
         },
         "Neutralizing": {
@@ -507,9 +507,9 @@
             "adjective": "Zwinności"
         },
         "Nonchalant": {
-            "name": "Niewzruszenia",
-            "description": "<p><strong>Uderzenia</strong> przeciwko twojemu @Rule[resource.morale] wymagają większego nadmiaru, aby uzyskać @Rule[dice.criticalSuccess]{Trafienie krytyczne}. @Rule[dice.criticalSuccessThreshold]{Próg krytycznego sukcesu} jest zwiększany o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
-            "adjective": "Niewzruszenia"
+            "name": "Opanowania",
+            "description": "<p>Aby <strong>uderzenie</strong> wymierzone w twoje @Rule[resource.morale] zakończyło się @Rule[dice.criticalSuccess]{trafieniem krytycznym}, jego wynik musi przewyższyć obronę o większą wartość. Każdy <strong>stopień</strong> tego przyrostka I podnosi @Rule[dice.criticalSuccessThreshold]{próg krytycznego sukcesu} o 1.</p>",
+            "adjective": "Opanowania"
         },
         "Oblivion Potency": {
             "name": "Mocy nicości",
@@ -518,7 +518,7 @@
         },
         "Oblivion Spellcraft": {
             "name": "Czaroznawstwo nicości",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Nicości</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Nicości</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowe</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Nicości</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Nicości</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowym</strong>.</p>",
             "adjective": "Runy nicości"
         },
         "Ooze Bane": {
@@ -538,12 +538,12 @@
         },
         "Performance": {
             "name": "Występy",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.performance] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.performance] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Występów"
         },
         "Piercing Damage": {
             "name": "Obrażeń kłutych",
-            "description": "<p>Dodaje obrażenia typu <strong>Kłute</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Kłute</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Kłute</strong> obrażenia.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Kłute</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Kłute</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Kłute</strong> obrażenia.</p>",
             "adjective": "Kłutych obr."
         },
         "Piercing Resistance": {
@@ -558,12 +558,12 @@
         },
         "Poison Conversion": {
             "name": "Konwersja trucizny",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Trucizna</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Truciznę</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Trucizna</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Truciznę</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Jadowitości"
         },
         "Poison Damage": {
             "name": "Obrażeń od trucizny",
-            "description": "<p>Dodaje obrażenia typu <strong>Trucizna</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Trucizna</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Truciznę</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Trucizna</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Trucizna</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Truciznę</strong>.</p>",
             "adjective": "Jadu"
         },
         "Poison Resistance": {
@@ -583,12 +583,12 @@
         },
         "Psychic Conversion": {
             "name": "Konwersja obrażeń psychicznych",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Psychiczne</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Psychiczne</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Psychiczne</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Psychiczne</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Dręczenia"
         },
         "Psychic Damage": {
             "name": "Obrażeń psychicznych",
-            "description": "<p>Dodaje obrażenia typu <strong>Psychiczne</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Psychiczne</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Psychiczne</strong> obrażenia.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Psychiczne</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Psychiczne</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Psychiczne</strong> obrażenia.</p>",
             "adjective": "Udręki"
         },
         "Psychic Resistance": {
@@ -598,7 +598,7 @@
         },
         "Pull Spellcraft": {
             "name": "Czaroznawstwo przyciągania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przyciąganie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przyciągania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przyciąganie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przyciągania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Przyciągania"
         },
         "Pulse Spellcraft": {
@@ -613,7 +613,7 @@
         },
         "Push Spellcraft": {
             "name": "Czaroznawstwo pchnięcia",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Pchnięcie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Pchnięcia</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Pchnięcie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Pchnięcia</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Pchnięcia"
         },
         "Quenching": {
@@ -622,18 +622,18 @@
             "adjective": "Gaszenia"
         },
         "Quicken Spellcraft": {
-            "name": "Czaroznawstwo przyspieszenia",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przyspieszanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przyspieszania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "name": "Czaroznawstwo przyspieszania",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przyspieszanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przyspieszania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Przyspieszania"
         },
         "Radiant Conversion": {
             "name": "Konwersja świetlistych obrażeń",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Świetliste</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Świetliste</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Świetliste</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Świetliste</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
             "adjective": "Świetlistych obr."
         },
         "Radiant Damage": {
             "name": "Obrażeń świetlistych",
-            "description": "<p>Dodaje obrażenia typu <strong>Świetliste</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Świetliste</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Świetliste</strong> obrażenia.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Świetliste</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Świetliste</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Świetliste</strong> obrażenia.</p>",
             "adjective": "Promienności"
         },
         "Radiant Resistance": {
@@ -658,7 +658,7 @@
         },
         "React Spellcraft": {
             "name": "Czaroznawstwo reagowania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Reagowanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Reagowania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Reagowanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Reagowania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Reagowania"
         },
         "Reinforcement": {
@@ -673,7 +673,7 @@
         },
         "Reshape Spellcraft": {
             "name": "Czaroznawstwo przekształcania",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przekształcanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przekształcania</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Przekształcanie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość fleksji <strong>Przekształcania</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej fleksji poprzez talent.</p>",
             "adjective": "Przekształcania"
         },
         "Returning": {
@@ -683,13 +683,13 @@
         },
         "Science": {
             "name": "Nauka",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.science] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.science] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Nauki"
         },
         "Sense Spellcraft": {
             "name": "Czaroznawstwo zmysłu",
             "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Zmysł</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Zmysł</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
-            "adjective": "Zmysłów"
+            "adjective": "Zmysłu"
         },
         "Shading": {
             "name": "Ocienienie",
@@ -698,7 +698,7 @@
         },
         "Slashing Damage": {
             "name": "Obrażeń ciętych",
-            "description": "<p>Dodaje obrażenia typu <strong>Cięte</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Cięte</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Cięte</strong> obrażenia.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Cięte</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Cięte</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Cięte</strong> obrażenia.</p>",
             "adjective": "Rozdzierania"
         },
         "Slashing Resistance": {
@@ -708,7 +708,7 @@
         },
         "Society": {
             "name": "Społeczeństwo",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.society] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.society] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Społeczeństwa"
         },
         "Soul Potency": {
@@ -718,7 +718,7 @@
         },
         "Soul Spellcraft": {
             "name": "Czaroznawstwo duszy",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Duszy</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Duszy</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowe</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Duszy</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Duszy</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie duchowym</strong>.</p>",
             "adjective": "Runy duszy"
         },
         "Spirited": {
@@ -738,7 +738,7 @@
         },
         "Stealth": {
             "name": "Skradanie",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.stealth] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.stealth] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Skradania"
         },
         "Steeling": {
@@ -763,12 +763,12 @@
         },
         "Storm Spellcraft": {
             "name": "Czaroznawstwo burzy",
-            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Burzy</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Burzy</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punktów @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Burzy</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość runy <strong>Burzy</strong>, co pozwala mu komponować zaklęcia z jej użyciem, nawet jeśli nie nauczył się tej runy poprzez talent. Zapewnia również <strong>2</strong> punkty @UUID[Compendium.crucible.rules.JournalEntry.characterMechani.JournalEntryPage.proficiencies000]{Biegłości} w <strong>Czaroznawstwie żywiołów</strong>.</p>",
             "adjective": "Runy burzy"
         },
         "Strike Spellcraft": {
             "name": "Czaroznawstwo uderzenia",
-            "description": "<p>Ten przedmiot jest nasycony esencją <strong>Uderzenia</strong> czaroznawstwa. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Uderzenie</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
+            "description": "<p>Ten przedmiot jest nasycony esencją czaroznawstwa <strong>Uderzenie</strong>. Podczas noszenia posiadacz instynktownie zyskuje znajomość gestu <strong>Uderzenie</strong>, co pozwala mu komponować zaklęcia z jego użyciem, nawet jeśli nie nauczył się tego gestu poprzez talent.</p>",
             "adjective": "Uderzenia"
         },
         "Surge Spellcraft": {
@@ -798,7 +798,7 @@
         },
         "Unshakeable": {
             "name": "Niewzruszenia",
-            "description": "<p><strong>Uderzenia</strong> przeciwko twojemu @Rule[resource.health] wymagają większego nadmiaru, aby uzyskać @Rule[dice.criticalSuccess]{Trafienie krytyczne}. @Rule[dice.criticalSuccessThreshold]{Próg krytycznego sukcesu} jest zwiększany o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Aby <strong>uderzenie</strong> wymierzone w twoje @Rule[resource.health] zakończyło się @Rule[dice.criticalSuccess]{trafieniem krytycznym}, jego wynik musi przewyższyć obronę o większą wartość. Każdy <strong>stopień</strong> tego przyrostka I podnosi @Rule[dice.criticalSuccessThreshold]{próg krytycznego sukcesu} o 1.</p>",
             "adjective": "Niewzruszenia"
         },
         "Vicious": {
@@ -808,12 +808,12 @@
         },
         "Void Conversion": {
             "name": "Konwersja pustki",
-            "description": "<p>Część obrażeń zadawanych przez ataki tą bronią jest przekształcana w obrażenia typu <strong>Pustka</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego przedrostka konwertują 100% obrażeń broni na <strong>Pustkę</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
-            "adjective": "Próżni"
+            "description": "<p>Część obrażeń zadawanych uderzeniami tą bronią jest przekształcana w obrażenia typu <strong>Pustka</strong>. Proporcja konwersji zależy od <strong>Stopnia</strong> tego przyrostka I.</p><ul><li><p><strong>Stopień 1:</strong> 33% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 2:</strong> 66% obrażeń ulega konwersji</p></li><li><p><strong>Stopień 3:</strong> 100% obrażeń ulega konwersji</p></li></ul><h3 class=\"divider\">Uwagi do playtestu</h3><p>Infrastruktura umożliwiająca podział pojedynczego ataku na wiele typów obrażeń jeszcze nie istnieje. Do czasu jej wprowadzenia wszystkie stopnie tego afiksu konwertują 100% obrażeń broni na <strong>Pustkę</strong>. Gdy obsługa wielu typów obrażeń zostanie zaimplementowana, niższe stopnie będą konwertować jedynie część całkowitych obrażeń, pozostawiając resztę jako pierwotny typ obrażeń broni.</p>",
+            "adjective": "Pustki"
         },
         "Void Damage": {
             "name": "Obrażeń od pustki",
-            "description": "<p>Dodaje obrażenia typu <strong>Pustka</strong> do ataków wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Pustka</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Pustkę</strong>.</p>",
+            "description": "<p>Dodaje obrażenia typu <strong>Pustka</strong> do uderzeń wykonywanych tą bronią. Dodatkowe obrażenia wynoszą 2 za każdy <strong>Stopień</strong> tego przyrostka II.</p><h3 class=\"divider\">Uwagi do playtestu</h3><p>Obecnie premia ta jest stosowana jako stałe dodatkowe obrażenia typu bazowego broni. W przyszłej aktualizacji będzie zadawać obrażenia jako <strong>Pustka</strong>, sprawdzane oddzielnie względem odporności celu na <strong>Pustkę</strong>.</p>",
             "adjective": "Nicości"
         },
         "Void Resistance": {
@@ -828,7 +828,7 @@
         },
         "Wilderness": {
             "name": "Dzicz",
-            "description": "<p>Zwiększa <strong>premię do Zaklinania</strong> przy testach umiejętności @Rule[skill.wilderness] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
+            "description": "<p>Zwiększa <strong>premię z zaklinania</strong> przy testach umiejętności @Rule[skill.wilderness] o 1 za każdy <strong>Stopień</strong> tego przyrostka I.</p>",
             "adjective": "Dziczy"
         }
     },

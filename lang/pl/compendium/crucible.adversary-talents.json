@@ -124,7 +124,7 @@
             "actions": {
                 "Buck": {
                     "name": "Wierzgnięcie",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wykonuje dwa ataki @Rule[action.natural]{Naturalne} kopytami na pojedynczy cel znajdujący się za nim. Atak ten jest @Rule[action.difficult] i w przypadku trafienia zadaje <strong>obrażenia obuchowe</strong>.</p><p>W przypadku uzyskania wyniku @Rule[dice.criticalSuccess] cel otrzymuje stan @Condition[prone].</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wykonuje dwa ataki @Rule[action.natural]{Naturalne} kopytami na pojedynczy cel znajdujący się za nim. Uderzenie jest @Rule[action.difficult]{trudne} i w przypadku trafienia zadaje <strong>obrażenia obuchowe</strong>.</p><p>W przypadku uzyskania wyniku @Rule[dice.criticalSuccess] cel otrzymuje stan @Condition[prone].</p>",
                     "effects": [
                         {
                             "name": "Wierzgnięcie"
@@ -257,7 +257,7 @@
                 "Corrupting Death Burst": {
                     "name": "Niszczycielski wybuch śmierci",
                     "condition": "Stworzenie staje się martwe.",
-                    "description": "<p>Gdy @ref[actor.name]{stworzenie} uzyska stan @Condition[dead], eksploduje, wyrzucając chmurę zarodników, które zadają obrażenia <strong>od rozkładu</strong>, atakując @Rule[defense.fortitude] wszystkich pobliskich stworzeń, którym nie uda się oprzeć się temu efektowi, a w przypadku trafienia krytycznego nakładając na nie stan @Condition[decaying] na <strong>3 rundy</strong>.</p>",
+                    "description": "<p>Gdy @ref[actor.name]{stworzenie} zyskuje stan @Condition[dead], eksploduje, uwalniając chmurę zarodników. Zarodniki atakują @Rule[defense.fortitude] wszystkich pobliskich stworzeń. Tym, które nie zdołają się oprzeć, zadają obrażenia od <strong>zepsucia</strong>, a w razie krytycznego sukcesu nakładają na nie stan @Condition[decaying] na <strong>3 rundy</strong>.</p>",
                     "effects": [
                         {
                             "name": "Niszczycielski wybuch śmierci"
@@ -478,7 +478,7 @@
             "actions": {
                 "Flanking Maneuver": {
                     "name": "Manewr oskrzydlający",
-                    "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                    "description": "<p>@ref[actor.name]{Towarzysz} wyprowadza precyzyjne uderzenie przeciwko przeciwnikowi, który jest związany walką z jego panem. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
                     "effects": [
                         {
                             "name": "Manewr oskrzydlający"
@@ -750,7 +750,7 @@
             "actions": {
                 "Noxious Spray": {
                     "name": "Rozprysk trucizny",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wyzwala toksyczny strumień o zasięgu 30 stóp i szerokości 4 stóp, atakując @Rule[defense.reflex] każdego celu znajdującego się na tej ścieżce i zadając <strong>trujące</strong> obrażenia.</p><p>W przypadku @Rule[dice.criticalSuccess]{Trafienia krytycznego} atak powoduje wystąpienie stanu @Condition[poisoned] przez <strong>3 tury</strong>.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wyzwala toksyczny strumień o zasięgu 30 stóp i szerokości 4 stóp, atakując @Rule[defense.reflex] każdego celu znajdującego się na tej ścieżce i zadając obrażenia od <strong>trucizny</strong>.</p><p>W przypadku @Rule[dice.criticalSuccess]{Trafienia krytycznego} atak powoduje wystąpienie stanu @Condition[poisoned] przez <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Rozprysk trucizny"
@@ -765,7 +765,7 @@
         },
         "Pack Hunter": {
             "name": "Stadny łowca",
-            "description": "<p>Ta istota poluje w stadzie, polegając na swoich sojusznikach, którzy flankują i nękają cel, aby narazić go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
+            "description": "<p>Ta istota poluje w stadzie. Jej sojusznicy oskrzydlają i nękają cel, narażając go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
         },
         "Petrifying Cloud": {
             "name": "Petryfikujący obłok",
@@ -797,7 +797,7 @@
         },
         "Pouncing Strike": {
             "name": "Atak z wyskoku",
-            "description": "<p>Stworzenie to rzuca się do przodu, wykorzystując całą swoją masę do wykonania skoku i ataku.</p>",
+            "description": "<p>Stworzenie rzuca się do przodu, wkładając cały swój ciężar w uderzenie z wyskoku.</p>",
             "actions": {
                 "Pouncing Strike": {
                     "name": "Atak z wyskoku",
@@ -895,7 +895,7 @@
             "actions": {
                 "Sacrifice Self": {
                     "name": "Poświęcenie siebie",
-                    "condition": "Pobliskiego sojusznika atakuje wróg.",
+                    "condition": "Pobliski sojusznik staje się celem wrogiej akcji.",
                     "description": "<p>@ref[actor.name]{Stworzenie} reaguje, wykonując @Rule[action.movement]{ruch} do wartości swojego @Rule[movement.stride]{Biegu}, by stanąć między pobliskim sojusznikiem a dostrzegalnym źródłem zagrożenia.</p><p>@ref[actor.name]{Stworzenie} ginie w wyniku poświęcenia i zyskuje stan @Condition[dead]. Akcja, na którą zareagowało, nie wywiera żadnych skutków na pierwotny cel.</p>",
                     "effects": [
                         {
@@ -988,7 +988,7 @@
         },
         "Summoned": {
             "name": "Przywołany",
-            "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
         },
         "Sunlight Weakness": {
             "name": "Podatność na światło słoneczne",
@@ -1090,7 +1090,7 @@
         },
         "Thrash": {
             "name": "Szarpanina",
-            "description": "<p>Gdy @ref[actor.name]{stworzenie} obezwładni wroga, zacznie go brutalnie okładać, zadając mu potężne ciosy.</p>",
+            "description": "<p>Gdy @ref[actor.name]{stworzenie} unieruchomi wroga, zacznie go brutalnie okładać, zadając mu potężne ciosy.</p>",
             "actions": {
                 "Thrash": {
                     "name": "Szarpanina",

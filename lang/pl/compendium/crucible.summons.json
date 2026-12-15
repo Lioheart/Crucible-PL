@@ -2,8 +2,8 @@
     "label": "Przywołania",
     "folders": {
         "Talents": "Talenty",
-        "Gesture: Create": "Gest: Tworzenie",
-        "Gesture: Conjure": "Gest: Wywołanie",
+        "Gesture: Create": "Gest: Wytwór",
+        "Gesture: Conjure": "Gest: Przywoływanie",
         "Beastmaster": "Władca bestii"
     },
     "entries": {
@@ -239,7 +239,7 @@
                 },
                 "Hamstring": {
                     "name": "Podcinanie",
-                    "description": "<p>Używasz broni białej, aby uderzyć w nogi przeciwnika i unieruchomić go.</p>",
+                    "description": "<p>Bronią zadającą obrażenia cięte uderzasz przeciwnika w nogi, by utrudnić mu poruszanie się.</p>",
                     "actions": {
                         "Hamstring": {
                             "name": "Podcinanie",
@@ -390,7 +390,7 @@
                     "actions": {
                         "Flanking Maneuver": {
                             "name": "Manewr oskrzydlający",
-                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "description": "<p>@ref[actor.name]{Towarzysz} wyprowadza precyzyjne uderzenie przeciwko przeciwnikowi, który jest związany walką z jego panem. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
                             "effects": [
                                 {
                                     "name": "Manewr oskrzydlający"
@@ -414,7 +414,7 @@
             "items": {
                 "Pouncing Strike": {
                     "name": "Atak z wyskoku",
-                    "description": "<p>Stworzenie to rzuca się do przodu, wykorzystując całą swoją masę do wykonania skoku i ataku.</p>",
+                    "description": "<p>Stworzenie rzuca się do przodu, wkładając cały swój ciężar w uderzenie z wyskoku.</p>",
                     "actions": {
                         "Pouncing Strike": {
                             "name": "Atak z wyskoku",
@@ -429,7 +429,7 @@
                 },
                 "Pack Hunter": {
                     "name": "Stadny łowca",
-                    "description": "<p>Ta istota poluje w stadzie, polegając na swoich sojusznikach, którzy flankują i nękają cel, aby narazić go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
+                    "description": "<p>Ta istota poluje w stadzie. Jej sojusznicy oskrzydlają i nękają cel, narażając go na dalsze obrażenia.</p><p>Ta istota podwaja liczbę @Rule[dice.boon]{Korzyści} przyznawanych za atakowanie wroga ze stanem @Condition[flanked].</p>"
                 },
                 "Darkvision": {
                     "name": "Widzenie w ciemności",
@@ -478,7 +478,7 @@
                     "actions": {
                         "Flanking Maneuver": {
                             "name": "Manewr oskrzydlający",
-                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "description": "<p>@ref[actor.name]{Towarzysz} wyprowadza precyzyjne uderzenie przeciwko przeciwnikowi, który jest związany walką z jego panem. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
                             "effects": [
                                 {
                                     "name": "Manewr oskrzydlający"
@@ -560,7 +560,7 @@
                     "actions": {
                         "Flanking Maneuver": {
                             "name": "Manewr oskrzydlający",
-                            "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                            "description": "<p>@ref[actor.name]{Towarzysz} wyprowadza precyzyjne uderzenie przeciwko przeciwnikowi, który jest związany walką z jego panem. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
                             "effects": [
                                 {
                                     "name": "Manewr oskrzydlający"
@@ -603,7 +603,7 @@
                 },
                 "Gesture: Ray": {
                     "name": "Gest: Promień",
-                    "description": "Nauczysz się gestu Promienia, który pozwoli ci skupić energię tajemną w postaci skoncentrowanej linii."
+                    "description": "<p>Skupiasz magiczną moc <strong>runy</strong> w jednym punkcie i uwalniasz ją w postaci wiązki.</p><p>Moc gestu <strong>Promień</strong> zależy od twojej <strong>Mądrości</strong>. Promień biegnie od ciebie w linii o szerokości <strong>1 stopy</strong> i długości <strong>30 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>4 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Acid Absorption": {
                     "name": "Absorpcja kwasu",
@@ -615,11 +615,11 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
-                    "description": "Opanowujesz Rune Ziemi, co pozwala ci kontrolować siły tektoniczne i korozyjne.",
+                    "description": "<p>Uporządkowana siła żywiołu ziemi odpowiada za materię fizyczną. Runa <strong>Ziemi</strong> włada minerałami, metalami, glebą i innymi substancjami materialnymi.</p><p>Runa <strong>Ziemi</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od kwasu</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Burzy</strong>.</p>",
                     "actions": {
                         "Mould": {
                             "name": "Formowanie",
@@ -641,7 +641,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -662,7 +662,7 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Earthen Claw": {
                     "name": "Ziemski pazur",
@@ -670,11 +670,11 @@
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
-                    "description": "<p>Siła uporządkowana żywiołu ziemi, odpowiedzialna za materię fizyczną. Runa Ziemi rządzi zdrowiem i sprawami związanymi z rozwojem biologicznym. Jej przeciwieństwem jest chaotyczna runa Burzy.</p>\n<p>Runa Ziemi skaluje się przy użyciu <strong>Mądrości</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>kwasowe</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "description": "<p>Uporządkowana siła żywiołu ziemi odpowiada za materię fizyczną. Runa <strong>Ziemi</strong> włada minerałami, metalami, glebą i innymi substancjami materialnymi.</p><p>Runa <strong>Ziemi</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od kwasu</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Burzy</strong>.</p>",
                     "actions": {
                         "Mould": {
                             "name": "Formowanie",
@@ -696,7 +696,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -748,7 +748,7 @@
             "items": {
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Flame Claw": {
                     "name": "Płomienny pazur",
@@ -768,7 +768,7 @@
                 },
                 "Rune: Flame": {
                     "name": "Runa: Płomień",
-                    "description": "Nauczyłeś się Runy Płomienia, pozwalającej ci splatać tajemny żywioł ognia.",
+                    "description": "<p>Chaotyczna siła energii cieplnej. Runa <strong>Płomienia</strong> włada ogniem i ciepłem.</p><p>Runa <strong>Płomienia</strong> wykorzystuje <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od ognia</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest uporządkowana runa <strong>Mrozu</strong>.</p>",
                     "actions": {
                         "Enkindle": {
                             "name": "Rozpalanie",
@@ -778,7 +778,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -799,7 +799,7 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Elemental Armor": {
                     "name": "Pancerz żywiołów",
@@ -811,11 +811,11 @@
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Flame": {
                     "name": "Runa: Płomień",
-                    "description": "<p>Chaotyczna siła żywiołowej energii cieplnej. Runa Płomienia rządzi ogniem i ciepłem. Jej przeciwieństwem jest uporządkowana runa Mrozu.</p>\n<p>Runa Płomienia skaluje się w oparciu o <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje <strong>ogniste</strong> obrażenia <strong>Zdrowiu</strong>.</p>",
+                    "description": "<p>Chaotyczna siła energii cieplnej. Runa <strong>Płomienia</strong> włada ogniem i ciepłem.</p><p>Runa <strong>Płomienia</strong> wykorzystuje <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od ognia</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest uporządkowana runa <strong>Mrozu</strong>.</p>",
                     "actions": {
                         "Enkindle": {
                             "name": "Rozpalanie",
@@ -825,7 +825,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -842,7 +842,7 @@
             "actions": {
                 "Flanking Maneuver": {
                     "name": "Manewr oskrzydlający",
-                    "description": "<p>@ref[actor.name]{Towarzysz} zadaje celowy cios przeciwnikowi, z którym w danej chwili walczy jego pan. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
+                    "description": "<p>@ref[actor.name]{Towarzysz} wyprowadza precyzyjne uderzenie przeciwko przeciwnikowi, który jest związany walką z jego panem. W przypadku trafienia przeciwnik przechodzi w stan @Condition[overrun] do początku swojej następnej tury.</p>",
                     "effects": [
                         {
                             "name": "Manewr oskrzydlający"
@@ -867,7 +867,7 @@
                 },
                 "Gesture: Influence": {
                     "name": "Gest: Wpływ",
-                    "description": "<p>Uczysz się gestu Wpływu, który pozwala ci wzmocnić lub osłabić magiczne zjawisko na bliskim dystansie.</p>\n<p>Gest Wpływu to silniejsza ewolucja gestu Dotyku, zadająca więcej obrażeń lub lecząca, ale wymagająca 2 Akcji do wykonania.</p>"
+                    "description": "<p>Skupiasz magiczną moc <strong>runy</strong> w miejscu bezpośredniego kontaktu z celem. To zwykle potężniejsza odmiana podstawowego gestu <strong>Dotyk</strong>.</p><p>Moc gestu <strong>Wpływ</strong> zależy od twojej <strong>Prezencji</strong>. Wybierasz jedno sąsiadujące z tobą stworzenie. Jeśli nie oprze się zaklęciu, otrzymuje <strong>10 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Cold Absorption": {
                     "name": "Absorpcja zimna",
@@ -875,7 +875,7 @@
                 },
                 "Amorphous": {
                     "name": "Amorficzny",
-                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} może przecisnąć się przez otwór o średnicy zaledwie 1 cala bez kary do <strong>Biegu</strong>. Zyskuje premię do <strong>Uniku</strong> równą połowie swojej <strong>Wytrzymałości</strong> i jest odporne na stan @Condition[restrained].</p>"
                 },
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
@@ -893,11 +893,11 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Frost": {
                     "name": "Runa: Mróz",
-                    "description": "Nauczyłeś się Runy Mrozu, która pozwala ci kierować magicznym żywiołem lodu.",
+                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny, zamrażać je i zmieniać z powrotem w ciecz.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje obrażenia <strong>od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
                     "actions": {
                         "Condense": {
                             "name": "Kondensacja",
@@ -907,7 +907,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -929,7 +929,7 @@
                 },
                 "Amorphous": {
                     "name": "Amorficzny",
-                    "description": "<p>@ref[actor.name]{Stworzenie} może poruszać się w przestrzeni o średnicy 1 cm bez żadnych kar do swojego <strong>Biegu</strong>. Jest odporna na stan @Condition[restrained].</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} może przecisnąć się przez otwór o średnicy zaledwie 1 cala bez kary do <strong>Biegu</strong>. Zyskuje premię do <strong>Uniku</strong> równą połowie swojej <strong>Wytrzymałości</strong> i jest odporne na stan @Condition[restrained].</p>"
                 },
                 "Aqueous Transmission": {
                     "name": "Transmisja wodna",
@@ -943,7 +943,7 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Elemental Armor": {
                     "name": "Pancerz żywiołów",
@@ -955,11 +955,11 @@
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Frost": {
                     "name": "Runa: Mróz",
-                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny oraz zmieniać ich stan skupienia między ciekłym a stałym.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje <strong>Obrażenia od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
+                    "description": "<p>Uporządkowana siła wody i zimna. Runa <strong>Mrozu</strong> pozwala tworzyć wodę i inne płyny, zamrażać je i zmieniać z powrotem w ciecz.</p><p>Runa <strong>Mrozu</strong> wykorzystuje <strong>Mądrość</strong>, atakuje <strong>Wytrwałość</strong> i zadaje obrażenia <strong>od zimna</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Płomienia</strong>.</p>",
                     "actions": {
                         "Condense": {
                             "name": "Kondensacja",
@@ -969,7 +969,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -1084,7 +1084,7 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "Nauczysz się gestu Wachlarz, który pozwoli ci rzucać zaklęcia w ograniczonym łuku."
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "False Appearance": {
                     "name": "Fałszywy wygląd",
@@ -1092,7 +1092,7 @@
                 },
                 "Rune: Death": {
                     "name": "Runa: Śmierć",
-                    "description": "Uczysz się Runy Śmierci, która pozwala ci manipulować nieświętą mocą.",
+                    "description": "<p>Uporządkowana siła zniszczenia odpowiada za rozkład wszelkiej materii organicznej. Runa <strong>Śmierci</strong> włada procesami gnicia i rozpadu.</p><p>Runa <strong>Śmierci</strong> wykorzystuje <strong>Prezencję</strong>, atakuje <strong>Wytrwałość</strong> i zadaje obrażenia <strong>od zepsucia</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest chaotyczna runa <strong>Życia</strong>.</p>",
                     "actions": {
                         "Ennervate": {
                             "name": "Osłabianie",
@@ -1102,7 +1102,7 @@
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -1221,11 +1221,11 @@
                 },
                 "Gesture: Arrow": {
                     "name": "Gest: Grot",
-                    "description": "<p>Uczysz się gestu Grot, pozwalającego ci ciskać ukierunkowany pocisk mocy tajemnej w kierunku odległego celu.</p>\n<p>Gest Strzały zadaje obrażenia odpowiadające użytej Runie pojedynczemu wrogiemu celowi w zasięgu.</p>"
+                    "description": "<p>Ciskasz w odległy cel pociskiem nasyconym magiczną mocą <strong>runy</strong>.</p><p>Moc gestu <strong>Grot</strong> zależy od twojego <strong>Intelektu</strong>. Wybierasz jedno stworzenie w odległości do <strong>60 stóp</strong>. Jeśli nie oprze się zaklęciu, otrzymuje <strong>8 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Rune: Storm": {
                     "name": "Runa: Burza",
-                    "description": "Opanowujesz Runę Burzy, która pozwala ci kontrolować gwałtowne, tajemnicze wyładowania elektryczne.",
+                    "description": "<p>Chaotyczna siła czystej energii elektrycznej. Runa <strong>Burzy</strong> włada źródłami ładunków i wyładowań elektrycznych.</p><p>Runa <strong>Burzy</strong> wykorzystuje <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od elektryczności</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest uporządkowana runa <strong>Ziemi</strong>.</p>",
                     "actions": {
                         "Energize": {
                             "name": "Energetyzacja",
@@ -1243,11 +1243,11 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {
@@ -1265,7 +1265,7 @@
             "items": {
                 "Rune: Storm": {
                     "name": "Runa: Burza",
-                    "description": "<p>Chaotyczna siła surowej, elektrycznej energii. Runa Burzy zarządza źródłami energii elektrycznej i wyładowaniami elektrycznymi. Przeciwstawia się jej uporządkowana runa Ziemi.</p>\n<p>Runa Burzy skaluje się przy użyciu <strong>Intelektu</strong>, celuje w <strong>Refleks</strong> i zadaje obrażenia <strong>Elektryczne</strong> do <strong>Zdrowia</strong>.</p>",
+                    "description": "<p>Chaotyczna siła czystej energii elektrycznej. Runa <strong>Burzy</strong> włada źródłami ładunków i wyładowań elektrycznych.</p><p>Runa <strong>Burzy</strong> wykorzystuje <strong>Intelekt</strong>, atakuje <strong>Refleks</strong> i zadaje obrażenia <strong>od elektryczności</strong> zmniejszające <strong>Zdrowie</strong>. Jej przeciwieństwem jest uporządkowana runa <strong>Ziemi</strong>.</p>",
                     "actions": {
                         "Energize": {
                             "name": "Energetyzacja",
@@ -1279,7 +1279,7 @@
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Skup esencję runy w szerokim lub rozszczepionym łuku, aby trafić wiele celów znajdujących się w bliskiej odległości. W połączeniu z żywiołem Ziemi może to spowodować wyrzucenie strumienia kamieni po łuku, natomiast w połączeniu z Kinezą może wyryć cięcie przecinające wielu wrogów.</p><p>Gest Wachlarz skaluje się w oparciu o <strong>Intelekt</strong> i obejmuje stożek o kącie 120 stopni i promieniu 6 stóp, zadając 6 punktów obrażeń podstawowych w przypadku udanego ataku.</p>"
+                    "description": "<p>Nadajesz esencji <strong>runy</strong> kształt szerokiego lub rozszczepionego łuku, by trafić kilka pobliskich celów.</p><p>Moc gestu <strong>Wachlarz</strong> zależy od twojego <strong>Intelektu</strong>. Obejmuje on wycinek koła o kącie 120° i promieniu <strong>6 stóp</strong>. Celom, które nie oprą się zaklęciu, zadaje <strong>6 obrażeń podstawowych</strong>. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>3 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Voltaic Claw": {
                     "name": "Elektryczny pazur",
@@ -1291,11 +1291,11 @@
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Summoned": {
                     "name": "Przywołany",
-                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane do życia przez rzucającego zaklęcia. Jego poziom biegłości w sztuce magicznej, za pomocą której zostało przywołane, nie może przewyższać poziomu biegłości osoby, która je przywołała.</p>"
+                    "description": "<p>@ref[actor.name]{Stworzenie} zostało przywołane przez czarującego. Jego wyszkolenie w dziedzinie czaroznawstwa użytej do przywołania nie może przewyższać wyszkolenia przywołującego.</p>"
                 }
             },
             "archetype": {

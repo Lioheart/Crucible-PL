@@ -77,7 +77,7 @@
             "actions": {
                 "Caustic Phial": {
                     "name": "Fiolka z substancją żrącą",
-                    "description": "<p>@ref[name] jest rzucana, zadając natychmiastowe <strong>Osłabione</strong> obrażenia, ale powodując stan @Condition[corroding] u wszystkich wrogów w promieniu 4 stóp <strong>Wybuchu</strong>, którzy nie zdołali uniknąć ataku.</p><p>Wielkość obrażeń od korozji i czas ich trwania zależą od jakości przedmiotu @ref[name]:</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
+                    "description": "<p>Rzucasz @ref[name], zadając natychmiast <strong>osłabione</strong> obrażenia i nakładając stan @Condition[corroding] na wszystkich wrogów w promieniu 4 stóp od środka <strong>wybuchu</strong>, którzy nie unikną ataku.</p><p>Wielkość obrażeń od płonięcia i czas ich trwania zależą od jakości przedmiotu @ref[name].</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
                     "effects": [
                         {
                             "name": "Fiolka z substancją żrącą"
@@ -147,7 +147,7 @@
                 },
                 "Mechanical Weapon Training": {
                     "name": "Szkolenie z broni mechanicznej",
-                    "description": "<p>Znasz się na konstrukcji i obsłudze kusz, broni palnej i innych podobnych rodzajów uzbrojenia. Posiadasz <strong>Wyszkolenie</strong> w zakresie broni z kategorii <strong>Mechanicznej</strong>.</p>",
+                    "description": "<p>Znasz się na konstrukcji i obsłudze kusz, broni palnej i innych podobnych rodzajów uzbrojenia. W biegłości <strong>Broń mechaniczna</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Rapid Reload": {
                             "name": "Szybkie przeładowanie",
@@ -161,7 +161,7 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -190,7 +190,7 @@
                     "actions": {
                         "Erase": {
                             "name": "Wymazanie",
-                            "description": "<p>Twoja znajomość Runy Nicości pozwala ci rozplątać niewielkie dziury w strukturze istnienia, wywołując jeden z następujących efektów:</p><ul><li><p>Dokonaj dezitegracji niemagicznego przedmiotu, który trzymasz w dłoni, o wymiarach mniejszych niż 15 cm sześciennych, rozbijając go na drobny pył składający się z jego elementów składowych.</p></li><li><p>Znieczulenie zdolności odczuwania emocji u siebie lub u chętnej osoby, którą dotkniesz, powodując jej wejście w stan spokoju, stoicyzmu lub beznamiętności. Efekt ten może być utrzymywany tak długo, jak długo nie wykonasz żadnej kolejnej <strong>Akcji</strong>.</p></li><li><p>Osłabia moc źródła światła, zmniejszając jego widoczny promień o połowę, dopóki utrzymujesz z nim fizyczny kontakt. W danym momencie można osłabić w ten sposób tylko jedno źródło światła.</p></li></ul><p>Wymazanie może wpływać tylko na stworzenia lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Dzięki znajomości Runy Nicości możesz tworzyć drobne wyrwy w tkance rzeczywistości. Wybierz jeden z poniższych efektów.</p><ul><li><p>Obróć trzymany w dłoni niemagiczny przedmiot w drobny pył złożony z jego składników. Przedmiot musi być mniejszy od sześcianu o boku 6 cali.</p></li><li><p>Stłum emocje u siebie lub u istoty, której dotykasz za jej zgodą. Cel staje się spokojny, niewzruszony lub obojętny. Możesz podtrzymywać efekt do chwili wykonania kolejnej <strong>Akcji</strong>.</p></li><li><p>Przyćmij źródło światła. Dopóki go dotykasz, promień oświetlanego obszaru zmniejsza się o połowę. W danej chwili możesz w ten sposób przyćmić tylko jedno źródło światła.</p></li></ul><p>Wymazanie działa tylko na stworzenia lub przedmioty, których możesz dotknąć. Możesz też spróbować wykorzystać tę moc w podobny sposób. O skuteczności takiej próby decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -249,7 +249,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -260,7 +260,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -272,12 +272,12 @@
                 "Gem Of Conjured Flame": {
                     "name": "Klejnot wywołanego płomienia",
                     "description": {
-                        "public": "<p>Wszechstronny, surowo oszlifowany klejnot nasycony energiami żywiołów. Po rzuceniu klejnot ten rozbija się i przywołuje ducha żywiołu, który pozostaje pod kontrolą osoby, która go rozbiła. Jego jakość decyduje o poziomie przywołanego żywiołaka.</p>"
+                        "public": "<p>Zgrubnie oszlifowany, wielościenny klejnot nasycony energią żywiołów. Po rzuceniu roztrzaskuje się i przywołuje ducha żywiołu, którym kieruje osoba, która rozbiła klejnot. Od jakości klejnotu zależy poziom przywołanego żywiołaka.</p>"
                     },
                     "actions": {
                         "Summon Flame Elemental": {
                             "name": "Przywołanie żywiołaka ognia",
-                            "description": "<p>@ref[name] rozbija się w wybuchu płomieni, pozostawiając po sobie ognistego żywiołaka. Żywiołaki przywołane przez ten klejnot pozostają w grze przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość - </strong>Żaden żywiołak nie zostaje przywołany</p></li><li><p><strong>Standardowa jakość</strong>- Cząstka żywiołów</p></li><li><p><strong>Dobra jakość</strong> - Duch żywiołów</p></li><li><p><strong>Wybitna jakość</strong> - Przybysz żywiołów</p></li><li><p><strong>Mistrzowska jakość - </strong>Wędrowiec żywiołów</p></li></ul>"
+                            "description": "<p>@ref[name] rozpryskuje się w błysku płomieni. W jego miejscu pojawia się żywiołak ognia, który pozostaje przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość</strong> – brak żywiołaka</p></li><li><p><strong>Standardowa jakość</strong> – Cząstka płomienia</p></li><li><p><strong>Dobra jakość</strong> – Duch ognia</p></li><li><p><strong>Wybitna jakość</strong> – Przybysz ognia</p></li><li><p><strong>Mistrzowska jakość</strong> – Płomienny wędrowiec</p></li></ul>"
                         }
                     }
                 }
@@ -306,7 +306,7 @@
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -337,12 +337,12 @@
                     }
                 },
                 "Gesture: Create": {
-                    "name": "Gest: Tworzenie",
-                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Gest Kształt skaluje się wraz z <strong>Mądrością</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha, rzucenie kolejnego zaklęcia za pomocą gestu tworzenia zastępuje poprzedniego Ducha. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować <strong>Ducha ognia</strong>.</p>"
+                    "name": "Gest: Wytwór",
+                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Skuteczność gestu Wytwór rośnie wraz z <strong>Mądrością</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha. Gdy rzucasz kolejne zaklęcie z użyciem gestu Wytwór, nowy Duch zastępuje poprzedniego. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować <strong>Ducha ognia</strong>.</p>"
                 },
                 "Talisman Weapon Training": {
                     "name": "Szkolenie z talizmanów",
-                    "description": "<p>Rozumiesz tajemnicze zastosowanie talizmanów, kul, ognisk lub innych podobnych narzędzi służących do kierowania magią lub wzmacniania zaklęć. Posiadasz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Talizmanów</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać talizmanów, kul, ognisk i podobnych przedmiotów do kierowania magią lub wzmacniania zaklęć. W biegłości <strong>Talizmany</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Refocus": {
                             "name": "Ponowne skupienie",
@@ -376,7 +376,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -388,14 +388,14 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Focusing Pearl": {
                     "name": "Perła skupienia",
                     "description": {
-                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi zdolność <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>Skupienia</strong>, z którego można skorzystać w trudnych chwilach.</p>",
-                        "private": "<p>Ten przedmiot stanowi przykład perły Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a perła ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi akcję <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>Skupienia</strong>, z którego można skorzystać w trudnych chwilach.</p>",
+                        "private": "<p>Ta perła jest przykładem drobiazgu <strong>dobrej</strong> jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można nadać dowolnemu akcesorium. Perłę można dodatkowo zakląć, nadając jej <strong>przyrostek II stopnia 1</strong>.</p>"
                     },
                     "effects": {
                         "Focusing": {
@@ -419,7 +419,7 @@
                     "actions": {
                         "Read Scroll": {
                             "name": "Czytanie zwoju",
-                            "description": "<p>Przeczytaj ten zwój zaklęcia, aby tymczasowo uzyskać wiedzę na temat jego składników magicznych na 10 minut.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
+                            "description": "<p>Czytając ten zwój zaklęcia, na 10 minut zyskujesz znajomość zawartych w nim składników czaroznawstwa.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
                             "effects": [
                                 {
                                     "name": "Czytanie zwoju"
@@ -465,7 +465,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -495,7 +495,7 @@
                 },
                 "Shield Combat Training": {
                     "name": "Szkolenie z walki tarczą",
-                    "description": "<p>Jesteś wprawiony w walce z tarczą, używając jej do uderzania przeciwników i wytrącania ich z równowagi. Masz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Tarcza</strong>.</p>",
+                    "description": "<p>Umiesz walczyć tarczą, uderzać nią przeciwników i wytrącać ich z równowagi. W biegłości <strong>Walka tarczą</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Shield Bash": {
                             "name": "Uderzenie tarczą",
@@ -554,7 +554,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -566,7 +566,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 }
             },
@@ -594,7 +594,7 @@
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -627,7 +627,7 @@
                     "actions": {
                         "Flying Kick": {
                             "name": "Kopnięcie w locie",
-                            "description": "<p><strong>Przesuń</strong> się o odległość od 3 do 6 stóp w linii prostej, aby kopnąć wroga wzmocnionym <strong>uderzeniem</strong>.</p>"
+                            "description": "<p>Wykonaj <strong>ruch</strong> o 3 do 6 stóp w linii prostej do przodu, aby kopnąć wroga, zadając mu wzmocnione <strong>uderzenie</strong>.</p>"
                         }
                     }
                 },
@@ -637,7 +637,7 @@
                 },
                 "Unarmed Combat Training": {
                     "name": "Szkolenie z walki bez broni",
-                    "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak obezwładnić lub powstrzymać przeciwników, wykorzystując swoją siłę fizyczną. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się bronią z kategorii <strong>Nieuzbrojony</strong>.</p>",
+                    "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak wykorzystać Siłę, aby obezwładnić lub unieruchomić przeciwnika. W biegłości <strong>Walka bez broni</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Grapple": {
                             "name": "Chwyt",
@@ -668,7 +668,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -679,7 +679,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -753,13 +753,13 @@
                     "actions": {
                         "Seeming": {
                             "name": "Pozorność",
-                            "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję tak długo, jak długo nie wykonujesz żadnych innych czynności wymagających <strong>koncentracji</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję dopóki nie wykonasz innej akcji zużywającej <strong>Skupienie</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
                 "Projectile Weapon Training": {
                     "name": "Szkolenie z broni miotanej",
-                    "description": "<p>Posiadasz podstawową wiedzę na temat łucznictwa i innych rodzajów broni miotanej. Nie jesteś już traktowany jako <strong>Niewyszkolony</strong> w zakresie broni z kategorii <strong>Miotanej</strong>.</p>",
+                    "description": "<p>Znasz podstawy łucznictwa i posługiwania się innymi rodzajami broni miotanej. W zakresie biegłości <strong>Broń miotana</strong> nie jesteś już traktowany jako <strong>Niewyszkolony</strong>.</p>",
                     "actions": {
                         "Quick Draw": {
                             "name": "Szybkie naciągnięcie",
@@ -801,7 +801,7 @@
                 },
                 "Thread the Needle": {
                     "name": "Nawlekanie igły",
-                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Flankowania</strong>, tak jakby był atakiem wręcz.",
+                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Oskrzydlenia</strong>, tak jakby był atakiem wręcz.",
                     "actions": {
                         "Thread the Needle": {
                             "name": "Nawlekanie igły",
@@ -835,7 +835,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -847,7 +847,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Rations": {
@@ -901,13 +901,13 @@
                     "actions": {
                         "Seeming": {
                             "name": "Pozorność",
-                            "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję tak długo, jak długo nie wykonujesz żadnych innych czynności wymagających <strong>koncentracji</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję dopóki nie wykonasz innej akcji zużywającej <strong>Skupienie</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -940,7 +940,7 @@
                 },
                 "Flash of Steel": {
                     "name": "Błysk stali",
-                    "description": "<p>Jesteś ekspertem w posługiwaniu się bronią rzucaną, która pozwala wytrącić przeciwnika z równowagi lub odsłonić go, umożliwiając kolejne ataki.</p>",
+                    "description": "<p>Jesteś ekspertem w posługiwaniu się bronią rzucaną, która pozwala wytrącić przeciwnika z równowagi lub odsłonić go, umożliwiając kolejne uderzenia.</p>",
                     "actions": {
                         "Flash of Steel": {
                             "name": "Błysk stali",
@@ -992,7 +992,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -1003,7 +1003,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1026,7 +1026,7 @@
                     "actions": {
                         "Caustic Phial": {
                             "name": "Fiolka z substancją żrącą",
-                            "description": "<p>@ref[name] jest rzucana, zadając natychmiastowe <strong>Osłabione</strong> obrażenia, ale powodując stan @Condition[corroding] u wszystkich wrogów w promieniu 4 stóp <strong>Wybuchu</strong>, którzy nie zdołali uniknąć ataku.</p><p>Wielkość obrażeń od korozji i czas ich trwania zależą od jakości przedmiotu @ref[name]:</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
+                            "description": "<p>Rzucasz @ref[name], zadając natychmiast <strong>osłabione</strong> obrażenia i nakładając stan @Condition[corroding] na wszystkich wrogów w promieniu 4 stóp od środka <strong>wybuchu</strong>, którzy nie unikną ataku.</p><p>Wielkość obrażeń od płonięcia i czas ich trwania zależą od jakości przedmiotu @ref[name].</p><ul><li><p><strong>Tandetna jakość</strong> - 2 obrażenia przez 2 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 3 obrażenia przez 3 rundy</p></li><li><p><strong>Dobra jakość</strong> – 4 obrażenia przez 4 rundy</p></li><li><p><strong>Wybitna jakość</strong> – 6 obrażeń przez 5 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 8 obrażeń przez 6 rund</p></li></ul>",
                             "effects": [
                                 {
                                     "name": "Fiolka z substancją żrącą"
@@ -1043,7 +1043,7 @@
                     "actions": {
                         "Ingest Poison": {
                             "name": "Spożycie trucizny",
-                            "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>nieszkodliwa</strong>, ale cel musi obronić się przed atakiem na swoją <strong>Wytrwałość</strong> lub stanie się @Condition[poisoned].</p><p>Wielkość obrażeń od trucizny i czas ich trwania zależą od jakości przedmiotu @ref[name]:</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażeń na 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażeń na 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń na 8 rund</p></li><li><p><strong>Wybitna jakość</strong> –  obrażeń na 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń na 12 rund</p></li></ul><p><em>Tę akcję należy wykonać po spożyciu trucizny, a nie po jej pierwszym zastosowaniu.</em></p>",
+                            "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>nieszkodliwa</strong>, ale cel musi obronić się przed atakiem na swoją <strong>Wytrwałość</strong> lub otrzyma stan @Condition[poisoned].</p><p>Obrażenia od trucizny i czas jej działania zależą od jakości przedmiotu @ref[name].</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażenia przez 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażenia przez 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń przez 8 rund</p></li><li><p><strong>Wybitna jakość</strong> – 8 obrażeń przez 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń przez 12 rund</p></li></ul><p><em>Tej akcji użyj dopiero w chwili spożycia trucizny. Samo jej naniesienie nie uruchamia efektu.</em></p>",
                             "effects": [
                                 {
                                     "name": "Zatruty"
@@ -1095,7 +1095,7 @@
             "actions": {
                 "Flaming Arrow": {
                     "name": "Płonąca strzała",
-                    "description": "<p>Wystrzeliwujesz <strong>Wzmocniony</strong> atak dystansowy przy użyciu broni <strong>Miotanej</strong>, która zadaje obrażenia od <strong>Ognia</strong> przy uderzeniu.</p>"
+                    "description": "<p>Wykonujesz <strong>wzmocnione</strong> uderzenie dystansowe bronią <strong>miotaną</strong>. Przy trafieniu zadajesz obrażenia od <strong>ognia</strong>.</p>"
                 }
             }
         },
@@ -1118,7 +1118,7 @@
             "actions": {
                 "Flying Kick": {
                     "name": "Kopnięcie w locie",
-                    "description": "<p><strong>Przesuń</strong> się o odległość od 3 do 6 stóp w linii prostej, aby kopnąć wroga wzmocnionym <strong>uderzeniem</strong>.</p>"
+                    "description": "<p>Wykonaj <strong>ruch</strong> o 3 do 6 stóp w linii prostej do przodu, aby kopnąć wroga, zadając mu wzmocnione <strong>uderzenie</strong>.</p>"
                 }
             }
         },
@@ -1139,7 +1139,7 @@
             "actions": {
                 "Summon Flame Elemental": {
                     "name": "Przywołanie żywiołaka ognia",
-                    "description": "<p>@ref[name] rozbija się w wybuchu płomieni, pozostawiając po sobie ognistego żywiołaka. Żywiołaki przywołane przez ten klejnot pozostają w grze przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość - </strong>Żaden żywiołak nie zostaje przywołany</p></li><li><p><strong>Standardowa jakość</strong>- Cząstka żywiołów</p></li><li><p><strong>Dobra jakość</strong> - Duch żywiołów</p></li><li><p><strong>Wybitna jakość</strong> - Przybysz żywiołów</p></li><li><p><strong>Mistrzowska jakość - </strong>Wędrowiec żywiołów</p></li></ul>"
+                    "description": "<p>@ref[name] rozpryskuje się w błysku płomieni. W jego miejscu pojawia się żywiołak ognia, który pozostaje przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość</strong> – brak żywiołaka</p></li><li><p><strong>Standardowa jakość</strong> – Cząstka płomienia</p></li><li><p><strong>Dobra jakość</strong> – Duch ognia</p></li><li><p><strong>Wybitna jakość</strong> – Przybysz ognia</p></li><li><p><strong>Mistrzowska jakość</strong> – Płomienny wędrowiec</p></li></ul>"
                 }
             }
         },
@@ -1150,7 +1150,7 @@
             "name": "Gest: Aspekt"
         },
         "Gesture: Create": {
-            "name": "Gest: Tworzenie"
+            "name": "Gest: Wytwór"
         },
         "Gesture: Fan": {
             "name": "Gest: Wachlarz"
@@ -1173,7 +1173,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -1243,7 +1243,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -1254,7 +1254,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1316,7 +1316,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -1393,7 +1393,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -1404,7 +1404,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1438,7 +1438,7 @@
                 },
                 "Mechanical Weapon Training": {
                     "name": "Szkolenie z broni mechanicznej",
-                    "description": "<p>Znasz się na konstrukcji i obsłudze kusz, broni palnej i innych podobnych rodzajów uzbrojenia. Posiadasz <strong>Wyszkolenie</strong> w zakresie broni z kategorii <strong>Mechanicznej</strong>.</p>",
+                    "description": "<p>Znasz się na konstrukcji i obsłudze kusz, broni palnej i innych podobnych rodzajów uzbrojenia. W biegłości <strong>Broń mechaniczna</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Rapid Reload": {
                             "name": "Szybkie przeładowanie",
@@ -1452,7 +1452,7 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -1497,7 +1497,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -1508,7 +1508,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1578,7 +1578,7 @@
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -1604,17 +1604,17 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję runy do swojego ciała, wzmacniając swoją fizyczną formę lub psychikę.</p><p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej dostrojony do rodzaju obrażeń zadawanych przez runę używaną w twoim zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten rodzaj obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego rodzaju.</p><p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt, rzucenie innego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt. Gest ten wymaga użycia <strong>1 ręki</strong> i ma podstawowy koszt <strong>2 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Wlewasz esencję runy do swojego ciała, wzmacniając swoją fizyczną formę lub psychikę.</p><p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej dostrojony do rodzaju obrażeń zadawanych przez runę używaną w twoim zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten rodzaj obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego rodzaju.</p><p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt, rzucenie innego zaklęcia przy użyciu gestu Aspekt zastępuje poprzedni efekt. Gest ten wymaga użycia <strong>1 ręki</strong> i ma podstawowy koszt <strong>2 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
                 },
                 "Gesture: Fan": {
                     "name": "Gest: Wachlarz",
-                    "description": "<p>Kształtujesz esencję runy w szeroki lub rozbity łuk, aby uderzyć wiele celów znajdujących się w bliskiej odległości. </p><p>Gest wachlarza skaluje się przy użyciu <strong>Intelektu</strong> i obejmuje łuk 120 stopni o promieniu 6 stóp. Zadaje <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Kształtujesz esencję runy w szeroki lub rozbity łuk, aby uderzyć wiele celów znajdujących się w bliskiej odległości. </p><p>Gest Wachlarz skaluje się przy użyciu <strong>Intelektu</strong> i obejmuje łuk 120 stopni o promieniu 6 stóp. Zadaje <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Dagger": {
                     "name": "Sztylet",
@@ -1642,7 +1642,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1654,18 +1654,18 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Gem Of Conjured Flame": {
                     "name": "Klejnot wywołanego płomienia",
                     "description": {
-                        "public": "<p>Wszechstronny, surowo oszlifowany klejnot nasycony energiami żywiołów. Po rzuceniu klejnot ten rozbija się i przywołuje ducha żywiołu, który pozostaje pod kontrolą osoby, która go rozbiła. Jego jakość decyduje o poziomie przywołanego żywiołaka.</p>"
+                        "public": "<p>Zgrubnie oszlifowany, wielościenny klejnot nasycony energią żywiołów. Po rzuceniu roztrzaskuje się i przywołuje ducha żywiołu, którym kieruje osoba, która rozbiła klejnot. Od jakości klejnotu zależy poziom przywołanego żywiołaka.</p>"
                     },
                     "actions": {
                         "Summon Flame Elemental": {
                             "name": "Przywołanie żywiołaka ognia",
-                            "description": "<p>@ref[name] rozbija się w wybuchu płomieni, pozostawiając po sobie ognistego żywiołaka. Żywiołaki przywołane przez ten klejnot pozostają w grze przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość - </strong>Żaden żywiołak nie zostaje przywołany</p></li><li><p><strong>Standardowa jakość</strong>- Cząstka żywiołów</p></li><li><p><strong>Dobra jakość</strong> - Duch żywiołów</p></li><li><p><strong>Wybitna jakość</strong> - Przybysz żywiołów</p></li><li><p><strong>Mistrzowska jakość - </strong>Wędrowiec żywiołów</p></li></ul>"
+                            "description": "<p>@ref[name] rozpryskuje się w błysku płomieni. W jego miejscu pojawia się żywiołak ognia, który pozostaje przez 6 rund (1 minutę).</p><ul><li><p><strong>Tandetna jakość</strong> – brak żywiołaka</p></li><li><p><strong>Standardowa jakość</strong> – Cząstka płomienia</p></li><li><p><strong>Dobra jakość</strong> – Duch ognia</p></li><li><p><strong>Wybitna jakość</strong> – Przybysz ognia</p></li><li><p><strong>Mistrzowska jakość</strong> – Płomienny wędrowiec</p></li></ul>"
                         }
                     }
                 },
@@ -1743,7 +1743,7 @@
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -1776,7 +1776,7 @@
                 },
                 "Talisman Weapon Training": {
                     "name": "Szkolenie z talizmanów",
-                    "description": "<p>Rozumiesz tajemnicze zastosowanie talizmanów, kul, ognisk lub innych podobnych narzędzi służących do kierowania magią lub wzmacniania zaklęć. Posiadasz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Talizmanów</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać talizmanów, kul, ognisk i podobnych przedmiotów do kierowania magią lub wzmacniania zaklęć. W biegłości <strong>Talizmany</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Refocus": {
                             "name": "Ponowne skupienie",
@@ -1786,7 +1786,7 @@
                 },
                 "Gesture: Influence": {
                     "name": "Gest: Wpływ",
-                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu dotyku. </p><p>Gest wpływu skaluje się przy użyciu <strong>Prezencji</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu Dotyk. </p><p>Gest Wpływ skaluje się przy użyciu <strong>Prezencji</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Clarify Intent": {
                     "name": "Wyjaśnienie intencji",
@@ -1852,7 +1852,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -1863,7 +1863,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1915,7 +1915,7 @@
                 },
                 "Talisman Weapon Training": {
                     "name": "Szkolenie z talizmanów",
-                    "description": "<p>Rozumiesz tajemnicze zastosowanie talizmanów, kul, ognisk lub innych podobnych narzędzi służących do kierowania magią lub wzmacniania zaklęć. Posiadasz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Talizmanów</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać talizmanów, kul, ognisk i podobnych przedmiotów do kierowania magią lub wzmacniania zaklęć. W biegłości <strong>Talizmany</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Refocus": {
                             "name": "Ponowne skupienie",
@@ -1943,7 +1943,7 @@
                 },
                 "Gesture: Influence": {
                     "name": "Gest: Wpływ",
-                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu dotyku. </p><p>Gest wpływu skaluje się przy użyciu <strong>Prezencji</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu Dotyk. </p><p>Gest Wpływ skaluje się przy użyciu <strong>Prezencji</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Diplomacy Novice": {
                     "name": "Nowicjusz dyplomacji",
@@ -1955,7 +1955,7 @@
                     "actions": {
                         "Motivate": {
                             "name": "Motywowanie",
-                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady rządzące magią, będzie świadome twoich działań. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, co pozwoli ci je dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywacja może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady czaroznawstwa, zdaje sobie sprawę z tego, co robisz. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, które pozwoli ci się dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywowanie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -1986,7 +1986,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -1998,7 +1998,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Healing Elixir": {
@@ -2016,8 +2016,8 @@
                 "Focusing Pearl": {
                     "name": "Perła skupienia",
                     "description": {
-                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi zdolność <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>Skupienia</strong>, z którego można skorzystać w trudnych chwilach.</p>",
-                        "private": "<p>Ten przedmiot stanowi przykład perły Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a perła ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi akcję <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>Skupienia</strong>, z którego można skorzystać w trudnych chwilach.</p>",
+                        "private": "<p>Ta perła jest przykładem drobiazgu <strong>dobrej</strong> jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można nadać dowolnemu akcesorium. Perłę można dodatkowo zakląć, nadając jej <strong>przyrostek II stopnia 1</strong>.</p>"
                     },
                     "effects": {
                         "Focusing": {
@@ -2090,14 +2090,14 @@
                     "actions": {
                         "Intercept": {
                             "name": "Przechwycenie",
-                            "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
+                            "condition": "Wróg wchodzi w zasięg twojego Zaangażowania lub przez niego przechodzi.",
                             "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                         }
                     }
                 },
                 "Unarmed Combat Training": {
                     "name": "Szkolenie z walki bez broni",
-                    "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak obezwładnić lub powstrzymać przeciwników, wykorzystując swoją siłę fizyczną. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się bronią z kategorii <strong>Nieuzbrojony</strong>.</p>",
+                    "description": "<p>Znasz podstawy sztuk walki i walki wręcz. Wiesz, jak wykorzystać Siłę, aby obezwładnić lub unieruchomić przeciwnika. W biegłości <strong>Walka bez broni</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Grapple": {
                             "name": "Chwyt",
@@ -2123,7 +2123,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -2192,7 +2192,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -2203,7 +2203,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -2243,14 +2243,14 @@
                     "actions": {
                         "Intercept": {
                             "name": "Przechwycenie",
-                            "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
+                            "condition": "Wróg wchodzi w zasięg twojego Zaangażowania lub przez niego przechodzi.",
                             "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                         }
                     }
                 },
                 "Light Weapon Training": {
                     "name": "Szkolenie z broni lekkiej",
-                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Jesteś <strong>Wyszkolony</strong> w posługiwaniu się wszystkimi rodzajami broni z kategorii broni <strong>Lekkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak płynnie posługiwać się bronią lekką, wykazując się dużą zwinnością i gracją w walce. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń lekka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Lunge": {
                             "name": "Wykrok",
@@ -2335,7 +2335,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -2347,7 +2347,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Healing Elixir": {
@@ -2398,7 +2398,7 @@
             "actions": {
                 "Intercept": {
                     "name": "Przechwycenie",
-                    "condition": "Wróg wkracza w obszar twojego zasięgu działania lub przechodzi przez niego.",
+                    "condition": "Wróg wchodzi w zasięg twojego Zaangażowania lub przez niego przechodzi.",
                     "description": "<p>Zagradzasz drogę wrogowi, który wchodzi w twój zasięg Zaangażowania. Natychmiast pokonujesz odległość do wartości swojego <strong>Biegu</strong>, aby stanąć mu na drodze.</p><p>Jeśli wróg opuści twój zasięg Zaangażowania lub zaatakuje inną istotę podczas swojej tury, możesz wykonać przeciw niemu akcję <strong>@Action[default reactiveStrike]</strong>.</p>"
                 }
             }
@@ -2467,7 +2467,7 @@
             "items": {
                 "Projectile Weapon Training": {
                     "name": "Szkolenie z broni miotanej",
-                    "description": "<p>Posiadasz podstawową wiedzę na temat łucznictwa i innych rodzajów broni miotanej. Nie jesteś już traktowany jako <strong>Niewyszkolony</strong> w zakresie broni z kategorii <strong>Miotanej</strong>.</p>",
+                    "description": "<p>Znasz podstawy łucznictwa i posługiwania się innymi rodzajami broni miotanej. W zakresie biegłości <strong>Broń miotana</strong> nie jesteś już traktowany jako <strong>Niewyszkolony</strong>.</p>",
                     "actions": {
                         "Quick Draw": {
                             "name": "Szybkie naciągnięcie",
@@ -2509,13 +2509,13 @@
                     "actions": {
                         "Flaming Arrow": {
                             "name": "Płonąca strzała",
-                            "description": "<p>Wystrzeliwujesz <strong>Wzmocniony</strong> atak dystansowy przy użyciu broni <strong>Miotanej</strong>, która zadaje obrażenia od <strong>Ognia</strong> przy uderzeniu.</p>"
+                            "description": "<p>Wykonujesz <strong>wzmocnione</strong> uderzenie dystansowe bronią <strong>miotaną</strong>. Przy trafieniu zadajesz obrażenia od <strong>ognia</strong>.</p>"
                         }
                     }
                 },
                 "Thread the Needle": {
                     "name": "Nawlekanie igły",
-                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Flankowania</strong>, tak jakby był atakiem wręcz.",
+                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Oskrzydlenia</strong>, tak jakby był atakiem wręcz.",
                     "actions": {
                         "Thread the Needle": {
                             "name": "Nawlekanie igły",
@@ -2555,7 +2555,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -2567,7 +2567,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Healing Elixir": {
@@ -2598,7 +2598,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -2621,7 +2621,7 @@
             "items": {
                 "Talisman Weapon Training": {
                     "name": "Szkolenie z talizmanów",
-                    "description": "<p>Rozumiesz tajemnicze zastosowanie talizmanów, kul, ognisk lub innych podobnych narzędzi służących do kierowania magią lub wzmacniania zaklęć. Posiadasz <strong>Wyszkolenie</strong> w posługiwaniu się bronią z kategorii <strong>Talizmanów</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać talizmanów, kul, ognisk i podobnych przedmiotów do kierowania magią lub wzmacniania zaklęć. W biegłości <strong>Talizmany</strong> masz rangę <strong>Wyszkolony</strong>.</p>",
                     "actions": {
                         "Refocus": {
                             "name": "Ponowne skupienie",
@@ -2658,8 +2658,8 @@
                     }
                 },
                 "Gesture: Create": {
-                    "name": "Gest: Tworzenie",
-                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Gest Kształt skaluje się wraz z <strong>Mądrością</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha, rzucenie kolejnego zaklęcia za pomocą gestu tworzenia zastępuje poprzedniego Ducha. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować <strong>Ducha ognia</strong>.</p>"
+                    "name": "Gest: Wytwór",
+                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Skuteczność gestu Wytwór rośnie wraz z <strong>Mądrością</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha. Gdy rzucasz kolejne zaklęcie z użyciem gestu Wytwór, nowy Duch zastępuje poprzedniego. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować <strong>Ducha ognia</strong>.</p>"
                 },
                 "Rune: Earth": {
                     "name": "Runa: Ziemia",
@@ -2714,7 +2714,7 @@
                 "Wetskin": {
                     "name": "Bukłak",
                     "description": {
-                        "public": "<p>Skórzany bukłak, który można przymocować do paska lub na zewnątrz plecaka, co zapewnia wygodę użytkowania. Pomieści 0,5 litra płynu.</p>"
+                        "public": "<p>Bukłak obszyty skórą. Można go przypiąć do pasa lub do plecaka, żeby mieć go pod ręką. Mieści 26 uncji płynu.</p>"
                     }
                 },
                 "Torch": {
@@ -2725,7 +2725,7 @@
                     "actions": {
                         "Light Torch": {
                             "name": "Zapalenie pochodni",
-                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                            "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                             "effects": [
                                 {
                                     "name": "Pochodnia"
@@ -2754,7 +2754,7 @@
                 },
                 "Heavy Weapon Training": {
                     "name": "Szkolenie z broni ciężkiej",
-                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Jesteś <strong>Wyszkolony</strong> we wszystkich rodzajach broni z kategorii <strong>Ciężkiej</strong> i <strong>Wyważonej</strong>.</p>",
+                    "description": "<p>Wiesz, jak używać ciężkiej broni, aby zadawać potężne ciosy, wkładając całą swoją siłę w każde uderzenie. Masz rangę <strong>Wyszkolony</strong> dla wszystkich rodzajów broni z kategorii <strong>Broń ciężka</strong> i <strong>Broń wyważona</strong>.</p>",
                     "actions": {
                         "Heavy Strike": {
                             "name": "Mocne uderzenie",
@@ -2825,7 +2825,7 @@
             "actions": {
                 "Ingest Poison": {
                     "name": "Spożycie trucizny",
-                    "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>nieszkodliwa</strong>, ale cel musi obronić się przed atakiem na swoją <strong>Wytrwałość</strong> lub stanie się @Condition[poisoned].</p><p>Wielkość obrażeń od trucizny i czas ich trwania zależą od jakości przedmiotu @ref[name]:</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażeń na 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażeń na 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń na 8 rund</p></li><li><p><strong>Wybitna jakość</strong> –  obrażeń na 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń na 12 rund</p></li></ul><p><em>Tę akcję należy wykonać po spożyciu trucizny, a nie po jej pierwszym zastosowaniu.</em></p>",
+                    "description": "<p>Kiedy ta toksyna zostanie spożyta lub w inny sposób dostanie się do krwiobiegu stworzenia, początkowo jest <strong>nieszkodliwa</strong>, ale cel musi obronić się przed atakiem na swoją <strong>Wytrwałość</strong> lub otrzyma stan @Condition[poisoned].</p><p>Obrażenia od trucizny i czas jej działania zależą od jakości przedmiotu @ref[name].</p><ul><li><p><strong>Tandetna jakość</strong> – 2 obrażenia przez 4 rundy</p></li><li><p><strong>Standardowa jakość</strong> – 4 obrażenia przez 6 rund</p></li><li><p><strong>Dobra jakość</strong> – 6 obrażeń przez 8 rund</p></li><li><p><strong>Wybitna jakość</strong> – 8 obrażeń przez 10 rund</p></li><li><p><strong>Mistrzowska jakość</strong> – 10 obrażeń przez 12 rund</p></li></ul><p><em>Tej akcji użyj dopiero w chwili spożycia trucizny. Samo jej naniesienie nie uruchamia efektu.</em></p>",
                     "effects": [
                         {
                             "name": "Zatruty"
@@ -2885,7 +2885,7 @@
             "actions": {
                 "Motivate": {
                     "name": "Motywowanie",
-                    "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady rządzące magią, będzie świadome twoich działań. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, co pozwoli ci je dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywacja może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady czaroznawstwa, zdaje sobie sprawę z tego, co robisz. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, które pozwoli ci się dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywowanie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -2921,7 +2921,7 @@
             "actions": {
                 "Seeming": {
                     "name": "Pozorność",
-                    "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję tak długo, jak długo nie wykonujesz żadnych innych czynności wymagających <strong>koncentracji</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Twoja znajomość Runy Iluzji pozwala ci na różne proste sposoby manipulować postrzeganiem oraz wykorzystywać cień i światło do tworzenia rozrywki lub odwracania uwagi, wywołując jeden z następujących efektów:</p><ul><li><p>Zmiana jednego aspektu własnego wyglądu fizycznego. Takie zmiany mogą obejmować modyfikację brzmienia głosu, zmianę koloru oczu, pojawienie się iluzorycznych rogów lub wydanie się nieco wyższym lub niższym. Zmiana utrzymuje się do momentu odpoczynku lub wprowadzenia innej zmiany i może zostać zweryfikowana jako iluzoryczna poprzez fizyczną kontrolę.</p></li><li><p>Manifestuj przekonującą rekonstrukcję krótkiego dźwięku lub pojedynczego zapachu, który możesz wyraźnie przypomnieć sobie. Iluzja pochodzi z Twojej pozycji i trwa 10 sekund. Możesz kontrolować głośność dźwięku lub intensywność zapachu, aby były one wyczuwalne w zasięgu do 60 stóp lub krótszym.</p></li><li><p>Oddziel swój cień od swojej postaci, kontrolując jego ruchy niezależnie od swoich. Możesz utrzymać tę iluzję dopóki nie wykonasz innej akcji zużywającej <strong>Skupienie</strong>.</p></li></ul><p>Pozorność może wpływać tylko na stworzenia lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -2930,7 +2930,7 @@
             "actions": {
                 "Propel": {
                     "name": "Napędzanie",
-                    "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>Prezencji</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -2957,7 +2957,7 @@
             "actions": {
                 "Erase": {
                     "name": "Wymazanie",
-                    "description": "<p>Twoja znajomość Runy Nicości pozwala ci rozplątać niewielkie dziury w strukturze istnienia, wywołując jeden z następujących efektów:</p><ul><li><p>Dokonaj dezitegracji niemagicznego przedmiotu, który trzymasz w dłoni, o wymiarach mniejszych niż 15 cm sześciennych, rozbijając go na drobny pył składający się z jego elementów składowych.</p></li><li><p>Znieczulenie zdolności odczuwania emocji u siebie lub u chętnej osoby, którą dotkniesz, powodując jej wejście w stan spokoju, stoicyzmu lub beznamiętności. Efekt ten może być utrzymywany tak długo, jak długo nie wykonasz żadnej kolejnej <strong>Akcji</strong>.</p></li><li><p>Osłabia moc źródła światła, zmniejszając jego widoczny promień o połowę, dopóki utrzymujesz z nim fizyczny kontakt. W danym momencie można osłabić w ten sposób tylko jedno źródło światła.</p></li></ul><p>Wymazanie może wpływać tylko na stworzenia lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Dzięki znajomości Runy Nicości możesz tworzyć drobne wyrwy w tkance rzeczywistości. Wybierz jeden z poniższych efektów.</p><ul><li><p>Obróć trzymany w dłoni niemagiczny przedmiot w drobny pył złożony z jego składników. Przedmiot musi być mniejszy od sześcianu o boku 6 cali.</p></li><li><p>Stłum emocje u siebie lub u istoty, której dotykasz za jej zgodą. Cel staje się spokojny, niewzruszony lub obojętny. Możesz podtrzymywać efekt do chwili wykonania kolejnej <strong>Akcji</strong>.</p></li><li><p>Przyćmij źródło światła. Dopóki go dotykasz, promień oświetlanego obszaru zmniejsza się o połowę. W danej chwili możesz w ten sposób przyćmić tylko jedno źródło światła.</p></li></ul><p>Wymazanie działa tylko na stworzenia lub przedmioty, których możesz dotknąć. Możesz też spróbować wykorzystać tę moc w podobny sposób. O skuteczności takiej próby decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -2991,7 +2991,7 @@
             "actions": {
                 "Read Scroll": {
                     "name": "Czytanie zwoju",
-                    "description": "<p>Przeczytaj ten zwój zaklęcia, aby tymczasowo uzyskać wiedzę na temat jego składników magicznych na 10 minut.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
+                    "description": "<p>Czytając ten zwój zaklęcia, na 10 minut zyskujesz znajomość zawartych w nim składników czaroznawstwa.</p><p>W danym momencie możesz mieć aktywny tylko jeden efekt zwoju zaklęcia. Przeczytanie innego zwoju zastępuje bieżący efekt.</p>",
                     "effects": [
                         {
                             "name": "Czytanie zwoju"
@@ -3079,7 +3079,7 @@
             "actions": {
                 "Light Torch": {
                     "name": "Zapalenie pochodni",
-                    "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej czynności i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
+                    "description": "<p>@ref[name] jest rozpalana, tworząc migoczące światło w szerokim promieniu na jedną godzinę. Pochodnia ulega zużyciu w wyniku tej akcji i nie można jej ponownie użyć, ale jej światło pozostaje, dopóki się nie wypali.</p>",
                     "effects": [
                         {
                             "name": "Pochodnia"

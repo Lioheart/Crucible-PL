@@ -145,7 +145,7 @@
             "actions": {
                 "Invisibility": {
                     "name": "Niewidzialność",
-                    "description": "<p>Stajesz się @Condition[invisible] i nie można Cię wykryć za pomocą zmysłu wzroku. Nie możesz być bezpośrednim celem żadnego działania. Aby zaklęcie pozostało aktywne, musi być @Rule[action.maintained]{podtrzymywane}.</p>",
+                    "description": "<p>Stajesz się @Condition[invisible] i nie można cię wykryć za pomocą wzroku. Nie możesz być bezpośrednim celem żadnej akcji. Aby zaklęcie pozostało aktywne, musi być @Rule[action.maintained]{podtrzymywane}.</p>",
                     "effects": [
                         {
                             "name": "Niewidzialność"
@@ -160,7 +160,7 @@
             "actions": {
                 "Lifebloom": {
                     "name": "Rozkwit życia",
-                    "description": "<p>Kierujesz magiczną energię do aury, która przywraca @Rule[resource.health]{Zdrowie} i @Rule[resource.morale]{Morale} wszystkim sojusznikom w promieniu 30 stóp od ciebie. W każdej rundzie sojusznicy, którzy rozpoczynają swoją turę w tej aurze, odzyskują wartość twojej <strong>@Rule[ability.wisdom]{Mądrości}</strong> zarówno w postaci <strong>@Rule[resource.health]{Zdrowia}</strong>, jak i <strong>@Rule[resource.morale]{Morale}</strong>. Zaklęcie musi być @Rule[action.maintained]{podtrzymywane}. </p><p><strong>W trakcie prac: Zaklęcie to jest obecnie traktowane jako obszar działania, zapewniający efekt leczenia w czasie osobom znajdującym się w początkowym zasięgu. Usunięcie tych efektów w przypadku zaprzestania podtrzymywania zaklęcia musi być na razie wykonane ręcznie. Gdy aury zostaną zautomatyzowane przez system w Foundry VTT w wersji 14, mechaniczne wdrożenie tego zaklęcia będzie zgodne z opisem.</strong></p>",
+                    "description": "<p>Tworzysz aurę życiodajnej magii, która przywraca @Rule[resource.health]{Zdrowie} i @Rule[resource.morale]{Morale} wszystkim sojusznikom w promieniu <strong>30 stóp</strong> od ciebie. W każdej rundzie sojusznik, który rozpoczyna turę w obrębie aury, odzyskuje tyle punktów @Rule[resource.health]{Zdrowia} i tyle samo punktów @Rule[resource.morale]{Morale}, ile wynosi wartość twojej @Rule[ability.wisdom]{Mądrości}. Zaklęcie musi być @Rule[action.maintained]{podtrzymywane}.</p>",
                     "effects": [
                         {
                             "name": "Rozkwit życia"
@@ -180,7 +180,7 @@
         },
         "Protective Mirage": {
             "name": "Ochronny miraż",
-            "description": "<p><strong>Otaczasz się</strong> mirażem zmieniającego się <strong>Oświetlenia</strong> i <strong>Cienia</strong>, które maskują Twoją aktualną pozycję i pozwalają Ci <strong>Uniknąć</strong> nadchodzących ciosów.</p>",
+            "description": "<p>Łączysz gest <strong>Aspekt</strong> z magią <strong>Światłości</strong> i <strong>Cienia</strong>. Migotliwy miraż maskuje twoje położenie, a fleksja <strong>Unikanie</strong> pomaga ci uniknąć nadchodzących ciosów.</p>",
             "actions": {
                 "Protective Mirage": {
                     "name": "Ochronny miraż",
@@ -195,7 +195,7 @@
         },
         "Revive": {
             "name": "Wskrzeszenie",
-            "description": "<p>Ożywienie to potężna magia Życia i Kontroli, która pozwala rzucającemu zaklęcie ingerować w naturalny proces śmierci poprzez wtłoczenie esencji życia do ciała niedawno zmarłego. Osoby, które doświadczyły Ożywienia, często niechętnie o tym mówią, ale opisują to jako nieprzyjemne uczucie przypominające nagłe przebudzenie z głębokiego snu i odkrycie, że są przemarznięte – ciało mrowi i boli, umysł kręci się, a dusza cierpi z powodu wspomnienia przerwanej śmierci.</p>",
+            "description": "<p>Wskrzeszenie to potężna magia Życia i Kontroli, która pozwala rzucającemu zaklęcie ingerować w naturalny proces śmierci poprzez wtłoczenie esencji życia do ciała niedawno zmarłego. Osoby, które doświadczyły Wskrzeszenia, często niechętnie o tym mówią, ale opisują to jako nieprzyjemne uczucie przypominające nagłe przebudzenie z głębokiego snu i odkrycie, że są przemarznięte – ciało mrowi i boli, umysł kręci się, a dusza cierpi z powodu wspomnienia przerwanej śmierci.</p>",
             "actions": {
                 "Revive": {
                     "name": "Wskrzeszenie",

@@ -99,7 +99,7 @@
             "actions": {
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>Stworzenie próbuje wycisnąć życie ze swojej ofiary. Wykonuje osłabiony atak Atletyką na swoją ofiarę; w przypadku trafienia ofiara otrzymuje stan <strong>@Condition[restrained]</strong> i zaczyna się <strong>dusić</strong>, pozostając w ten sposób unieruchomiona. Uchwyt ten można przełamać poprzez atak Atletyką ofiary lub innego stworzenia znajdującego się w zasięgu walki, wymierzony w Wytrwałość stworzenia.</p>",
+                    "description": "<p>Stworzenie próbuje wycisnąć życie ze swojej ofiary. Wykonuje przeciwko niej osłabiony atak Atletyką. W razie trafienia ofiara otrzymuje stan <strong>@Condition[restrained]</strong> i <strong>dusi się</strong>, dopóki pozostaje w tym uścisku. Aby przerwać uścisk, ofiara lub inne stworzenie w zasięgu Zaangażowania może wykonać atak Atletyką przeciwko Wytrwałości napastnika.</p>",
                     "effects": [
                         {
                             "name": "Zaciskanie"
@@ -114,7 +114,7 @@
             "actions": {
                 "Critter Form": {
                     "name": "Postać stworzenia",
-                    "description": "<p>Stworzenie przybiera postać niewielkiego zwierzęcia o wielkości 1 lub mniejszej, takiego jak szczur, nietoperz, owad itp. W tej postaci nie jest w stanie atakować, ale nie da się go odróżnić od innych stworzeń tego typu, chyba że użyje się gestu wyczuwania. Jeśli zostanie zaatakowane, Stworzenie powraca do swojej prawdziwej postaci.</p>",
+                    "description": "<p>Stworzenie przybiera postać niewielkiego zwierzęcia o Rozmiarze 1 lub mniejszym, takiego jak szczur, nietoperz, owad itp. W tej postaci nie jest w stanie atakować, ale nie da się go odróżnić od innych stworzeń tego typu, chyba że użyje się gestu Zmysł. Jeśli zostanie zaatakowane, stworzenie powraca do swojej prawdziwej postaci.</p>",
                     "effects": [
                         {
                             "name": "Postać stworzenia"
@@ -163,7 +163,7 @@
         },
         "Eternal Suffering": {
             "name": "Wieczne cierpienie",
-            "description": "<p>Jeśli ta istota zginie w Piekle, powróci do życia po 24 godzinach, chyba że zostanie zabita obrażeniami świetlnymi.</p>"
+            "description": "<p>Jeśli ta istota zginie w Piekle, powróci do życia po 24 godzinach, chyba że zostanie zabita obrażeniami świetlistymi.</p>"
         },
         "Flame Breath": {
             "name": "Ogniste zionięcie",
@@ -232,11 +232,11 @@
         },
         "Goring Charge": {
             "name": "Przebijająca szarża",
-            "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wykonując wzmocniony atak na pierwszą napotkaną istotę. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
+            "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wyprowadzając wzmocnione uderzenie przeciwko pierwszej napotkanej istocie. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
             "actions": {
                 "Goring Charge": {
                     "name": "Przebijająca szarża",
-                    "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wykonując wzmocniony atak na pierwszą napotkaną istotę. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
+                    "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wyprowadzając wzmocnione uderzenie przeciwko pierwszej napotkanej istocie. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
                     "effects": [
                         {
                             "name": "Przebijająca szarża"
@@ -283,7 +283,7 @@
         },
         "Hover": {
             "name": "Unoszenie się",
-            "description": "<p>To stworzenie może unosić się w powietrzu, zyskując prędkość lotu równą swojej prędkości kroku oraz odporność na stan przewrócenia.</p>"
+            "description": "<p>To stworzenie może unosić się w powietrzu. Jego prędkość lotu jest równa wartości Biegu. Jest też niewrażliwe na stan Przewrócony.</p>"
         },
         "Ice Walk": {
             "name": "Spacer po lodzie",
@@ -346,7 +346,7 @@
             "actions": {
                 "Negative Energy Pulse": {
                     "name": "Impuls energii negatywnej",
-                    "description": "<p>Stworzenie emituje falę energii nekrotycznej o zasięgu 20 stóp, która w przypadku trafienia powoduje, że cele mają stan <strong>@Condition[diseased]</strong> na 3 tury.</p>",
+                    "description": "<p>Stworzenie emituje impuls energii nekrotycznej o zasięgu 20 stóp. Trafione cele otrzymują stan <strong>@Condition[diseased]</strong> na 3 tury.</p>",
                     "effects": [
                         {
                             "name": "Impuls energii negatywnej"
@@ -406,7 +406,7 @@
             "actions": {
                 "Petrifying Gaze": {
                     "name": "Paraliżujące spojrzenie",
-                    "description": "<p>Stworzenie nawiązuje kontakt wzrokowy z jedną istotą, która jest w stanie je dostrzec, i wykonuje nieszkodliwy atak, którego siła zależy od wytrzymałości, a którego celem jest obrona oparta na woli. Jeśli atak się powiedzie, cel zostaje sparaliżowany. W stanie sparaliżowania istota jest unieruchomiona i niepodatna na obrażenia. Paraliż ustaje, jeśli stworzenie zginie.</p>",
+                    "description": "<p>Stworzenie nawiązuje kontakt wzrokowy z jedną istotą, która je widzi. Wykonuje nieszkodliwy atak przeciwko jej Woli. Siła ataku zależy od Wytrzymałości stworzenia. Jeśli atak się powiedzie, cel kamienieje. Skamieniały cel jest obezwładniony i niezniszczalny. Skamienienie ustępuje, gdy atakujące stworzenie zginie.</p>",
                     "effects": [
                         {
                             "name": "Sparaliżowany"
@@ -436,7 +436,7 @@
             "actions": {
                 "Poison Breath": {
                     "name": "Trujące zionięcie",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wydziela toksyczne wyziewy w wachlarzu o zasięgu 10 stóp, atakując <strong>Wytrwałość</strong> każdego celu w tym obszarze i zadając <strong>trujące</strong> obrażenia.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak powoduje stan @Condition[poisoned] na <strong>3 tury</strong>.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wydziela toksyczne wyziewy w wachlarzu o zasięgu 10 stóp, atakując <strong>Wytrwałość</strong> każdego celu w tym obszarze i zadając obrażenia od <strong>trucizny</strong>.</p><p>W przypadku <strong>Trafienia krytycznego</strong> atak powoduje stan @Condition[poisoned] na <strong>3 tury</strong>.</p>",
                     "effects": [
                         {
                             "name": "Trujące zionięcie"
@@ -487,11 +487,11 @@
         },
         "Rolling Bash": {
             "name": "Toczące uderzenie",
-            "description": "<p>Stworzenie przetacza się do przodu na odległość do 15 stóp, wykonując wzmocniony atak na pierwszą napotkaną istotę. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
+            "description": "<p>Stworzenie przetacza się do przodu na odległość do 15 stóp, wyprowadzając wzmocnione uderzenie przeciwko pierwszej napotkanej istocie. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
             "actions": {
                 "Rolling Bash": {
                     "name": "Toczące uderzenie",
-                    "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wykonując wzmocniony atak na pierwszą napotkaną istotę. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
+                    "description": "<p>Stworzenie szarżuje do przodu na odległość do 15 stóp, wyprowadzając wzmocnione uderzenie przeciwko pierwszej napotkanej istocie. W przypadku trafienia krytycznego cel otrzymuje również stan <strong>@Condition[prone]</strong>.</p>",
                     "effects": [
                         {
                             "name": "Toczące uderzenie"
@@ -610,7 +610,7 @@
             "actions": {
                 "Constrict": {
                     "name": "Zaciskanie",
-                    "description": "<p>Stworzenie zadaje <strong>Mordercze</strong> obrażenia celowi, który obecnie jest przez nie <strong>Unieruchomione</strong>.</p>"
+                    "description": "<p>Stworzenie zadaje <strong>Mordercze</strong> obrażenia celowi, który jest przez nie <strong>unieruchomiony</strong>.</p>"
                 }
             }
         },

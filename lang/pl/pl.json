@@ -66,7 +66,7 @@
         "Name": "Obrona"
       },
       "Delay": {
-        "Description": "Możesz opóźnić swoją akcję do późniejszego momentu rundy walki. Wybierz wartość inicjatywy z przedziału od 1 do wartości o jeden mniejszą od twojej aktualnej inicjatywy. Będziesz działać zgodnie z tą nową wartością inicjatywy, a jeśli inni uczestnicy walki mają taką samą wartość, będziesz działać przed nimi. Możesz opóźnić swoją turę tylko raz na rundę.",
+        "Description": "Odkładasz swoją turę na późniejszy moment tej rundy walki. Wybierz nową wartość inicjatywy od 1 do swojej obecnej inicjatywy pomniejszonej o 1. Działasz zgodnie z nową inicjatywą, przed pozostałymi uczestnikami walki o tej samej wartości. Możesz opóźnić swoją turę tylko raz na rundę.",
         "Name": "Opóźnienie"
       },
       "Escape": {
@@ -97,11 +97,11 @@
         "Name": "Ruch"
       },
       "ReactiveStrike": {
-        "Description": "Wykonaj atak, gdy wróg wycofa się z walki, a ty nie jesteś w pełni zaangażowany w walkę.",
+        "Description": "Gdy wróg opuści twój zasięg Zaangażowania, możesz wykonać uderzenie, o ile nie jesteś w pełni zaangażowany w walkę.",
         "Name": "Atak odwetowy"
       },
       "Recover": {
-        "Description": "Po zakończeniu walki spędź 10 minut na świeżym powietrzu, aby w pełni odzyskać Zdrowie, Morale, Akcje i Skupienie.",
+        "Description": "Poświęć 10 minut poza walką na odpoczynek po wysiłku. W pełni odzyskujesz <strong>Zdrowie</strong>, <strong>Morale</strong>, punkty <strong>Akcji</strong> i <strong>Skupienia</strong>. Tracisz cały <strong>Heroizm</strong>, a krótkotrwałe efekty tymczasowe wygasają. Odzyskiwanie nie zmniejsza liczby <strong>Ran</strong> ani wartości <strong>Obłędu</strong>.",
         "Name": "Odzyskiwanie"
       },
       "Reload": {
@@ -121,7 +121,7 @@
         "Name": "Uderzenie"
       },
       "ThrowWeapon": {
-        "Description": "Rzuć wyposażoną bronią białą, aby zaatakować najbliższy cel. Broń zostaje <strong>upuszczona</strong>, a atak otrzymuje +2 <strong>Zgub</strong>, jeśli broń nie posiada właściwości <strong>rzucana</strong>.",
+        "Description": "Rzuć dzierżoną bronią do walki wręcz, aby wykonać Uderzenie przeciwko pobliskiemu celowi. Broń zostaje <strong>upuszczona</strong>. Jeśli nie ma właściwości <strong>Rzucana</strong>, atak jest obciążony 2 dodatkowymi <strong>Zgubami</strong>.",
         "Name": "Rzucenie bronią"
       }
     },
@@ -297,7 +297,7 @@
       "Accurate": "Dokładny",
       "AccurateTooltip": "Ta akcja jest szczególnie celna. Wykonując tę akcję, zyskujesz 2 dodatkowe korzyści.",
       "AfterStrike": "Po uderzeniu",
-      "AfterStrikeTooltip": "Akcja ta może zostać wykonana wyłącznie bezpośrednio po podstawowym ataku, który nie zakończył się krytycznym chybieniem.",
+      "AfterStrikeTooltip": "Tę akcję można wykonać wyłącznie bezpośrednio po podstawowym Uderzeniu, które nie zakończyło się krytycznym pudłem.",
       "Auditory": "Słuchowy",
       "AuditoryTooltip": "Aby ta akcja zadziałała, jej cele muszą być w stanie słyszeć.",
       "Brute": "Brutalny",
@@ -323,7 +323,7 @@
       "CostWeapon": "B",
       "CostWeaponAction": "B{action}A",
       "Deadly": "Morderczy",
-      "DeadlyTooltip": "Ta akcja może wyrządzić ogromne szkody, zwiększając mnożnik obrażeń za wszelkie zadane obrażenia o x1.",
+      "DeadlyTooltip": "Ta akcja może zadać ogromne obrażenia. Mnożnik obrażeń stosowany do nadwyżki wzrasta o +1, na przykład z ×1 do ×2.",
       "Difficult": "Trudny",
       "DifficultTooltip": "Wykonanie tej akcji jest skomplikowane lub trudne. Podczas próby wykonania tej akcji otrzymujesz 1 dodatkową zgubę.",
       "Disarm": "Rozbrojenie",
@@ -336,8 +336,8 @@
       "EmpoweredTooltip": "Ta akcja zapewnia premię +3 do obrażeń w razie sukcesu.",
       "Finesse": "Finezyjne",
       "FinesseTooltip": "Wykonanie tej akcji wymaga pewnej zręczności. Musisz dzierżyć broń, której skuteczność zależy od Zręczności.",
-      "Flanking": "Flankowanie",
-      "FlankingTooltip": "Ta akcja może być wykonana tylko wobec oskrzydlonego celu lub nieświadomego zagrożenia.",
+      "Flanking": "Oskrzydlenie",
+      "FlankingTooltip": "Tę akcję można wykonać tylko przeciwko celowi w stanie Oskrzydlenie lub Nieświadomy.",
       "Generic": "Ogólny",
       "GenericTooltip": "Akcje, które wykonują ogólny atak bez użycia konkretnego zaklęcia lub broni.",
       "Harmless": "Nieszkodliwy",
@@ -353,13 +353,13 @@
       "Irreversible": "Nieodwracalny",
       "IrreversibleTooltip": "Po zatwierdzeniu tej akcji nie można jej cofnąć, więc mistrz gry musi zatwierdzić ją ręcznie.",
       "Keen": "Ostra",
-      "KeenTooltip": "Ta akcja jest precyzyjna, obniża próg trafienia krytycznego o 2 i zwiększa prawdopodobieństwo zadania trafienia krytycznego.",
+      "KeenTooltip": "Precyzja tej akcji obniża próg krytycznego sukcesu o 2, co zwiększa szansę na trafienie krytyczne.",
       "MainHand": "Główna ręka",
       "MainHandTooltip": "Ta akcja wykorzystuje broń w ręce głównej do wykonania ataku.",
       "Maintained": "Podtrzymywany",
       "MaintainedTooltip": "Ta akcja może być utrzymana, co powoduje poniesienie jej kosztu skupienia na początku twoich tur.",
       "Massive": "Potężny",
-      "MassiveTooltip": "Ta akcja zapewnia premię +6 do obrażeń.",
+      "MassiveTooltip": "W ramach tej akcji uderzasz z wielką siłą i zyskujesz premię +6 do obrażeń.",
       "Mechanical": "Mechaniczna",
       "MechanicalTooltip": "Ta akcja wymaga użycia broni mechanicznej.",
       "Melee": "Walka wręcz",
@@ -381,7 +381,7 @@
       "MovementStepTooltip": "Ta akcja wymaga od postaci wykonania ostrożnego kroku w ramach ruchu.",
       "MovementSwim": "Pływanie",
       "MovementSwimTooltip": "Ta akcja wymaga od postaci pływania w ramach wykonywanego ruchu.",
-      "MovementTooltip": "Ta akcja pozwala na przemieszczanie się w ramach jej aktywacji, w tym zmniejszenie kosztu punktów akcji za darmową akcję przemieszczania się w każdej rundzie.",
+      "MovementTooltip": "W ramach tej akcji możesz się przemieścić. Raz na rundę koszt w punktach akcji jest obniżony dzięki zasadzie swobodnego ruchu.",
       "MovementWalk": "Marsz",
       "MovementWalkTooltip": "Ta akcja wymaga od postaci, aby w ramach swojego ruchu wykonała chód.",
       "Natural": "Atak naturalny",
@@ -395,7 +395,7 @@
       "Party": "Drużyna",
       "PartyTooltip": "Ta akcja wymaga przynależności do aktywnej drużyny.",
       "Projectile": "Miotana",
-      "ProjectileTooltip": "Ta akcja wymaga użycia broni miotającej.",
+      "ProjectileTooltip": "Ta akcja wymaga użycia broni miotanej.",
       "QualityDuration": "Czas trwania zależny od jakości",
       "QualityDurationTooltip": "Czas trwania efektów tej akcji zależy od jakości przedmiotu.",
       "Rallying": "Mobilizacja",
@@ -417,7 +417,7 @@
       "Slight": "Lekki",
       "SlightTooltip": "Ta akcja zadaje lekki cios z modyfikatorem −6 do obrażeń.",
       "Spell": "Zaklęcie",
-      "SpellTooltip": "Ta akcja wymaga znajomości używania magii.",
+      "SpellTooltip": "Ta akcja wymaga użycia czaroznawstwa.",
       "Strike": "Uderzenie",
       "StrikeTooltip": "Ta akcja wykonuje jedno lub więcej Uderzeń przy użyciu wyposażonej broni. Każda akcja atakująca dzierżoną bronią jest Uderzeniem, nie tylko podstawowa akcja Uderzenia.",
       "Subtle": "Subtelna",
@@ -426,7 +426,7 @@
       "SummonTooltip": "Ta akcja przywołuje, wzywa lub w inny sposób tworzy bojownika, który dołącza do starcia.",
       "TargetTooltip": "Typ celu, odległość i liczba, które mają zastosowanie do tej akcji.",
       "Talisman": "Talizman",
-      "TalismanTooltip": "Aby wykonać tę akcję, należy dzierżyć broń-talizman.",
+      "TalismanTooltip": "Aby wykonać tę akcję, musisz dzierżyć talizman.",
       "Thrown": "Rzucana",
       "ThrownTooltip": "Ta akcja polega na wykonaniu ataku bronią rzucaną.",
       "TwoHanded": "Dwuręczny",
@@ -510,7 +510,7 @@
       "CyclicEffects": "Akcja {action} nie może tworzyć efektów zależnych od siebie w pętli.",
       "DirectMovementOnly": "Ta akcja wymaga bezpośredniej ścieżki ruchu bez punktów pośrednich.",
       "CannotHideEngaged": "Nie możesz się ukryć, gdy jesteś związany walką z wrogiem.",
-      "GemConjuredFlameShoddy": "Klejnot przywołanego płomienia marnej jakości nie przywołuje żadnego żywiołaka.",
+      "GemConjuredFlameShoddy": "Klejnot wywołanego płomienia tandetnej jakości nie przywołuje żadnego żywiołaka.",
       "HideObservers": "Dodatkowi obserwatorzy",
       "Incapacitated": "{name} nie może działać w stanie Obezwładniony.",
       "IncorrectTargets": "Możesz wyznaczyć maksymalnie {number} celów {type} dla {action}!",
@@ -518,8 +518,8 @@
       "InvalidTarget": "Musisz wyznaczyć co najmniej jeden cel {type} dla {action}!",
       "InvalidTargetScope": "To stworzenie nie jest prawidłowym celem dla akcji {action}.",
       "InvalidTargetsGeneric": "Nieprawidłowe cele dla tej akcji!",
-      "LastCriticallyMissed": "Możesz wykonać {action} tylko po podstawowym uderzeniu, które nie zakończyło się krytyczną porażką.",
-      "LastNotMeleeCrit": "Możesz wykonać {action} wyłącznie bezpośrednio po ataku wręcz, który zakończył się trafieniem krytycznym.",
+      "LastCriticallyMissed": "Możesz wykonać {action} tylko po podstawowym Uderzeniu, które nie zakończyło się krytycznym pudłem.",
+      "LastNotMeleeCrit": "Możesz wykonać {action} wyłącznie bezpośrednio po Uderzeniu wręcz, które zakończyło się trafieniem krytycznym.",
       "MaximumRange": "Wybrany cel znajduje się dalej niż maksymalny zasięg {max} stóp.",
       "MinimumRange": "Wybrany cel znajduje się bliżej niż minimalny zasięg {min} stóp.",
       "MinimumSize": "Aby wykonać {action}, musisz mieć co najmniej rozmiar {size}",
@@ -542,7 +542,7 @@
       "MustReactResult": "Akcję {action} możesz wykonać tylko w reakcji na atak z wynikiem {results}.",
       "MustReactHit": "Akcję {action} można wykonać wyłącznie w odpowiedzi na atak zakończony trafieniem lub draśnięciem.",
       "MustReactSingleTarget": "Akcję {action} można wykonać wyłącznie w odpowiedzi na akcję, która miała tylko jeden cel.",
-      "MustReactStrike": "Akcję {action} można wykonać wyłącznie w odpowiedzi na atak bronią.",
+      "MustReactStrike": "Akcję {action} można wykonać wyłącznie w odpowiedzi na Uderzenie bronią.",
       "MustReactTargeted": "Akcję {action} możesz wykonać tylko w reakcji na atak wymierzony w ciebie.",
       "MustReload": "Aby wykonać tę akcję, musisz przeładować broń.",
       "MustScaleDex": "Każda broń używana w tej akcji musi być skalowana na podstawie zręczności.",
@@ -562,7 +562,7 @@
       "OncePerTurn": "Akcję {action} można wykonać tylko raz na turę.",
       "PassThroughMaxOne": "Możesz przejść przez przestrzeń tylko jednego innego stworzenia.",
       "ReactionUnaware": "Nie możesz użyć reakcji, gdy jesteś Nieświadomy!",
-      "RequiresAlchemistsToolkit": "Musisz mieć narzędzia alchemika wyposażone w pasie podręcznym.",
+      "RequiresAlchemistsToolkit": "Musisz mieć zestaw narzędzi alchemika w pasie podręcznym.",
       "RequiresElementalCondition": "{target} nie podlega stanowi żywiołowemu, na który ta akcja może wpłynąć.",
       "RequiresGesture": "Musisz znać gest wymagany dla tej akcji.",
       "RequiresInflection": "Musisz znać fleksję wymaganą dla tej akcji.",
@@ -573,10 +573,10 @@
       "RequiresRune": "Musisz znać runę wymaganą dla tej akcji.",
       "RequiresSlashingMelee": "{action} wymaga broni do walki wręcz, która zadaje obrażenia cięte.",
       "RequiresStatus": "Akcja {action} wymaga stworzenia w stanie {status}.",
-      "RequiresTalisman": "{action} wymaga użycia broni typu Talisman.",
+      "RequiresTalisman": "Akcja {action} wymaga użycia talizmanu.",
       "RequiresTwoHanded": "Aby wykonać tę akcję, musisz mieć wyposażoną broń dwuręczną.",
       "RequireTemplate": "Musisz umieścić szablon pomiarowy, aby wskazać obszar działania {action}.",
-      "RestRecoverIncapacitated": "Nie możesz odpoczywać ani dochodzić do siebie, gdy jesteś martwy lub niepoczytalny.",
+      "RestRecoverIncapacitated": "Nie możesz skorzystać z akcji Odpoczynek ani Odzyskiwanie, gdy jesteś martwy lub obłąkany.",
       "Restrained": "Nie możesz się ruszać, gdy jesteś Unieruchomiony!",
       "Silenced": "Nie możesz użyć tej akcji, gdy jesteś Wyciszony.",
       "TargetTooLarge": "Cel „{target}” jest zbyt duży dla {action}.",
@@ -592,7 +592,7 @@
     "ChooseWeaponHint": "Możesz wybrać broń, której użyjesz do wykonania tej akcji.",
     "Condition": "Warunek",
     "Confirmed": "Potwierdzone",
-    "DelayHint": "Wybierz wartość inicjatywy z przedziału od 1 do {maximum}, przy której chcesz wykonać akcję. Informacje na temat tego, jak opóźniona inicjatywa wpływa na rozstrzyganie remisów, znajdziesz pod adresem @UUID[Compendium.crucible.rules.JournalEntry.QhZgmBrdLAGwYy5c.JournalEntryPage.DPrsFbPo3tD7TJ5g]{Inicjatywa i kolejność tur}.",
+    "DelayHint": "Wybierz inicjatywę od 1 do {maximum}, przy której chcesz działać. Zasady rozstrzygania remisów po opóźnieniu tury znajdziesz w rozdziale @UUID[Compendium.crucible.rules.JournalEntry.QhZgmBrdLAGwYy5c.JournalEntryPage.DPrsFbPo3tD7TJ5g]{Inicjatywa i kolejność tur}.",
     "DelayLabel": "Opóźniona inicjatywa",
     "DelayTitle": "Opóźnienie tury",
     "DragToHotbar": "Przeciągnij na pasek skrótów, aby utworzyć makro dla tej akcji.",
@@ -651,7 +651,7 @@
       "AlreadyDelayed": "Nie możesz ponownie opóźnić swojej tury w tej rundzie walki."
     },
     "Estocade": {
-      "RequiresOpening": "Estokada wymaga celu odsłoniętego, powalonego, spowolnionego, zachwianego, sparaliżowanego lub rozbrojonego."
+      "RequiresOpening": "Rozstrzygający sztych można wykonać tylko wtedy, gdy cel jest odsłonięty, przewrócony, spowolniony, chwiejny, sparaliżowany lub rozbrojony."
     },
     "FieldStudy": {
       "Effect": "Badania terenowe",
@@ -686,7 +686,7 @@
       "InvalidAffix": "Należy wybrać prawidłowy afiks do nasycenia.",
       "InvalidItem": "Musisz wybrać przedmiot, który posiadasz i który można zakląć.",
       "ItemLabel": "Przedmiot do nasycenia",
-      "NoCapacity": "Ten przedmiot nie ma wolnego miejsca na zaklinanie.",
+      "NoCapacity": "Ten przedmiot nie ma wolnego miejsca na afiks, który chcesz mu nadać.",
       "Required": "Musisz wybrać zarówno przedmiot, jak i afiks.",
       "TierTooHigh": "Tego afiksu nie można nadać przy stopniu 1.",
       "Title": "Nasycenie afiksem"
@@ -810,7 +810,7 @@
       "IncreaseAbilitySpecific": "Zwiększenie {ability}",
       "LevelUp": "Wzrost poziomu!",
       "ProficiencyFilterAll": "Pokaż wszystkie biegłości",
-      "ProficiencyFilterTrained": "Pokaż tylko wyćwiczone biegłości",
+      "ProficiencyFilterTrained": "Pokaż tylko biegłości z wyszkoleniem",
       "ResetProficiency": "Odzyskaj wszystkie punkty biegłości",
       "ResetProficiencyContent": "<p>Czy na pewno chcesz odzyskać wszystkie przydzielone punkty biegłości? Zachowasz wyszkolenie zapewniane przez pochodzenie, przeszłość i talenty.</p>",
       "ResetProficiencyTitle": "Odzyskaj punkty biegłości: {actor}",
@@ -908,7 +908,7 @@
           "hint": "Liczba wrogów, których można związać walką",
           "label": "Zaangażowanie",
           "labelShort": "Angaż",
-          "tooltip": "Liczba przeciwników, którzy są zaangażowani<br>(Rozmiar – 2) + Premia zaangażowania"
+          "tooltip": "Zaangażowanie określa, z iloma wrogami możesz walczyć jednocześnie, nie narażając się na większe niebezpieczeństwo. Bazowe Zaangażowanie bohaterów wynosi 1. Przeciwnicy zaczynają z wartością 1 i otrzymują +1 za każde rozpoczęte 2 punkty Rozmiaru powyżej 4.<br>Bazowe Zaangażowanie + premia do Zaangażowania"
         },
         "engagementBonus": {
           "hint": "Dodatkowy modyfikator do podstawowego zaangażowania.",
@@ -927,7 +927,7 @@
           "base": "Bieg podstawowy",
           "hint": "Odległość ruchu za każdy wydany Punkt Akcji.",
           "label": "Bieg",
-          "tooltip": "Odległość ruchu za każdy wydany Punkt Akcji."
+          "tooltip": "W ramach jednej akcji ruchu możesz pokonać tyle stóp, ile wynosi twój Bieg. Tego ruchu nie można dzielić, a niewykorzystana odległość nie przechodzi na kolejne akcje.<br>Bazowy Bieg wynikający z pochodzenia lub taksonomii + premia do Biegu"
         },
         "strideBonus": {
           "hint": "Dodatkowy modyfikator szybkości Biegu aktora zdefiniowany przez Pochodzenie lub Taksonomię.",
@@ -1273,7 +1273,7 @@
         "label": "Opis pochodzenia"
       },
       "identifier": {
-        "hint": "Identyfikator ciągu znaków używany do jednoznacznego odwoływania się do tego Pochodzenia w tagach, działaniach lub innych elementach interfejsu użytkownika. Identyfikator ten musi być alfanumeryczny, bez spacji i znaków specjalnych.",
+        "hint": "Identyfikator ciągu znaków używany do jednoznacznego odwoływania się do tego Pochodzenia w tagach, akcjach lub innych elementach interfejsu użytkownika. Identyfikator ten musi być alfanumeryczny, bez spacji i znaków specjalnych.",
         "label": "Identyfikator"
       },
       "characteristics": {
@@ -1496,7 +1496,7 @@
   "BACKGROUND": {
     "ERRORS": {
       "Apply": "Możesz zastosować przeszłość do postaci poziomu 0, która nie ma żadnych punktów umiejętności.",
-      "TalentTier": "Przeszłości mogą oferować wyłącznie talenty początkowe poziomu 0."
+      "TalentTier": "Przeszłości mogą oferować wyłącznie talenty początkowe stopnia 0."
     },
     "FIELDS": {
       "description": {
@@ -1680,7 +1680,7 @@
     "FIELDS": {
       "scroll": {
         "gestures.label": "Gesty",
-        "hint": "Skonfiguruj składniki zaklęcia, których tymczasową wiedzę zapewnia ten zwój zaklęcia.",
+        "hint": "Wybierz składniki czaroznawstwa, których znajomość tymczasowo zapewnia ten zwój zaklęcia.",
         "inflections.label": "Fleksje",
         "label": "Zwój zaklęcia",
         "runes.label": "Runy"
@@ -1696,8 +1696,8 @@
       "Thrown": "Rzucana"
     },
     "SCROLL": {
-      "ComponentBudget": "Ten zwój może zapewnić do {budget} magicznych komponentów. Wybierz, jakie składniki zapewnia ten zwój.",
-      "ComponentBudgetError": "Ten zwój może zawierać tylko {budget} magicznych komponentów, ale dostarczono {total} składników.",
+      "ComponentBudget": "Ten zwój może zapewnić do {budget} składników czaroznawstwa. Wybierz, które z nich zawiera.",
+      "ComponentBudgetError": "Limit składników czaroznawstwa w tym zwoju wynosi {budget}. Wybrano ich {total}.",
       "ConfigureTitle": "Skonfiguruj zwój zaklęć: {name}",
       "NoComponents": "Ten zwój zaklęcia jest pusty i nie można go odczytać.",
       "ScrollName": "Zwój {scroll}"
@@ -2071,7 +2071,7 @@
         }
       },
       "enchantment": {
-        "label": "Poziom zaklinania"
+        "label": "Stopień zaklinania"
       },
       "equipped": {
         "label": "Wyposażony"
@@ -2304,7 +2304,7 @@
           "label": "Nazwa"
         },
         "promptGM": {
-          "hint": "Jeśli warunek jest spełniony, MG otrzyma okno dialogowe rzutu, w przeciwnym razie rzut zostanie wykonany automatycznie.",
+          "hint": "Po włączeniu tej opcji MG zobaczy okno rzutu. W przeciwnym razie zagrożenie wykona rzut automatycznie.",
           "label": "Działanie MG"
         }
       }
@@ -2698,7 +2698,7 @@
       "IconicAlreadyKnown": "Aktor {actor} zna już ikoniczne zaklęcie {spell}.",
       "IconicNoSlots": "Aktor {actor} nie ma żadnych wolnych miejsc na ikoniczne zaklęcia.",
       "IconicNotSatisfied": "Aktor {actor} nie spełnia wymagań dotyczących wiedzy niezbędnej do nauki ikonicznego zaklęcia {spell}.",
-      "NotConfigured": "To ikoniczne zaklęcie nie zostało jeszcze w pełni skonfigurowane. Wymaga zdefiniowania wszystkich trzech składników zaklęcia.",
+      "NotConfigured": "To ikoniczne zaklęcie nie zostało jeszcze w pełni skonfigurowane. Wymaga zdefiniowania wszystkich trzech składników czaroznawstwa.",
       "SorcererNoIconic": "Jako {talent} nie możesz rzucać ikonicznych zaklęć."
     },
     "ComposedDescription": "Zaklęcie skomponowane z runy {rune} i gestu {gesture}.",
@@ -2765,7 +2765,7 @@
         "label": "Składnik czaroznawstwa"
       },
       "training": {
-        "hint": "Czy ten talent zapewnia jakiś poziom wyszkolenia w określonej dziedzinie?",
+        "hint": "Talent zapewnia 1 punkt wyszkolenia we wskazanej biegłości, niezależnie od tego, czy został kupiony, czy przyznany. Jeśli talent nie zwiększa wyszkolenia, pozostaw to pole puste.",
         "label": "Zapewnione szkolenie"
       }
     },
@@ -2874,13 +2874,13 @@
     },
     "WARNINGS": {
       "AlreadyOwned": "Już posiadasz {name} i nie możesz dodać go po raz drugi.",
-      "Banned": "W tym węźle lub na tym poziomie nie można nabyć dodatkowych talentów charakterystycznych.",
+      "Banned": "Nie możesz nabyć kolejnych talentów popisowych w tym węźle ani na tym stopniu drzewa talentów.",
       "CannotAfford": "Nie masz wystarczającej liczby Punktów Talentu, aby nabyć {name} za {cost} punktów.",
       "CannotUse": "Nie możesz użyć tego talentu.",
       "Inaccessible": "Nie możesz zdobyć \"{name}\", ponieważ nie odblokowałeś tego węzła drzewka talentów.",
       "Locked": "Nie spełniasz wymagań niezbędnych do uzyskania \"{name}\", które wymagają {requires} {requirement}.",
-      "RequiresRuneGesture": "Aby użyć Gestu, musisz znać Runę magii.",
-      "RequiresRuneInflection": "Aby użyć Fleksji, musisz znać Runę magii.",
+      "RequiresRuneGesture": "Aby użyć Gestu, musisz znać runę czaroznawstwa.",
+      "RequiresRuneInflection": "Aby użyć Fleksji, musisz znać runę czaroznawstwa.",
       "SignatureLimit": "Zdobyłeś maksymalną liczbę {max} talentów popisowych dostępnych na poziomie postaci {level}.",
       "SignatureLimitNext": "Zdobyłeś już maksymalną liczbę {max} talentów popisowych dostępnych na poziomie postaci {level}. Kolejny talent będziesz mógł zdobyć po osiągnięciu poziomu {next}."
     },
@@ -3012,7 +3012,7 @@
           "label": "Wspinaczka"
         },
         "crawl": {
-          "description": "Poruszaj się w pozycji leżącej na odległość równą połowie Twojej wartości atrybutu Bieg na każdą Akcję.",
+          "description": "Gdy jesteś przewrócony, za każdy punkt Akcji możesz przeczołgać się na odległość do połowy wartości Biegu.",
           "label": "Czołganie się"
         },
         "fall": {
@@ -3130,11 +3130,11 @@
   "WALL": {
     "FIELDS": {
       "force": {
-        "hint": "Stopień trudności testu Atletyki przy forsowaniu tych drzwi, jeśli są zamknięte na klucz.",
+        "hint": "ST testu Atletyki przy próbie siłowego otwarcia drzwi zamkniętych na klucz.",
         "label": "ST forsowania drzwi"
       },
       "pick": {
-        "hint": "Stopień trudności testu Skradania przy otwieraniu zamka tych drzwi wytrychem, jeśli są zamknięte na klucz.",
+        "hint": "ST testu Skradania przy próbie otwarcia zamka drzwi wytrychem, gdy są zamknięte na klucz.",
         "label": "ST otwarcia wytrychem"
       }
     }
@@ -3192,7 +3192,7 @@
       "performance": "Występy",
       "physical": "Czaroznawstwo kinetyczne",
       "physicalShort": "Kinetyczne",
-      "projectile": "Broń miotająca",
+      "projectile": "Broń miotana",
       "projectileShort": "Miotana",
       "science": "Nauka",
       "shield": "Walka tarczą",
@@ -3204,8 +3204,8 @@
       "spiritualShort": "Duchowe",
       "stealth": "Skradanie",
       "tailoring": "Krawiectwo",
-      "talisman": "Broń talizmaniczna",
-      "talismanShort": "Talizman",
+      "talisman": "Talizmany",
+      "talismanShort": "Talizmany",
       "unarmed": "Walka bez broni",
       "unarmedShort": "Nieuzbrojony",
       "wilderness": "Dzicz"
@@ -3275,10 +3275,10 @@
       "Reach": "Zasięgowa",
       "Reliable": "Niezawodna",
       "Reload": "Przeładowanie",
-      "ReloadTooltip": "Aby przeprowadzić atak, broń ta wymaga przeładowania. Gdy broń nie jest załadowana, wszelkie działania z jej użyciem kosztują +1 Punkt Akcji.",
+      "ReloadTooltip": "Aby wykonać uderzenie tą bronią, trzeba ją przeładować. Gdy broń jest rozładowana, każda akcja z jej użyciem kosztuje o 1 punkt Akcji więcej.",
       "Returning": "Powracająca",
       "Thrown": "Rzucana",
-      "UntrainedTooltip": "Twoja postać nie posiada treningu w posługiwaniu się bronią typu {training} i otrzymuje karę -4 do umiejętności podczas ataku tą bronią.",
+      "UntrainedTooltip": "Twojej postaci brakuje pełnego wyszkolenia w posługiwaniu się bronią typu {training}, więc otrzymuje karę do ataków tą bronią.",
       "Versatile": "Wszechstronna"
     }
   }

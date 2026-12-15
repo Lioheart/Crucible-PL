@@ -100,7 +100,7 @@
                 },
                 "Gesture: Cone": {
                     "name": "Gest: Stożek",
-                    "description": "<p>Skupiasz tajemniczą moc runy w wąskim stożku, który rozchodzi się na zewnątrz od twojej pozycji.</p><p>Gest stożka skaluje się wraz z <strong>@Rule[ability.intellect]{Intelektem}</strong> i tworzy stożek o promieniu 30 stóp i kącie 60 stopni, którego punktem początkowym jest rzucający zaklęcie. Stożek zadaje <strong>8 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga użycia <strong>2 rąk</strong> i ma podstawowy koszt <strong>5 Akcji</strong> i <strong>2 Skupienia</strong>.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ta umiejętność znajduje się obecnie na węźle <strong>stopnia 4</strong>. Ostatecznie będzie można ją zdobyć dopiero na wyższym poziomie (prawdopodobnie wymaganym będzie stopień 6). Obecnie jest ona dostępna „wcześniej” w celu przetestowania.</p>"
+                    "description": "<p>Skupiasz tajemniczą moc runy w wąskim stożku, który rozchodzi się na zewnątrz od twojej pozycji.</p><p>Gest Stożek skaluje się wraz z <strong>@Rule[ability.intellect]{Intelektem}</strong> i tworzy stożek o promieniu 30 stóp i kącie 60 stopni, którego punktem początkowym jest rzucający zaklęcie. Stożek zadaje <strong>8 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga użycia <strong>2 rąk</strong> i ma podstawowy koszt <strong>5 Akcji</strong> i <strong>2 Skupienia</strong>.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ta umiejętność znajduje się obecnie na węźle <strong>stopnia 4</strong>. Ostatecznie będzie można ją zdobyć dopiero na wyższym poziomie (prawdopodobnie wymaganym będzie stopień 6). Obecnie jest ona dostępna „wcześniej” w celu przetestowania.</p>"
                 },
                 "Gesture: Strike": {
                     "name": "Gest: Uderzenie",
@@ -134,7 +134,7 @@
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Sundering Strike": {
                     "name": "Rozbijające uderzenie",
@@ -170,7 +170,7 @@
                     "name": "Pierścień szybowania",
                     "description": {
                         "public": "<blockquote><p>Obręcz z eleganckiej, jasnoniebieskiej stali, której spiralny wzór sprawia wrażenie, jakby nieustannie powoli obracała się na palcu swojego właściciela.</p></blockquote><p>Ten zaczarowany pierścień zapewnia zdolność szybowania na boki podczas upadku.</p>",
-                        "private": "<p>Ten przedmiot stanowi przykład pierścienia Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.gliding000000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a pierścień ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                        "private": "<p>Ten pierścień jest przykładem biżuterii <strong>wybitnej</strong> jakości z przyrostkiem II @UUID[Compendium.crucible.affixes.ActiveEffect.gliding000000000]{Szybowanie}.</p><p>Ten afiks można nadać dowolnemu akcesorium. Pierścień można dodatkowo zakląć, nadając mu <strong>przyrostek I stopnia 2</strong>.</p>"
                     },
                     "effects": {
                         "Gliding": {
@@ -308,7 +308,7 @@
                 "Anticipate Harm": {
                     "name": "Przewidywanie zagrożenia",
                     "condition": "Jesteś celem ataku obszarowego, którego źródło możesz zobaczyć.",
-                    "description": "<p>Możesz natychmiast przesunąć się o 4 stopy po zadeklarowaniu obszaru działania ataku. Jeśli ten ruch pozwoli ci opuścić obszar działania ataku, nie odczujesz jego skutków.</p>"
+                    "description": "<p>Po zadeklarowaniu obszaru ataku możesz natychmiast przemieścić się o maksymalnie <strong>4 stopy</strong>. Jeśli opuścisz w ten sposób obszar ataku, unikniesz jego skutków.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Usunięcie cię z listy celów ataku nie jest jeszcze zautomatyzowane.</p>"
                 }
             }
         },
@@ -433,7 +433,7 @@
                 },
                 "Preparedness": {
                     "name": "Przygotowanie",
-                    "description": "Wydajesz się być zawsze przygotowany na każdą sytuację. Możesz poświęcić swoją rundę @Rule[movement.freeMovement]{swobodnego ruchu}, aby zamiast tego wyposażyć się w przedmiot z ekwipunku bez wydawania Punktów @Rule[resource.action]{Akcji}."
+                    "description": "<p>Zawsze masz pod ręką to, czego akurat potrzebujesz. Możesz zrezygnować z @Rule[movement.freeMovement]{swobodnego ruchu} w tej rundzie, aby wyposażyć się w <strong>przedmiot</strong> z ekwipunku bez wydawania punktów @Rule[resource.action]{Akcji}.</p>"
                 },
                 "Sneak": {
                     "name": "Przekradanie",
@@ -471,7 +471,7 @@
                     "actions": {
                         "Counter Evade": {
                             "name": "Kontr-unik",
-                            "condition": "Unikasz nadchodzącego ataku wręcz.",
+                            "condition": "Unikasz nadchodzącego uderzenia wręcz.",
                             "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.dodge]{uniku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem bronią w głównej ręce.</p>"
                         }
                     }
@@ -523,7 +523,7 @@
                         "Anticipate Harm": {
                             "name": "Przewidywanie zagrożenia",
                             "condition": "Jesteś celem ataku obszarowego, którego źródło możesz zobaczyć.",
-                            "description": "<p>Możesz natychmiast przesunąć się o 4 stopy po zadeklarowaniu obszaru działania ataku. Jeśli ten ruch pozwoli ci opuścić obszar działania ataku, nie odczujesz jego skutków.</p>"
+                            "description": "<p>Po zadeklarowaniu obszaru ataku możesz natychmiast przemieścić się o maksymalnie <strong>4 stopy</strong>. Jeśli opuścisz w ten sposób obszar ataku, unikniesz jego skutków.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Usunięcie cię z listy celów ataku nie jest jeszcze zautomatyzowane.</p>"
                         }
                     }
                 },
@@ -618,7 +618,7 @@
                 "Alchemist's Toolkit": {
                     "name": "Zestaw narzędzi alchemika",
                     "description": {
-                        "public": "<p>Drewniane pudełko owinięte skórą, zawierające kamienny moździerz i tłuczek, miejsce na kilka zakorkowanych fiolek, drewnianą łyżkę oraz małą składaną żelazną ramę i mały mosiężny garnek do mieszania składników nad ogniem.</p>"
+                        "public": "<p>W obitym skórą drewnianym pudełku mieszczą się kamienny moździerz z tłuczkiem, drewniana łyżka, mały składany stojak z żelaza i mosiężny garnuszek do mieszania składników nad ogniem.</p><p>Prawdziwy skarb kryje się w pozostałych przegródkach. Są tu zakorkowane fiolki z przejrzystymi i mętnymi płynami, proszki zawinięte w papier, woreczki gruboziarnistych soli, ogryzek kredy i szczelnie zamknięty słoiczek z czymś, co pachnie trochę jak powietrze po uderzeniu pioruna. Każdy składnik ma swoje miejsce i etykietę zapisaną pismem, które potrafi odczytać tylko właściciel.</p><p>Gdy nosisz zestaw w pasie podręcznym, masz odczynniki pod ręką. Czasem od tego, czy trzeba ich szukać na dnie plecaka, zależy, czy zdążysz wykorzystać swoją wiedzę.</p>"
                     }
                 },
                 "Ring of Reinforcement": {
@@ -690,7 +690,7 @@
                 "Berserker Rage": {
                     "name": "Szał berserkera",
                     "condition": "Od ostatniej tury w walce poniosłeś obrażenia, które zmniejszyły twoją pulę Zdrowia.",
-                    "description": "Otrzymujesz stan @Condition[enraged]. Podczas Wściekłości zadajesz 4 dodatkowe punkty obrażeń przy wszystkich atakach wręcz. Możesz spróbować zakończyć ten efekt w swojej turze, wykonując udany test @Rule[defense.willpower]{Woli} o ST 20. Efekt kończy się automatycznie po zakończeniu walki.",
+                    "description": "<p>Otrzymujesz stan @Condition[enraged]. Dopóki jesteś wściekły, każdy twój atak wręcz zadaje 4 dodatkowe punkty obrażeń. W swojej turze możesz spróbować zakończyć ten efekt, wykonując test @Rule[defense.willpower]{Woli} o <strong>ST 20</strong>. Sukces kończy efekt. Szał ustępuje automatycznie po zakończeniu <strong>walki</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Określenie „test Woli” pochodzi ze starszej wersji zasad. Sposób samodzielnego zakończenia <strong>Szału berserkera</strong> nie został jeszcze ustalony ani zautomatyzowany.</p>",
                     "effects": [
                         {
                             "name": "Szał berserkera"
@@ -796,7 +796,7 @@
             "actions": {
                 "Counter Evade": {
                     "name": "Kontr-unik",
-                    "condition": "Unikasz nadchodzącego ataku wręcz.",
+                    "condition": "Unikasz nadchodzącego uderzenia wręcz.",
                     "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.dodge]{uniku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem bronią w głównej ręce.</p>"
                 }
             }
@@ -806,7 +806,7 @@
             "actions": {
                 "Counter Strike": {
                     "name": "Kontratak",
-                    "condition": "Blokujesz nadchodzący atak wręcz.",
+                    "condition": "Blokujesz nadchodzące uderzenie wręcz.",
                     "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.block]{bloku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem przy użyciu broni do walki wręcz.</p>"
                 }
             }
@@ -958,13 +958,13 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
                 "Gesture: Aspect": {
                     "name": "Gest: Aspekt",
-                    "description": "<p>Wlewasz esencję Runy w siebie, wzmacniając własną formę fizyczną lub psychikę.</p>\n\n<p>Kiedy przyjmujesz określony Aspekt, stajesz się bardziej zestrojony z typem obrażeń Runy użytej w twoim zaklęciu. Zyskujesz <strong>+2 odporności</strong> na ten typ obrażeń i zadajesz dodatkowe <strong>+2 obrażenia</strong> za każdym razem, gdy zadajesz obrażenia tego typu.</p>\n\n<p>Twój Aspekt trwa przez <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt; rzucenie kolejnego zaklęcia przy użyciu gestu Aspektu zastępuje poprzedni efekt.</p>"
+                    "description": "<p>Nasycasz swoje ciało esencją <strong>runy</strong>, aby wzmocnić się fizycznie lub psychicznie.</p><p>Przyjmując <strong>Aspekt</strong>, dostrajasz się do typu obrażeń runy użytej w zaklęciu. Zyskujesz <strong>+2 do odporności</strong> na ten typ obrażeń. Za każdym razem, gdy zadajesz obrażenia tego typu, zwiększasz je <strong>o 2</strong>.</p><p>Aspekt trwa <strong>6 rund</strong>. Możesz mieć tylko jeden aktywny Aspekt. Kolejne zaklęcie z tym gestem zastępuje poprzedni efekt. Gest wymaga <strong>1 ręki</strong>, a jego podstawowy koszt to <strong>2 punkty Akcji</strong> i <strong>1 punkt Skupienia</strong>.</p>"
                 },
                 "Iramancer": {
                     "name": "Gniewomanta",
@@ -972,7 +972,7 @@
                 },
                 "Rallying Cry": {
                     "name": "Okrzyk bojowy",
-                    "description": "<p>Twoja obecność jako przywódcy na polu bitwy wzmacnia i przywraca morale twoich sojuszników.</p>",
+                    "description": "<p>Gdy dowodzisz na polu bitwy, twoja obecność umacnia determinację sojuszników. Dzięki temu zachowują morale nawet w najtrudniejszych chwilach.</p>",
                     "actions": {
                         "Rallying Cry": {
                             "name": "Okrzyk bojowy",
@@ -1014,7 +1014,7 @@
                 },
                 "Gesture: Ward": {
                     "name": "Gest: Glif",
-                    "description": "<p>Przekształcasz tajemniczą moc runy w barierę ochronną, która chroni cię przed obrażeniami.</p><p>Gest Glif skaluje się przy użyciu <strong>@Rule[ability.toughness]{Wytrzymałości}</strong> i zapewnia <strong>+6 do odporności</strong> na rodzaj obrażeń runy użytej w zaklęciu. Odporność ta trwa przez <strong>1 rundę</strong> i możesz mieć tylko jedną ochronę naraz. Rzucenie innego zaklęcia przy użyciu gestu Glifu zastępuje poprzedni Glif. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>2 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Przekształcasz tajemniczą moc runy w barierę ochronną, która chroni cię przed obrażeniami.</p><p>Gest Glif skaluje się przy użyciu <strong>@Rule[ability.toughness]{Wytrzymałości}</strong> i zapewnia <strong>+6 do odporności</strong> na rodzaj obrażeń runy użytej w zaklęciu. Odporność ta trwa przez <strong>1 rundę</strong> i możesz mieć tylko jedną ochronę naraz. Rzucenie innego zaklęcia przy użyciu gestu Glif zastępuje poprzedni Glif. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>2 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
                 },
                 "Shield Ward": {
                     "name": "Tarcza ochronna",
@@ -1026,7 +1026,7 @@
                     "actions": {
                         "Counter Strike": {
                             "name": "Kontratak",
-                            "condition": "Blokujesz nadchodzący atak wręcz.",
+                            "condition": "Blokujesz nadchodzące uderzenie wręcz.",
                             "description": "<p>Gdy obronisz się przed atakiem wręcz za pomocą @Rule[defense.block]{bloku}, możesz wydać @Rule[resource.focus]{Skupienie}, aby odpowiedzieć @Rule[action.strike]{uderzeniem} obniżonym kosztem przy użyciu broni do walki wręcz.</p>"
                         }
                     }
@@ -1189,7 +1189,7 @@
                 },
                 "Quick Draw": {
                     "name": "Szybkie naciągnięcie",
-                    "description": "<p>Masz podstawowe wyszkolenie w łucznictwie i posługiwaniu się inną bronią miotającą.</p>",
+                    "description": "<p>Masz podstawowe wyszkolenie w łucznictwie i posługiwaniu się inną bronią miotaną.</p>",
                     "actions": {
                         "Quick Draw": {
                             "name": "Szybkie naciągnięcie",
@@ -1209,7 +1209,7 @@
                 },
                 "Preparedness": {
                     "name": "Przygotowanie",
-                    "description": "Wydajesz się być zawsze przygotowany na każdą sytuację. Możesz poświęcić swoją rundę @Rule[movement.freeMovement]{swobodnego ruchu}, aby zamiast tego wyposażyć się w przedmiot z ekwipunku bez wydawania Punktów @Rule[resource.action]{Akcji}."
+                    "description": "<p>Zawsze masz pod ręką to, czego akurat potrzebujesz. Możesz zrezygnować z @Rule[movement.freeMovement]{swobodnego ruchu} w tej rundzie, aby wyposażyć się w <strong>przedmiot</strong> z ekwipunku bez wydawania punktów @Rule[resource.action]{Akcji}.</p>"
                 },
                 "Mark Prey": {
                     "name": "Naznaczenie celu",
@@ -1262,7 +1262,7 @@
                 },
                 "Arcane Archer": {
                     "name": "Tajemny łucznik",
-                    "description": "<p>Umiejętności łucznicze kształtują twoje czaroznawstwo i częściowo zastępują gesty tradycyjnego rzucania zaklęć.</p><p>Gdy w głównej ręce trzymasz <strong>broń miotającą</strong>, twoje @Rule[action.strike]{uderzenia} skalują się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.strength]{Siłą}, a także ze @Rule[ability.dexterity]{Zręcznością}.</p><p>Zaklęcia rzucane przy użyciu @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gestu: Grot} nie wymagają wolnej ręki i korzystają z zasięgu broni. Gest skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.intellect]{Intelektem}.</p><p>Bezpośrednio po @Rule[action.strike]{uderzeniu} bronią miotającą możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} obniżonym o 1.</p>"
+                    "description": "<p>Umiejętności łucznicze kształtują twoje czaroznawstwo i częściowo zastępują gesty tradycyjnego rzucania zaklęć.</p><p>Gdy w głównej ręce trzymasz <strong>broń miotaną</strong>, twoje @Rule[action.strike]{uderzenia} skalują się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.strength]{Siłą}, a także ze @Rule[ability.dexterity]{Zręcznością}.</p><p>Zaklęcia rzucane przy użyciu @UUID[Compendium.crucible.talent.Item.gesturearrow0000]{Gestu: Grot} nie wymagają wolnej ręki i korzystają z zasięgu broni. Gest skaluje się z @Rule[ability.wisdom]{Mądrością} zamiast z @Rule[ability.intellect]{Intelektem}.</p><p>Bezpośrednio po @Rule[action.strike]{uderzeniu} bronią miotaną możesz rzucić zaklęcie o koszcie @Rule[resource.action]{Akcji} obniżonym o 1.</p>"
                 },
                 "Rune: Frost": {
                     "name": "Runa: Mróz",
@@ -1326,7 +1326,7 @@
                 },
                 "Thread the Needle": {
                     "name": "Nawlekanie igły",
-                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Flankowania</strong>, tak jakby był atakiem wręcz.",
+                    "description": "Koncentrujesz się, aby wystrzelić w wir walki wręcz. Atak ten korzysta z <strong>Oskrzydlenia</strong>, tak jakby był atakiem wręcz.",
                     "actions": {
                         "Thread the Needle": {
                             "name": "Nawlekanie igły",
@@ -1558,8 +1558,8 @@
                     }
                 },
                 "Gesture: Create": {
-                    "name": "Gest: Tworzenie",
-                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Gest Kształt skaluje się wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha, rzucenie kolejnego zaklęcia za pomocą gestu tworzenia zastępuje poprzedniego Ducha. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować @UUID[Compendium.crucible.summons.Actor.RuNh1bFGiHKdHeKI].</p>"
+                    "name": "Gest: Wytwór",
+                    "description": "<p>Łączysz tajemniczą moc w namacalną formę, manifestując <strong>Ducha</strong>, który pojawia się w odległości 10 stóp i dołącza do walki z Inicjatywą 1. Twój Duch jest <strong>Sługusem</strong> o połowie twojego poziomu. </p><p>Skuteczność gestu Wytwór rośnie wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong>, a Duch przetrwa przez <strong>6 rund</strong>. Możesz mieć tylko jednego aktywnego Ducha. Gdy rzucasz kolejne zaklęcie z użyciem gestu Wytwór, nowy Duch zastępuje poprzedniego. Gest ten wymaga <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>. </p><h3 class=\"divider\">Uwagi z testów</h3><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Ducha. Runy, które nie mają jeszcze zdefiniowanego Wytworu, będą — na razie — manifestować @UUID[Compendium.crucible.summons.Actor.RuNh1bFGiHKdHeKI].</p>"
                 },
                 "Provocateur": {
                     "name": "Prowokator",
@@ -1654,13 +1654,13 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
                 "Gesture: Influence": {
                     "name": "Gest: Wpływ",
-                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu dotyku. </p><p>Gest wpływu skaluje się przy użyciu <strong>@Rule[ability.presence]{Prezencji}</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Wzmacniasz tajemniczą moc runy poprzez skoncentrowany bezpośredni kontakt, który jest zazwyczaj potężniejszą ewolucją podstawowego gestu Dotyk. </p><p>Gest Wpływ skaluje się przy użyciu <strong>@Rule[ability.presence]{Prezencji}</strong> i jest skierowany do pojedynczej sąsiedniej istoty. Zadaje <strong>10 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest ten wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>3 Akcji</strong> oraz <strong>1 Skupienia</strong>.</p>"
                 },
                 "Sentinel Bolts": {
                     "name": "Strażnicze pociski",
@@ -1678,8 +1678,8 @@
                     }
                 },
                 "Gesture: Conjure": {
-                    "name": "Gest: Wywołanie",
-                    "description": "<p>Łączysz tajemniczą moc w wyższą formę, manifestując <strong>Przybysza</strong>, który pojawia się w odległości 30 stóp i dołącza do walki z <strong>Inicjatywą</strong> 1. Twój Przybysz jest sługą o poziomie równym twojemu. </p><p>Gest przywołania skaluje się wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong>, a Przybysz przetrwa przez <strong>12 rund</strong>. Możesz mieć tylko jednego aktywnego Przybysza. Rzucenie innego zaklęcia przy użyciu gestu przywołania zastępuje poprzedniego Przybysza. Gest wymaga <strong>2 rąk</strong> i kosztuje bazowo <strong>4 Akcje</strong> oraz <strong>1 punkt Skupienia</strong>. Musi być @Rule[action.maintained]{podtrzymywany} za dodatkowy <strong>1 punkt Skupienia</strong> w każdej kolejnej rundzie.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent znajduje się obecnie w węźle <strong>stopnia 4</strong>. Ostatecznie będzie można go uzyskać tylko na wyższym poziomie (prawdopodobnie wymaganym będzie stopień 6). Obecnie jest on dostępny „wcześniej” do testów. </p><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Przybysza. Runy, które nie mają jeszcze zdefiniowanego Przywoływania, będą — na razie — manifestować @UUID[Compendium.crucible.summons.Actor.AlwoqQKoL1BnnZjd].</p>"
+                    "name": "Gest: Przywoływanie",
+                    "description": "<p>Łączysz tajemniczą moc w wyższą formę, manifestując <strong>Przybysza</strong>, który pojawia się w odległości 30 stóp i dołącza do walki z <strong>Inicjatywą</strong> 1. Twój Przybysz jest Sługusem o poziomie równym twojemu. </p><p>Skuteczność gestu Przywoływanie rośnie wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong>, a Przybysz przetrwa przez <strong>12 rund</strong>. Możesz mieć tylko jednego aktywnego Przybysza. Gdy rzucasz kolejne zaklęcie z użyciem gestu Przywoływanie, nowy Przybysz zastępuje poprzedniego. Gest wymaga <strong>2 rąk</strong> i kosztuje bazowo <strong>4 Akcje</strong> oraz <strong>1 punkt Skupienia</strong>. Musi być @Rule[action.maintained]{podtrzymywany} za dodatkowy <strong>1 punkt Skupienia</strong> w każdej kolejnej rundzie.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent znajduje się obecnie w węźle <strong>stopnia 4</strong>. Ostatecznie będzie można go uzyskać tylko na wyższym poziomie (prawdopodobnie od 6. poziomu). Obecnie jest on dostępny „wcześniej” do testów. </p><p>Nie wszystkie runy mają jeszcze zdefiniowanego aktora Przybysza. Runy, które nie mają jeszcze zdefiniowanego Przywoływania, będą — na razie — manifestować @UUID[Compendium.crucible.summons.Actor.AlwoqQKoL1BnnZjd].</p>"
                 },
                 "Inexorable Flame": {
                     "name": "Nieustępliwy płomień",
@@ -1708,8 +1708,8 @@
                 "Focusing Pearl": {
                     "name": "Perła skupienia",
                     "description": {
-                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi zdolność <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>@Rule[resource.focus]{Skupienia}</strong>, z którego można skorzystać w trudnych chwilach.</p>",
-                        "private": "<p>Ten przedmiot stanowi przykład perły Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a perła ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
+                        "public": "<blockquote><p>Mała, intensywnie niebieska perła, która w dotyku daje uczucie orzeźwiającego chłodu niezależnie od temperatury otoczenia.</p></blockquote><p>Ta zaklęta perła zapewnia posiadaczowi akcję <strong>Odnowienie skupienia</strong>, dając dodatkowy zapas <strong>@Rule[resource.focus]{Skupienia}</strong>, z którego można skorzystać w trudnych chwilach.</p>",
+                        "private": "<p>Ta perła jest przykładem drobiazgu <strong>dobrej</strong> jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.focusing00000000].</p><p>Ten afiks można nadać dowolnemu akcesorium. Perłę można dodatkowo zakląć, nadając jej <strong>przyrostek II stopnia 1</strong>.</p>"
                     },
                     "effects": {
                         "Focusing": {
@@ -1805,7 +1805,7 @@
                     "actions": {
                         "Motivate": {
                             "name": "Motywowanie",
-                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady rządzące magią, będzie świadome twoich działań. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, co pozwoli ci je dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywacja może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady czaroznawstwa, zdaje sobie sprawę z tego, co robisz. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, które pozwoli ci się dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywowanie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -1905,10 +1905,10 @@
             "name": "Gest: Stożek"
         },
         "Gesture: Conjure": {
-            "name": "Gest: Wywołanie"
+            "name": "Gest: Przywoływanie"
         },
         "Gesture: Create": {
-            "name": "Gest: Tworzenie"
+            "name": "Gest: Wytwór"
         },
         "Gesture: Influence": {
             "name": "Gest: Wpływ"
@@ -2217,7 +2217,7 @@
                 },
                 "Gesture: Ray": {
                     "name": "Gest: Promień",
-                    "description": "<p>Skupiasz tajemniczą moc runy w jednym punkcie i wyrzucasz ją na zewnątrz w postaci wiązki. </p><p>Gest promienia skaluje się przy użyciu <strong>@Rule[ability.wisdom]{Mądrości}</strong> i tworzy linię o szerokości 1 stopy i długości 30 stóp, wychodzącą od rzucającego zaklęcie, zadając <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
+                    "description": "<p>Skupiasz tajemniczą moc runy w jednym punkcie i wyrzucasz ją na zewnątrz w postaci wiązki. </p><p>Gest Promień skaluje się przy użyciu <strong>@Rule[ability.wisdom]{Mądrości}</strong> i tworzy linię o szerokości 1 stopy i długości 30 stóp, wychodzącą od rzucającego zaklęcie, zadając <strong>6 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest wymaga <strong>1 ręki</strong> do rzucenia i ma podstawowy koszt <strong>4 Akcji</strong> i <strong>1 Skupienia</strong>.</p>"
                 },
                 "Wildspeaker": {
                     "name": "Dziki mówca",
@@ -2333,7 +2333,7 @@
                     "actions": {
                         "Motivate": {
                             "name": "Motywowanie",
-                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady rządzące magią, będzie świadome twoich działań. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, co pozwoli ci je dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywacja może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady czaroznawstwa, zdaje sobie sprawę z tego, co robisz. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, które pozwoli ci się dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywowanie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -2343,7 +2343,7 @@
                 },
                 "Gesture: Surge": {
                     "name": "Gest: Fala",
-                    "description": "<p>Kierujesz tajemniczą moc runy w gwałtowną falę energii, która wyrywa się z miejsca, w którym się znajdujesz. </p><p>Gest Fali skaluje się wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong> i tworzy linię o szerokości 10 stóp i długości 15 stóp, wychodzącą od rzucającego zaklęcie, zadającą <strong>8 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest wymaga użycia <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>5 Akcji</strong> oraz <strong>2 Skupienia</strong>.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent znajduje się obecnie w węźle <strong>stopnia 4</strong>. Ostatecznie będzie można go uzyskać tylko na wyższym poziomie (prawdopodobnie wymaganym będzie stopień 6). Obecnie jest on dostępny „wcześniej” do testów.</p>"
+                    "description": "<p>Kierujesz tajemniczą moc runy w gwałtowną falę energii, która wyrywa się z miejsca, w którym się znajdujesz. </p><p>Gest Fala skaluje się wraz z <strong>@Rule[ability.wisdom]{Mądrością}</strong> i tworzy linię o szerokości 10 stóp i długości 15 stóp, wychodzącą od rzucającego zaklęcie, zadającą <strong>8 punktów obrażeń podstawowych</strong> celom, które nie zdołały się oprzeć zaklęciu. Gest wymaga użycia <strong>2 rąk</strong> do rzucenia i ma podstawowy koszt <strong>5 Akcji</strong> oraz <strong>2 Skupienia</strong>.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Ten talent znajduje się obecnie w węźle <strong>stopnia 4</strong>. Ostatecznie będzie można go uzyskać tylko na wyższym poziomie (prawdopodobnie wymaganym będzie stopień 6). Obecnie jest on dostępny „wcześniej” do testów.</p>"
                 },
                 "Rune: Soul": {
                     "name": "Runa: Dusza",
@@ -2726,7 +2726,7 @@
             "actions": {
                 "Motivate": {
                     "name": "Motywowanie",
-                    "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady rządzące magią, będzie świadome twoich działań. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, co pozwoli ci je dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywacja może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Twoja znajomość Runy Kontroli pozwala ci wpływać na decyzje innych w podstawowy sposób, wywołując jeden z następujących efektów:</p><ul><li><p>Umiarkowanie wzmacniaj lub osłabiaj podstawowe emocje odczuwane przez stworzenie, którego dotkniesz. Jeśli stworzenie jest wystarczająco inteligentne, aby rozumieć zasady czaroznawstwa, zdaje sobie sprawę z tego, co robisz. </p></li><li><p>Zrozum abstrakcyjne motywacje innego żywego stworzenia, które pozwoli ci się dotknąć. Jesteś w stanie intuicyjnie odgadnąć jego najbliższe cele wyrażone w formie pojedynczego czasownika.</p></li><li><p>Skoncentruj się intensywnie na swoim aktualnym celu i sposobach jego osiągnięcia. Otrzymasz od Mistrza Gry krótką wskazówkę lub przypomnienie dotyczące tego celu, zawierające wyłącznie informacje, które wcześniej poznałeś.</p></li></ul><p>Motywowanie może wpływać tylko na istoty lub przedmioty, których możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, a o ich skuteczności decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -2762,7 +2762,7 @@
             "actions": {
                 "Propel": {
                     "name": "Napędzanie",
-                    "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                    "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                 }
             }
         },
@@ -3052,7 +3052,7 @@
                 },
                 "Hamstring": {
                     "name": "Podcinanie",
-                    "description": "<p>Używasz broni białej, aby uderzyć w nogi przeciwnika i unieruchomić go.</p>",
+                    "description": "<p>Bronią zadającą obrażenia cięte uderzasz przeciwnika w nogi, by utrudnić mu poruszanie się.</p>",
                     "actions": {
                         "Hamstring": {
                             "name": "Podcinanie",
@@ -3148,7 +3148,7 @@
                         "Berserker Rage": {
                             "name": "Szał berserkera",
                             "condition": "Od ostatniej tury w walce poniosłeś obrażenia, które zmniejszyły twoją pulę Zdrowia.",
-                            "description": "Otrzymujesz stan @Condition[enraged]. Podczas Wściekłości zadajesz 4 dodatkowe punkty obrażeń przy wszystkich atakach wręcz. Możesz spróbować zakończyć ten efekt w swojej turze, wykonując udany test @Rule[defense.willpower]{Woli} o ST 20. Efekt kończy się automatycznie po zakończeniu walki.",
+                            "description": "<p>Otrzymujesz stan @Condition[enraged]. Dopóki jesteś wściekły, każdy twój atak wręcz zadaje 4 dodatkowe punkty obrażeń. W swojej turze możesz spróbować zakończyć ten efekt, wykonując test @Rule[defense.willpower]{Woli} o <strong>ST 20</strong>. Sukces kończy efekt. Szał ustępuje automatycznie po zakończeniu <strong>walki</strong>.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Określenie „test Woli” pochodzi ze starszej wersji zasad. Sposób samodzielnego zakończenia <strong>Szału berserkera</strong> nie został jeszcze ustalony ani zautomatyzowany.</p>",
                             "effects": [
                                 {
                                     "name": "Szał berserkera"
@@ -3193,11 +3193,11 @@
                 },
                 "Spellmute": {
                     "name": "Wyciszenie czarów",
-                    "description": "<p>Strumienie magii płyną wokół ciebie w dziwny sposób, jakby nieświadome twojej obecności.</p><p>Nie możesz wykonywać żadnych czynności z tagiem <strong>Zaklęcie</strong>. Zaklęcia, które mają cię za cel, otrzymują +2 <strong>@Rule[dice.bane]{Zguby}</strong>, niezależnie od tego, czy wywołują one szkodliwe, czy korzystne efekty.</p>"
+                    "description": "<p>Strumienie magii płyną wokół ciebie w dziwny sposób, jakby nieświadome twojej obecności.</p><p>Nie możesz wykonywać żadnych akcji z tagiem <strong>Zaklęcie</strong>. Zaklęcia, które mają cię za cel, otrzymują +2 <strong>@Rule[dice.bane]{Zguby}</strong>, niezależnie od tego, czy wywołują one szkodliwe, czy korzystne efekty.</p>"
                 },
                 "Headbutt": {
                     "name": "Uderzenie głową",
-                    "description": "<p>Możesz zadać brutalny atak głową z bliskiej odległości, który zaskoczy przeciwników.</p>",
+                    "description": "<p>Możesz zaskoczyć przeciwników brutalnym uderzeniem głową z bliskiej odległości.</p>",
                     "actions": {
                         "Headbutt": {
                             "name": "Uderzenie głową",
@@ -3384,7 +3384,7 @@
                 "Flame Staff": {
                     "name": "Kostur ognia",
                     "description": {
-                        "public": "<p>Ta magiczna laska jest talizmanem pomagającym w rzucaniu zaklęć lub rzucaniu na wrogów strumieniami magicznego @Rule[damageType.fire]{ognia}.</p>"
+                        "public": "<p>Długa laska z drewna pokrytego czerwonym lakierem. Gdy ktoś chwyta ją w gniewie, wyryte na niej wzory jarzą się jak żar. Czarujący mogą używać tego talizmanu do skupiania mocy zaklęć lub zadawania wrogom obrażeń od @Rule[damageType.fire]{ognia}.</p>"
                     }
                 },
                 "Ring Mail": {
@@ -3409,7 +3409,7 @@
                     "actions": {
                         "Propel": {
                             "name": "Napędzanie",
-                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie podejmujesz żadnych dalszych działań i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
+                            "description": "<p>Twoja znajomość Runy Kinetyki pozwala ci na lokalną kontrolę nad siłami grawitacyjnymi w celu wykonywania podstawowych manipulacji telekinetycznych, wywołujących jeden z następujących efektów:</p><ul><li><p>Przyciągnij do siebie niezabezpieczony przedmiot znajdujący się w odległości do 15 stóp i o wadze nie większej niż 1, a następnie go złap. Obiekt, który jest wyposażeniem lub własnością stworzenia, nigdy nie jest traktowany jako niezabezpieczony, chyba że stworzenie to jest skłonne go puścić. </p></li><li><p>Rzucić obiektem, który trzymasz, o wadze nie większej niż 1, w kierunku celu znajdującego się w odległości do 30 stóp. Obiekt leci bezbłędnie w linii prostej w kierunku celu z umiarkowaną prędkością. Każda istota znajdująca się na drodze obiektu może zareagować, aby go złapać, o ile ma do tego wolną rękę.</p></li><li><p>Zawiesić w powietrzu obiekt lub chętną istotę, której dotykasz, o wadze mniejszej lub równej 10-krotności twojej <strong>@Rule[ability.presence]{Prezencji}</strong>, zmieniając jej położenie o maksymalnie 20 stóp w dowolnym kierunku od pierwotnej lokalizacji. Możesz utrzymywać to zawieszenie przez czas nieograniczony, o ile nie wykonujesz kolejnych akcji i nie jesteś w stanie @Condition[incapacitated].</p></li></ul><p>O ile nie określono inaczej, Napędzanie może oddziaływać tylko na istoty lub przedmioty, które możesz fizycznie dotknąć. Możesz próbować innych zastosowań podobnych do powyższych, o których skuteczności decyduje Mistrz Gry.</p>"
                         }
                     }
                 },
@@ -3493,7 +3493,7 @@
                 },
                 "Inflection: Quicken": {
                     "name": "Fleksja: Przyspieszanie",
-                    "description": "<p>Wzmocnij zaklęcie, przyspieszając tempo jego rzucania kosztem zwiększonego @Rule[resource.focus]{skupienia}. Fleksja Przyspieszania zmniejsza koszt <strong>@Rule[resource.action]{Akcji}</strong> zaklęcia o 1, zwiększając jednocześnie jego koszt <strong>@Rule[resource.focus]{Skupienia}</strong> o 1.</p>"
+                    "description": "<p>Wzmocnij zaklęcie, przyspieszając tempo jego rzucania kosztem zwiększonego @Rule[resource.focus]{skupienia}. Fleksja Przyspieszanie zmniejsza koszt <strong>@Rule[resource.action]{Akcji}</strong> zaklęcia o 1, zwiększając jednocześnie jego koszt <strong>@Rule[resource.focus]{Skupienia}</strong> o 1.</p>"
                 },
                 "Pyromancer": {
                     "name": "Piromanta",
@@ -3545,13 +3545,13 @@
                 "Gem of Illumination": {
                     "name": "Klejnot iluminacji",
                     "description": {
-                        "public": "<blockquote><p>Ten starannie oszlifowany kamień szlachetny emituje delikatną, ciepłą poświatę i jest ciepły w dotyku.</p></blockquote><p>Ten zaklęty klejnot zapewnia posiadaczowi zdolność <strong>Aktywacja iluminacji</strong>, rozlewając nieziemskie światło w szerokim promieniu, dopóki nie zostanie wyłączone.</p>",
+                        "public": "<blockquote><p>Ten starannie oszlifowany kamień szlachetny emituje delikatną, ciepłą poświatę i jest ciepły w dotyku.</p></blockquote><p>Ten zaklęty klejnot zapewnia posiadaczowi akcję <strong>Aktywacja iluminacji</strong>. Po jej użyciu klejnot rozświetla rozległy obszar nieziemskim blaskiem, dopóki posiadacz nie wygasi światła.</p>",
                         "private": "<p>Ten przedmiot stanowi przykład klejnotu Dobrej jakości z przyrostkiem I @UUID[Compendium.crucible.affixes.ActiveEffect.luminous00000000].</p><p>Ten afiks można zastosować do dowolnego elementu akcesorium, a klejnot ten można dodatkowo zakląć przyrostkiem II stopnia 1.</p>"
                     },
                     "effects": {
                         "Luminous": {
                             "name": "Świetlisty",
-                            "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalające posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
+                            "description": "<p>Zapewnia akcję <strong>Aktywacja iluminacji</strong>, pozwalającą posiadaczowi rozjaśnić otoczenie nieziemskim światłem. Zasięg światła zależy od <strong>stopnia</strong> tego afiksu.</p>",
                             "adjective": "Świetlisty",
                             "actions": {
                                 "affixLuminous": {
