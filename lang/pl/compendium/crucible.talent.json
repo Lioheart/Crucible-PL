@@ -149,7 +149,7 @@
             "actions": {
                 "Armor Crusher": {
                     "name": "Niszczyciel zbroi",
-                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bez broni przeciw pobliskiemu wrogowi. Jeśli atak skończy się <strong>muśnięciem</strong>, wydajesz @Rule[resource.focus]{1 punkt Skupienia}, o ile to możliwe, aby zadać dodatkowe obrażenia równe twojej @Rule[ability.toughness]{Wytrzymałości}.</p>"
+                    "description": "<p>Wykonujesz @Rule[action.strike]{uderzenie} bez broni przeciw pobliskiemu wrogowi. Jeśli atak zakończy się <strong>draśnięciem</strong>, wydajesz @Rule[resource.focus]{1 punkt Skupienia}, o ile to możliwe, aby zadać dodatkowe obrażenia równe twojej @Rule[ability.toughness]{Wytrzymałości}.</p>"
                 }
             }
         },
@@ -159,7 +159,7 @@
         },
         "Armored Instinct": {
             "name": "Pancerny instynkt",
-            "description": "<p>Instynktownie przechylasz ciało, aby złagodzić siłę odbitych ciosów. Gdy atak skierowany przeciwko tobie spowodowałby <strong>Draśnięcie</strong>, zyskujesz <strong>+1 do odporności</strong> na zadane obrażenia.</p>"
+            "description": "<p>Instynktownie przechylasz ciało, aby złagodzić siłę odbitych ciosów. Gdy wymierzony w ciebie atak kończy się <strong>draśnięciem</strong>, zyskujesz <strong>+1 do odporności</strong> na obrażenia z tego ataku.</p>"
         },
         "Armored Shell": {
             "name": "Pancerna powłoka",
@@ -328,11 +328,11 @@
         },
         "Body Block": {
             "name": "Blok ciałem",
-            "description": "Pochylasz się, aby wykonać atak, który w innym przypadku zostałby zablokowany przez twój @Rule[defense.armor]{pancerz}, zamieniając jego wynik na @Rule[defense.block]{Blok}.",
+            "description": "Wychylasz się w stronę nadchodzącego ciosu, który w przeciwnym razie zatrzymałby twój @Rule[defense.armor]{pancerz}. Zmieniasz w ten sposób wynik ataku na @Rule[defense.block]{blok}.",
             "actions": {
                 "Body Block": {
                     "name": "Blok ciałem",
-                    "condition": "Bronisz się przed atakiem wręcz za pomocą swojego Pancerza lub jako Draśnięcie.",
+                    "condition": "Twój pancerz zatrzymuje atak wręcz lub atak ten kończy się draśnięciem.",
                     "description": "<p>Atak, który zatrzymałby twój @Rule[defense.armor]{Pancerz} albo który skończyłby się <strong>Draśnięciem</strong>, traktuje się jako @Rule[defense.block]. Nie zadaje on obrażeń.</p><h3 class=\"divider\">Uwagi do testów gry</h3><p>Zamiana wyniku na @Rule[defense.block] nie jest jeszcze zaimplementowana. Za działanie odpowiada na razie tylko ograniczenie określające, kiedy można użyć tej akcji talentu.</p>"
                 }
             }
@@ -1205,7 +1205,7 @@
         },
         "Impenetrable Guard": {
             "name": "Niezłomny strażnik",
-            "description": "<p>Twoja obrona utrudnia napastnikom znalezienie luki. Jeśli @Rule[action.strike]{uderzenie} wroga skończy się @Rule[defense.block]{blokiem} lub <strong>muśnięciem</strong>, otrzymuje on @Rule[dice.bane]{+1 Zgubę} do kolejnego @Rule[action.strike]{uderzenia} przeciw tobie.</p>"
+            "description": "<p>Twoja obrona utrudnia napastnikom znalezienie luki. Jeśli @Rule[action.strike]{uderzenie} wroga zakończy się @Rule[defense.block]{blokiem} lub <strong>draśnięciem</strong>, wróg otrzymuje @Rule[dice.bane]{+1 Zgubę} do następnego @Rule[action.strike]{uderzenia} przeciwko tobie.</p>"
         },
         "Impetus": {
             "name": "Impet",
@@ -1213,7 +1213,7 @@
         },
         "Inevitable Opening": {
             "name": "Nieuchronna luka",
-            "description": "<p>Myślisz kilka ruchów naprzód. Pozwalasz wrogom działać, aż ujawnią słaby punkt. Po użyciu akcji @Action[default delay] twoje pierwsze w tej rundzie uderzenie lub zaklęcie, które trafi lub muśnie wroga działającego przed tobą, nakłada na niego stan @Condition[exposed] do końca jego następnej tury.</p>"
+            "description": "<p>Myślisz kilka ruchów naprzód. Pozwalasz wrogom działać, aż ujawnią słaby punkt. Po użyciu akcji @Action[default delay] twoje pierwsze w tej rundzie trafienie lub draśnięcie wroga, który działał przed tobą, nakłada na niego stan @Condition[exposed] do końca jego następnej tury. Liczą się tylko uderzenia i ataki zaklęciami.</p>"
         },
         "Inexorable Flame": {
             "name": "Nieustępliwy płomień",
@@ -1317,7 +1317,7 @@
             "actions": {
                 "Interpose": {
                     "name": "Wtrącenie",
-                    "description": "<p>W ramach <strong>@Rule[action.reaction]{Reakcji}</strong>, gdy sąsiadujący sojusznik zostanie trafiony lub otrzyma draśnięcie w wyniku ataku na pojedynczy cel, który był wymierzony w jego <strong>Obronę fizyczną</strong>, możesz wkroczyć między was, aby stać się celem tego ataku.</p><p>Atak zostaje unieważniony i jest ponownie oceniany w stosunku do twojej @Rule[defense.physical]{obrony fizycznej} przy użyciu tych samych rzutów kostką, co w przypadku pierwotnego ataku. Konsekwencje ataku są rozstrzygane zgodnie z tym nowym wynikiem, przy czym to ty jesteś jego celem.</p>"
+                    "description": "<p>Gdy sąsiadujący z tobą sojusznik jest jedynym celem ataku wymierzonego w jego <strong>obronę fizyczną</strong>, a wynikiem jest trafienie lub draśnięcie, możesz w ramach <strong>@Rule[action.reaction]{reakcji}</strong> zasłonić sojusznika i stać się celem ataku zamiast niego.</p><p>Atak zostaje unieważniony i jest ponownie oceniany w stosunku do twojej @Rule[defense.physical]{obrony fizycznej} przy użyciu tych samych rzutów kostką, co w przypadku pierwotnego ataku. Konsekwencje ataku są rozstrzygane zgodnie z tym nowym wynikiem, przy czym to ty jesteś jego celem.</p>"
                 }
             }
         },
@@ -1466,7 +1466,7 @@
                 "Living Shield": {
                     "name": "Żywa tarcza",
                     "condition": "Przytrzymujesz stworzenie.",
-                    "description": "<p>Gdy atak lub zaklęcie wymierzone w twoją <strong>obronę fizyczną</strong> trafia cię lub muska i ma tylko jeden cel, możesz w ramach @Rule[action.reaction]{reakcji} zasłonić się stworzeniem, które trzymasz w chwycie. To ono staje się celem ataku.</p><p>Pierwotny wynik ataku zostaje anulowany. Te same rzuty kośćmi porównuje się z @Rule[defense.physical]{obroną fizyczną} przytrzymywanego stworzenia. Rozpatrz skutki według tego wyniku i wobec tego stworzenia. Żywej tarczy nie możesz użyć przeciw atakowi przytrzymywanego stworzenia.</p>"
+                    "description": "<p>Gdy jesteś jedynym celem ataku lub zaklęcia wymierzonego w twoją <strong>obronę fizyczną</strong>, a wynikiem jest trafienie lub draśnięcie, możesz w ramach @Rule[action.reaction]{reakcji} zasłonić się przytrzymywanym stworzeniem. To ono staje się celem ataku.</p><p>Pierwotny wynik ataku zostaje anulowany. Te same rzuty kośćmi porównuje się z @Rule[defense.physical]{obroną fizyczną} przytrzymywanego stworzenia. Rozpatrz skutki według tego wyniku i wobec tego stworzenia. Żywej tarczy nie możesz użyć przeciw atakowi przytrzymywanego stworzenia.</p>"
                 }
             }
         },
